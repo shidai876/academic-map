@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "version": "2.2",
-  "updated_at": "2026-11-30T03:26:25.564235+00:00",
-  "updated_at_local": "2026-11-30 11:25 (UTC+8)",
+  "updated_at": "2026-12-01T10:54:49.123820+00:00",
+  "updated_at_local": "2026-12-01 18:53 (UTC+8)",
   "stats": {
-    "fetched": 1386,
-    "related": 37,
-    "recommended": 26,
+    "fetched": 1376,
+    "related": 80,
+    "recommended": 80,
     "window_days": 7,
     "sources": [
       "OpenAlex",
@@ -16,58 +16,43 @@
   "works": [
     {
       "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7240057128",
-      "openalex_url": "https://openalex.org/W7240057128",
-      "doi": "10.1002/anie.6031873",
-      "title": "Hydroxyl‐Orchestrated Crystallization and Affinity Sites in Covalent Organic Framework Membranes for One‐Step Selective Ternary Ion Separation",
-      "publication_date": "2026-11-25",
-      "journal": "Angewandte Chemie International Edition",
+      "openalex_id": "W7240544860",
+      "openalex_url": "https://openalex.org/W7240544860",
+      "doi": "10.1016/j.apsadv.2026.101109",
+      "title": "High-Performance Nanofiltration Membranes Enabled by MXene-g-PDMA for Efficient Mixed Ion Separation",
+      "publication_date": "2026-11-28",
+      "journal": "Applied Surface Science Advances",
       "authors": [
-        "Ke Shi",
-        "李贵亮",
-        "Yuxin He",
-        "Pengcheng Zhang",
-        "Yang Liu",
-        "Hezhu Shao",
-        "Jie Gao",
-        "Zixuan Ge",
-        "Fu Liu",
-        "Chuyang Y. Tang",
-        "Guiliang Li"
+        "Aidin Bashardoust",
+        "Md. Mushfequr Rahman",
+        "Alireza Shakeri"
       ],
-      "first_author": "Ke Shi",
+      "first_author": "Aidin Bashardoust",
       "institutions": [
-        "Chinese Academy of Sciences",
-        "University of Chinese Academy of Sciences",
-        "Ningbo Institute of Industrial Technology",
-        "Wenzhou University",
-        "National University of Singapore",
-        "NUS Environmental Research Institute",
-        "Zhejiang International Joint Laboratory of Advanced Membrane Materials &amp; Processes Ningbo Institute of Materials Technology &amp; Engineering Chinese Academy of Science Ningbo China",
-        "Ningbo College of Materials Technology &amp; Engineering University of Chinese Academy of Science Beijing China",
-        "School of Electrical and Electronic Engineering Wenzhou University Wenzhou China",
-        "Department of Civil and Environmental Engineering National University of Singapore Singapore Singapore",
-        "NUS Environmental Research Institute National University of Singapore Singapore Singapore"
+        "University of Tehran",
+        "Helmholtz-Zentrum Hereon"
       ],
-      "abstract": "ABSTRACT One‐step selective separation of multiple coexisting ions from complex aqueous media remains a formidable challenge. Here we report hydroxyl‐orchestrated covalent organic framework (COF) membranes that couple framework crystallization with hydrazone‐carbonyl pocket‐site formation, enabling ternary separation of Cs + , Sr 2+ and UO 2 2+ in a single step. Hydroxyl substitution decelerates interfacial polymerization while reinforcing intralayer hydrogen bonding to stabilize ordered frameworks, yielding high crystallinity. Concurrently, hydroxyl‐orchestrated enol‐imine to keto‐enamine tautomerization promotes the formation of hydrazone‐carbonyl pocket sites for selective UO 2 2+ chelation. The optimized membrane achieves a UO2 2+ uptake of 336 mg g −1 and a Cs + permeation flux of 0.26 mol m −2 h −1 , while exhibiting suppressed Sr 2+ permeation. Under ternary conditions, Cs + /Sr 2+ and Cs + /UO 2 2+ separation factors reach 81.5 and 326.9, with stable performance over repeated cycles. These findings establish hydroxyl‐orchestrated crystallization and pocket‐site engineering as a powerful approach for multi‐component ion separations.",
+      "abstract": "Selective separation is a major advantage of nanofiltration (NF) membranes, making them an increasingly important technology for sustainable industrial recycling and environmental applications. In this work, an organic–inorganic nanohybrid, MXene-g-PDMA, consisting of poly(N,N-dimethylacrylamide)-grafted MXene nanosheets, was synthesized via surface-initiated atom transfer radical polymerization (SI-ATRP) and subsequently incorporated into the polyamide (PA) active layer of NF membranes via interfacial polymerization (IP) between diethylenetriamine (DETA) and trimesoyl chloride (TMC). The modified membranes were comprehensively evaluated for the selective separation of mixed salt solutions (NO₃⁻/SO₄²⁻ and Na⁺/Mg²⁺), which were selected to better represent real water matrices. The synthesized MXene-g-PDMA was characterized using FT-IR, XRD, FE-SEM, EDX, and TGA analyses. Successful incorporation of the MXene-g-PDMA into the PA layer and its influence on membrane morphology and surface properties were systematically assessed by FE-SEM, EDX, AFM, water contact angle (WCA), zeta potential measurements, and ion chromatography analyses. The impact of MXene-g-PDMA incorporation on membrane performance, including water permeation, selectivity, and separation mechanisms, was thoroughly investigated. The modified membranes, MX-M1(100 ppm MXene-g-PDMA) and MX-M2 (200 ppm MXene-g-PDMA), exhibited slightly enhanced pure water fluxes of 14.3 and 12.1 LMH, respectively. More importantly, they demonstrated a substantial improvement in selectivity toward mixed anions (NO₃⁻/SO₄²⁻), with MX-M1 achieving a separation factor of 160.7, compared with only 5.0 for the pristine thin-film composite (TFC) membrane. The modified membranes also exhibited enhanced selectivity toward the Na⁺/Mg²⁺ system. Moreover, fouling resistance tests identified MX-M1 as the optimal membrane, demonstrating superior antifouling performance and stable performance during extended operation. In summary, this study demonstrates that MXene-g-PDMA, a novel organic-inorganic nanohybrid, serves as a promising nanofiller for incorporation into the PA layer, enabling the development of high-performance NF membranes.",
       "cited_by_count": 0,
       "topics": [
         "离子筛分",
-        "COF/MOF膜",
+        "纳滤",
         "聚酰胺/TFC"
       ],
       "keyword_hits": [
-        "covalent organic framework membrane",
+        "nanofiltration",
         "ion separation",
-        "interfacial polymerization"
+        "thin-film composite",
+        "interfacial polymerization",
+        "selectivity"
       ],
       "score": 100,
       "relevance_class": "核心膜分离",
       "key_numbers": [
-        "2 h"
+        "12.1 LMH"
       ],
-      "brief": "定位：核心膜分离；主题：离子筛分 / COF/MOF膜 / 聚酰胺/TFC；团队：Chinese Academy of Sciences、University of Chinese Academy of Sciences；摘要首句：ABSTRACT One‐step selective separation of multiple coexisting ions from complex aqueous media remains a formidable challenge.。",
-      "id": "doi:10.1002/anie.6031873"
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤 / 聚酰胺/TFC；团队：University of Tehran、Helmholtz-Zentrum Hereon；摘要首句：Selective separation is a major advantage of nanofiltration (NF) membranes, making them an increasingly important technology for sustainable industrial recycling and environmental applications.。",
+      "id": "doi:10.1016/j.apsadv.2026.101109"
     },
     {
       "source_db": "OpenAlex + Crossref",
@@ -112,63 +97,197 @@
       "id": "doi:10.1126/science.aef1323"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7240050353",
-      "openalex_url": "https://openalex.org/W7240050353",
-      "doi": "10.1002/ange.6031873",
-      "title": "Hydroxyl‐Orchestrated Crystallization and Affinity Sites in Covalent Organic Framework Membranes for One‐Step Selective Ternary Ion Separation",
-      "publication_date": "2026-11-25",
-      "journal": "Angewandte Chemie",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120621",
+      "title": "Substrate pore size regulating the structure and performance of polyamide nanofiltration membranes for ion separation",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
       "authors": [
-        "Ke Shi",
-        "李贵亮",
-        "Yuxin He",
-        "Pengcheng Zhang",
-        "Liu Yang",
-        "Hezhu Shao",
-        "Jie Gao",
-        "Zixuan Ge",
-        "Fu Liu",
-        "Chuyang Y. Tang",
-        "Guiliang Li",
-        "Yang Liu"
+        "Yaxuan Liu",
+        "Jin Wang",
+        "Wubin Wang",
+        "Yadong Hu",
+        "Shengwei Chen",
+        "Guangxu Zhang",
+        "Xinyu Li",
+        "Yuting Ma",
+        "Xin Zhang",
+        "Guohan Liu",
+        "Yan Wang",
+        "Liya Ma"
       ],
-      "first_author": "Ke Shi",
-      "institutions": [
-        "Chinese Academy of Sciences",
-        "University of Chinese Academy of Sciences",
-        "Ningbo Institute of Industrial Technology",
-        "Wenzhou University",
-        "National University of Singapore",
-        "NUS Environmental Research Institute",
-        "Zhejiang International Joint Laboratory of Advanced Membrane Materials &amp; Processes Ningbo Institute of Materials Technology &amp; Engineering Chinese Academy of Science Ningbo China",
-        "Ningbo College of Materials Technology &amp; Engineering University of Chinese Academy of Science Beijing China",
-        "School of Electrical and Electronic Engineering Wenzhou University Wenzhou China",
-        "Department of Civil and Environmental Engineering National University of Singapore Singapore Singapore",
-        "NUS Environmental Research Institute National University of Singapore Singapore Singapore"
-      ],
-      "abstract": "ABSTRACT One‐step selective separation of multiple coexisting ions from complex aqueous media remains a formidable challenge. Here we report hydroxyl‐orchestrated covalent organic framework (COF) membranes that couple framework crystallization with hydrazone‐carbonyl pocket‐site formation, enabling ternary separation of Cs + , Sr 2+ and UO 2 2+ in a single step. Hydroxyl substitution decelerates interfacial polymerization while reinforcing intralayer hydrogen bonding to stabilize ordered frameworks, yielding high crystallinity. Concurrently, hydroxyl‐orchestrated enol‐imine to keto‐enamine tautomerization promotes the formation of hydrazone‐carbonyl pocket sites for selective UO 2 2+ chelation. The optimized membrane achieves a UO2 2+ uptake of 336 mg g −1 and a Cs + permeation flux of 0.26 mol m −2 h −1 , while exhibiting suppressed Sr 2+ permeation. Under ternary conditions, Cs + /Sr 2+ and Cs + /UO 2 2+ separation factors reach 81.5 and 326.9, with stable performance over repeated cycles. These findings establish hydroxyl‐orchestrated crystallization and pocket‐site engineering as a powerful approach for multi‐component ion separations.",
+      "first_author": "Yaxuan Liu",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
         "离子筛分",
-        "COF/MOF膜",
+        "纳滤",
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "ion separation",
+        "desalination"
+      ],
+      "score": 94,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤 / 聚酰胺/TFC；题名线索：Substrate pore size regulating the structure and performance of polyamide nanofiltration membranes for ion separation。",
+      "id": "doi:10.1016/j.desal.2026.120621"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126223",
+      "title": "Electrospray-assisted interfacial polymerization for well-dispersed MOFs in polyamide nanofiltration membrane with enhanced dye and antibiotic rejection",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Linlin Yan",
+        "Yanying Zhao",
+        "Yujie Zang",
+        "Yuqian He",
+        "Mi Zhou",
+        "Yucheng Song",
+        "Xiquan Cheng"
+      ],
+      "first_author": "Linlin Yan",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
         "聚酰胺/TFC"
       ],
       "keyword_hits": [
-        "covalent organic framework membrane",
-        "ion separation",
-        "interfacial polymerization"
+        "nanofiltration",
+        "interfacial polymerization",
+        "rejection"
       ],
-      "score": 92,
+      "score": 89,
       "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "2 h"
-      ],
-      "brief": "定位：核心膜分离；主题：离子筛分 / COF/MOF膜 / 聚酰胺/TFC；团队：Chinese Academy of Sciences、University of Chinese Academy of Sciences；摘要首句：ABSTRACT One‐step selective separation of multiple coexisting ions from complex aqueous media remains a formidable challenge.。",
-      "id": "doi:10.1002/ange.6031873"
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；题名线索：Electrospray-assisted interfacial polymerization for well-dispersed MOFs in polyamide nanofiltration membrane with enhanced dye and antibiotic rejection。",
+      "id": "doi:10.1016/j.memsci.2026.126223"
     },
     {
-      "source_db": "OpenAlex + Crossref",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120802",
+      "title": "Amine-rich nanofiltration membranes via two-step interfacial polymerization for lithium-selective separation under acidic conditions",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Benjapat Kanlayaprasit",
+        "Tae-Hyun Bae"
+      ],
+      "first_author": "Benjapat Kanlayaprasit",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分",
+        "纳滤",
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "interfacial polymerization",
+        "desalination"
+      ],
+      "score": 87,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤 / 聚酰胺/TFC；题名线索：Amine-rich nanofiltration membranes via two-step interfacial polymerization for lithium-selective separation under acidic conditions。",
+      "id": "doi:10.1016/j.desal.2026.120802"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120685",
+      "title": "Metal ion coordination reconstruction: A facile strategy for fabricating permeance-enhanced acid-resistant polyurea nanofiltration membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Huan Qin",
+        "Fei Guo",
+        "Shiyu Xiao",
+        "Xiaobin Jiang",
+        "Xiaoming Yan",
+        "Gaohong He",
+        "Jianquan Luo",
+        "Xuehua Ruan"
+      ],
+      "first_author": "Huan Qin",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "permeance",
+        "desalination"
+      ],
+      "score": 87,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Metal ion coordination reconstruction: A facile strategy for fabricating permeance-enhanced acid-resistant polyurea nanofiltration membranes。",
+      "id": "doi:10.1016/j.desal.2026.120685"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120778",
+      "title": "Swelling-resistant MXene/cyclodextrin hybrid membranes with high permeability for efficient dye/salt nanofiltration",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Lu Yang",
+        "Zhixin Su",
+        "Hongyuan Zhang",
+        "Minhua Liu",
+        "Wenyong Jiang",
+        "Miaojia Pan",
+        "Jie Yang",
+        "Wenhao Su",
+        "Hai Huang",
+        "Faheem Hassan Akhtar",
+        "Hu Zhou",
+        "Tiefan Huang"
+      ],
+      "first_author": "Lu Yang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "permeability",
+        "desalination"
+      ],
+      "score": 87,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Swelling-resistant MXene/cyclodextrin hybrid membranes with high permeability for efficient dye/salt nanofiltration。",
+      "id": "doi:10.1016/j.desal.2026.120778"
+    },
+    {
+      "source_db": "OpenAlex",
       "openalex_id": "W7240219332",
       "openalex_url": "https://openalex.org/W7240219332",
       "doi": "10.1002/smll.76883",
@@ -178,15 +297,13 @@
       "authors": [
         "R.V. Mohan Malavya",
         "Arka Das",
-        "Sirshendu De",
-        "R. V. Mohan Malavya"
+        "Sirshendu De"
       ],
-      "first_author": "R. V. Mohan Malavya",
+      "first_author": "R.V. Mohan Malavya",
       "institutions": [
-        "Indian Institute of Technology Kharagpur",
-        "Department of Chemical Engineering Indian Institute of Technology Kharagpur Kharagpur India"
+        "Indian Institute of Technology Kharagpur"
       ],
-      "abstract": "ABSTRACT The removal of hardness ions (Mg 2+ and Ca 2+ ) remains a critical challenge for nanofiltration membranes in water softening. Conventional piperazine/trimesoyl chloride‐based polyamide membranes carry a negative surface charge, relying mostly on steric hindrance for hardness ion rejection. Conversely, polyethylenimine/trimesoyl chloride (PEI/TMC)‐based polyamide membranes exhibit a positive surface charge due to the abundance of amine groups in PEI. In this study, novel positively charged thin film nanocomposite membranes are fabricated by doping 3‐aminopropyltriethoxysilane (APTES)‐functionalized Ni‐Al layered double hydroxide (Ni‐Al LDH) into a PEI/TMC polyamide matrix to enhance charge‐based exclusion in addition to size‐based separation. The inherently positively charged Ni‐Al LDH is synthesized via a hydrothermal route and functionalized with APTES, which introduces additional amine groups, increases its positive charge, improves its aqueous dispersibility, and enables covalent integration into the polyamide network. This synergistic addition of positively charged APTES‐modified Ni‐Al LDH into the PEI/TMC matrix yields a high pure water flux of 75 LMH, a 2.5‐fold increase over the thin‐film composite membrane while enhancing MgCl 2 rejection from 91% to 94%. Furthermore, performance testing on a real groundwater sample demonstrates the practical applicability and robust performance of these membranes in real‐world water treatment applications.",
+      "abstract": "The removal of hardness ions (Mg2+ and Ca2+) remains a critical challenge for nanofiltration membranes in water softening. Conventional piperazine/trimesoyl chloride-based polyamide membranes carry a negative surface charge, relying mostly on steric hindrance for hardness ion rejection. Conversely, polyethylenimine/trimesoyl chloride (PEI/TMC)-based polyamide membranes exhibit a positive surface charge due to the abundance of amine groups in PEI. In this study, novel positively charged thin film nanocomposite membranes are fabricated by doping 3-aminopropyltriethoxysilane (APTES)-functionalized Ni-Al layered double hydroxide (Ni-Al LDH) into a PEI/TMC polyamide matrix to enhance charge-based exclusion in addition to size-based separation. The inherently positively charged Ni-Al LDH is synthesized via a hydrothermal route and functionalized with APTES, which introduces additional amine groups, increases its positive charge, improves its aqueous dispersibility, and enables covalent integration into the polyamide network. This synergistic addition of positively charged APTES-modified Ni-Al LDH into the PEI/TMC matrix yields a high pure water flux of 75 LMH, a 2.5-fold increase over the thin-film composite membrane while enhancing MgCl2 rejection from 91% to 94%. Furthermore, performance testing on a real groundwater sample demonstrates the practical applicability and robust performance of these membranes in real-world water treatment applications.",
       "cited_by_count": 0,
       "topics": [
         "纳滤",
@@ -195,6 +312,7 @@
       "keyword_hits": [
         "nanofiltration",
         "polyamide membrane",
+        "thin-film composite",
         "rejection"
       ],
       "score": 86,
@@ -204,56 +322,377 @@
         "91%",
         "94%"
       ],
-      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；团队：Indian Institute of Technology Kharagpur、Department of Chemical Engineering Indian Institute of Technology Kharagpur Kharagpur India；摘要首句：ABSTRACT The removal of hardness ions (Mg 2+ and Ca 2+ ) remains a critical challenge for nanofiltration membranes in water softening.。",
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；团队：Indian Institute of Technology Kharagpur；摘要首句：The removal of hardness ions (Mg2+ and Ca2+) remains a critical challenge for nanofiltration membranes in water softening.。",
       "id": "doi:10.1002/smll.76883"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7239433748",
-      "openalex_url": "https://openalex.org/W7239433748",
-      "doi": "10.1016/j.memsci.2026.126460",
-      "title": "Early scaling detection in conventional RO and CCRO systems using enhanced osmotic pressure correction",
-      "publication_date": "2026-11-24",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126203",
+      "title": "Corrigendum to “High-permeance polyurethane-polyester nanofiltration membrane for extreme acidic wastewater treatment” [J. Membr. Sci. 759 (2026) MEMSCI 126148]",
+      "publication_date": "2026-12-01",
       "journal": "Journal of Membrane Science",
       "authors": [
-        "Martin Futterlieb",
-        "Stefan Panglisch"
+        "Jianhang Qiu",
+        "Heguo Han",
+        "Zheng Liu",
+        "Linjian Sang",
+        "Jian Han",
+        "Lei Dai",
+        "Yuxuan Sun",
+        "Shenghai Li",
+        "Suobo Zhang"
       ],
-      "first_author": "Martin Futterlieb",
-      "institutions": [
-        "University of Duisburg-Essen",
-        "IWW Water Centre"
-      ],
-      "abstract": "Permeability, determined by dividing permeate flux by the net driving pressure, serves as a crucial parameter for process evaluation, where a decrease indicates increased hydraulic resistance e.g., due to development of scaling layers. However, using permeability as a reliable operating parameter requires detailed knowledge of solution composition and hydrodynamics beyond routinely monitored online parameters. Determining the net driving pressure remains challenging, due to the difficulty in accurately quantifying the transmembrane osmotic pressure. Complex analytical requirements, natural water fluctuations, and non-ideal solution activities make accurate osmotic pressure calculations challenging and error-prone, even when detailed water compositions are known. Consequently, any corrections to osmotic pressure applied in practice, if performed at all, are based on generic, standardized approaches. Yet precise osmotic pressure correction is indispensable for effective scaling detection and monitoring of discontinuous Closed-Circuit Reverse Osmosis (CCRO). Therefore, we demonstrated two feed-water-specific osmotic pressure correction methods: an experimental approach and a mathematical method applying least-squares optimization, both refining established generic functions correlating electrical conductivity with osmotic pressure. Both approaches were evaluated on a pilot scale using commercially available spiral-wound elements treating two distinct water matrices relevant to inland desalination: one prone to CaCO 3 scaling and the other to CaSO 4 scaling. Compared to standard generic corrections, the customized approach showed superior applicability for both conventional continuous operation and CCRO, which is particularly challenging regarding permeability correction. Customized osmotic corrections proved to be the superior choice for detecting incipient CaSO 4 scaling, outperforming all evaluated metrics.",
+      "first_author": "Jianhang Qiu",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "permeance"
+      ],
+      "score": 82,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Corrigendum to “High-permeance polyurethane-polyester nanofiltration membrane for extreme acidic wastewater treatment” [J. Membr. Sci. 759 (2026) MEMSCI 126148]。",
+      "id": "doi:10.1016/j.memsci.2026.126203"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126234",
+      "title": "L-ascorbic acid-modulated interfacial polymerization for high-flux nanofiltration membranes toward PFAS removal and natural water purification",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Kaiyuan Ma",
+        "Bin Liu",
+        "Longchao Zhou",
+        "Shan Niu",
+        "Qianxin Zhang",
+        "Haiou Huang",
+        "Gang Yu"
+      ],
+      "first_author": "Kaiyuan Ma",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "聚酰胺/TFC",
         "脱盐/水处理"
       ],
       "keyword_hits": [
-        "reverse osmosis",
-        "permeability",
-        "desalination"
+        "nanofiltration",
+        "interfacial polymerization"
       ],
-      "score": 86,
+      "score": 82,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：University of Duisburg-Essen、IWW Water Centre；摘要首句：Permeability, determined by dividing permeate flux by the net driving pressure, serves as a crucial parameter for process evaluation, where a decrease indicates increased hydraulic resistance e.g., due to development of scaling…。",
-      "id": "doi:10.1016/j.memsci.2026.126460"
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC / 脱盐/水处理；题名线索：L-ascorbic acid-modulated interfacial polymerization for high-flux nanofiltration membranes toward PFAS removal and natural water purification。",
+      "id": "doi:10.1016/j.memsci.2026.126234"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7240544860",
-      "openalex_url": "https://openalex.org/W7240544860",
-      "doi": "10.1016/j.apsadv.2026.101109",
-      "title": "High-Performance Nanofiltration Membranes Enabled by MXene-g-PDMA for Efficient Mixed Ion Separation",
-      "publication_date": "2026-11-28",
-      "journal": "Applied Surface Science Advances",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126210",
+      "title": "Multiple roles of surfactants in interfacial polymerization for the fabrication of thermally stable nanofiltration membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
       "authors": [
-        "Aidin Bashardoust",
-        "Md. Mushfequr Rahman",
-        "Alireza Shakeri"
+        "Zi-Lu Zhang",
+        "Wan-Ting Lin",
+        "Xiao-Hong Chen",
+        "Jia-Yi Zhou",
+        "Zhi-Kang Xu",
+        "Ling-Shu Wan"
       ],
-      "first_author": "Aidin Bashardoust",
+      "first_author": "Zi-Lu Zhang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "聚酰胺/TFC"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "interfacial polymerization"
+      ],
+      "score": 82,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；题名线索：Multiple roles of surfactants in interfacial polymerization for the fabrication of thermally stable nanofiltration membranes。",
+      "id": "doi:10.1016/j.memsci.2026.126210"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120718",
+      "title": "Theoretical insight of amine monomer structure on interfacial polymerization and microstructure of polyamide membrane",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Sirun Xie",
+        "Chengyi Lan",
+        "Lei Ye",
+        "Ming Wu",
+        "Fengyi Zhang",
+        "Lijun Liang"
+      ],
+      "first_author": "Sirun Xie",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "polyamide membrane",
+        "interfacial polymerization",
+        "desalination"
+      ],
+      "score": 79,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：Theoretical insight of amine monomer structure on interfacial polymerization and microstructure of polyamide membrane。",
+      "id": "doi:10.1016/j.desal.2026.120718"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140310",
+      "title": "Surface functionalization of nanofiltration membrane with sulfonic groups for enhanced water permeance and antifouling performance",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Yingying Liu",
+        "Qiang Zhang",
+        "Ni Zhang",
+        "Yu Jiang",
+        "Meixuan Song",
+        "Haifeng Zhang",
+        "Xinxia Tian"
+      ],
+      "first_author": "Yingying Liu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "permeance"
+      ],
+      "score": 77,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Surface functionalization of nanofiltration membrane with sulfonic groups for enhanced water permeance and antifouling performance。",
+      "id": "doi:10.1016/j.seppur.2026.140310"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140166",
+      "title": "Aggregation-controlled tannic acid-urea system enables ultra-permeability covalent organic network nanofiltration membranes for efficient dye/salt separation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Zhengyu Liu",
+        "Yushu Sui",
+        "Jing Xiao",
+        "Jiamin Wang",
+        "Yudie Qin",
+        "Yimeng Wang",
+        "Anqi Dou",
+        "Zhiwei Zhao",
+        "Jinhui Pang",
+        "Ning Cao"
+      ],
+      "first_author": "Zhengyu Liu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "permeability"
+      ],
+      "score": 77,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Aggregation-controlled tannic acid-urea system enables ultra-permeability covalent organic network nanofiltration membranes for efficient dye/salt separation。",
+      "id": "doi:10.1016/j.seppur.2026.140166"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120698",
+      "title": "Synergistic regulation of nanofiltration membrane pore structure and surface charge by a novel bis-quaternary ammonium salt for efficient Li+/Mg2+ separation",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Yingying Dong",
+        "Jun Wei",
+        "Xinyu Ma",
+        "Shuwei Jia",
+        "Fengrui Yang",
+        "Zhi Wang"
+      ],
+      "first_author": "Yingying Dong",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Synergistic regulation of nanofiltration membrane pore structure and surface charge by a novel bis-quaternary ammonium salt for efficient Li+/Mg2+ separation。",
+      "id": "doi:10.1016/j.desal.2026.120698"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120762",
+      "title": "Geometry-dominated perturbation: Boundary layer instability by square-netting spacers in nanofiltration",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Kang Liu",
+        "Mengqi Zhang",
+        "Juan Tang",
+        "Haiou Huang"
+      ],
+      "first_author": "Kang Liu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Geometry-dominated perturbation: Boundary layer instability by square-netting spacers in nanofiltration。",
+      "id": "doi:10.1016/j.desal.2026.120762"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120668",
+      "title": "Explainable machine learning and Pareto optimization enable data-driven design of COF-TFN nanofiltration membranes for desalination",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Shengnan Hao",
+        "Yulin Ge",
+        "Zhu Fan",
+        "Xiaoman Zhang",
+        "Zhanlin Ji",
+        "Dalei Song",
+        "Yingchao Dong"
+      ],
+      "first_author": "Shengnan Hao",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Explainable machine learning and Pareto optimization enable data-driven design of COF-TFN nanofiltration membranes for desalination。",
+      "id": "doi:10.1016/j.desal.2026.120668"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120763",
+      "title": "Construction of high-selectivity antifouling nanofiltration membranes through layer-by-layer assembly and in-situ fabrication of ZIF-8",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Jiaxue Zhang",
+        "Yingbo Chen",
+        "Pengcheng Wang",
+        "Yanling Fang",
+        "Guangcun Liu",
+        "Liangliang Li"
+      ],
+      "first_author": "Jiaxue Zhang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "selectivity",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Construction of high-selectivity antifouling nanofiltration membranes through layer-by-layer assembly and in-situ fabrication of ZIF-8。",
+      "id": "doi:10.1016/j.desal.2026.120763"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.advmem.2026.100251",
+      "title": "Bridging mechanism and fabrication: New horizons in nanofiltration membranes for ion separation",
+      "publication_date": "2026-12-01",
+      "journal": "Advanced Membranes",
+      "authors": [
+        "Jia Shi",
+        "Weijie Song",
+        "Ziqian Hua",
+        "Ziran Su",
+        "Xiangrong Chen",
+        "Shichao Feng",
+        "Yinhua Wan",
+        "Wenpeng Yuan",
+        "Jianquan Luo"
+      ],
+      "first_author": "Jia Shi",
       "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
@@ -265,11 +704,231 @@
         "nanofiltration",
         "ion separation"
       ],
-      "score": 82,
+      "score": 74,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；题名线索：High-Performance Nanofiltration Membranes Enabled by MXene-g-PDMA for Efficient Mixed Ion Separation。",
-      "id": "doi:10.1016/j.apsadv.2026.101109"
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；题名线索：Bridging mechanism and fabrication: New horizons in nanofiltration membranes for ion separation。",
+      "id": "doi:10.1016/j.advmem.2026.100251"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120620",
+      "title": "Piperazine derivatives monomer-based TFC nanofiltration membranes with enhanced mineral/organic selectivity for efficient surface water purification",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Xuewu Zhu",
+        "Xiaowen Zhang",
+        "Xiangfeng Jia",
+        "Yixuan Li",
+        "Wenxin Yan",
+        "Feiyue Ge",
+        "Feilong Zhang",
+        "Xinwei Kang",
+        "Yongshan Ma",
+        "Daliang Xu"
+      ],
+      "first_author": "Xuewu Zhu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "selectivity",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Piperazine derivatives monomer-based TFC nanofiltration membranes with enhanced mineral/organic selectivity for efficient surface water purification。",
+      "id": "doi:10.1016/j.desal.2026.120620"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126238",
+      "title": "Construction of fluorinated microdomains on polyamide surfaces via two-step interfacial polymerization strategy to optimize antifouling performance of reverse osmosis membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Hanjing Xue",
+        "Houkang Pu",
+        "Xiaojuan Wang",
+        "Huacheng Xu",
+        "Yijun Huang",
+        "Yan Zhang",
+        "Weizheng Zhang",
+        "Xinyan Wang",
+        "Congjie Gao",
+        "Xueli Gao"
+      ],
+      "first_author": "Hanjing Xue",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "reverse osmosis",
+        "interfacial polymerization"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：Construction of fluorinated microdomains on polyamide surfaces via two-step interfacial polymerization strategy to optimize antifouling performance of reverse osmosis membranes。",
+      "id": "doi:10.1016/j.memsci.2026.126238"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.182304",
+      "title": "Hierarchical dual-crosslinked alginate interlayer for structurally uniform thin-film composite nanofiltration membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Ho Jun Lee",
+        "Mun Suk Seong",
+        "Kyungwon Seo",
+        "Cheol Lee",
+        "Chanwung Mun",
+        "Hyosung An",
+        "Jong Suk Lee"
+      ],
+      "first_author": "Ho Jun Lee",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "聚酰胺/TFC"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "thin-film composite"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；题名线索：Hierarchical dual-crosslinked alginate interlayer for structurally uniform thin-film composite nanofiltration membranes。",
+      "id": "doi:10.1016/j.cej.2026.182304"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120676",
+      "title": "A multimodal convolutional neural network trained by in-situ OCT characterization for dynamic structural prediction of nanofiltration fouling",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Wentao Shang",
+        "Yimin Zeng",
+        "Fengnan Xiao",
+        "Maogang Wu",
+        "Yuchen Wang",
+        "Zhe Yang",
+        "Jinghan He",
+        "Feiyun Sun"
+      ],
+      "first_author": "Wentao Shang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：A multimodal convolutional neural network trained by in-situ OCT characterization for dynamic structural prediction of nanofiltration fouling。",
+      "id": "doi:10.1016/j.desal.2026.120676"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120643",
+      "title": "Preparation of temperature-responsive PPTA/PA@[PNIPAM-PEGMA-PEI] nanofiltration membranes for high-temperature separation",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Yiyang Zhang",
+        "Xiaoming Hu",
+        "Fangrong Tian",
+        "Dinghe Yan",
+        "Yutong Cao",
+        "Chun Wang",
+        "Jingjing Yan",
+        "Dawei Ji",
+        "Haolong Xue",
+        "Changfa Xiao"
+      ],
+      "first_author": "Yiyang Zhang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Preparation of temperature-responsive PPTA/PA@[PNIPAM-PEGMA-PEI] nanofiltration membranes for high-temperature separation。",
+      "id": "doi:10.1016/j.desal.2026.120643"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120626",
+      "title": "Nanofiltration-assisted electro-Fenton treatment of pharmaceuticals in real surface water: Matrix conditioning for energy-efficient concentrate treatment",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Alexandre Giacobbo",
+        "Louidi L. Albornoz",
+        "Raíssa E. Guimarães",
+        "Marco A.S. Rodrigues",
+        "Andréa M. Bernardes",
+        "Salatiel W. da Silva"
+      ],
+      "first_author": "Alexandre Giacobbo",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 74,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Nanofiltration-assisted electro-Fenton treatment of pharmaceuticals in real surface water: Matrix conditioning for energy-efficient concentrate treatment。",
+      "id": "doi:10.1016/j.desal.2026.120626"
     },
     {
       "source_db": "OpenAlex",
@@ -305,57 +964,46 @@
       "id": "doi:10.1021/acs.est.6c11075"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239382362",
-      "openalex_url": "https://openalex.org/W7239382362",
-      "doi": "10.1021/acsami.6c18638",
-      "title": "Harnessing Weak Intermolecular Interactions for Efficient PFOA Capture in a Fluorine-Rich Three-Dimensional Covalent Organic Framework Membrane",
-      "publication_date": "2026-11-24",
-      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source_db": "OpenAlex",
+      "openalex_id": "W7240071464",
+      "openalex_url": "https://openalex.org/W7240071464",
+      "doi": "10.1016/j.memsci.2026.126472",
+      "title": "Sodium cumene sulfonate-mediated regulation of monomer diffusion for tailoring polyamide nanofiltration membranes",
+      "publication_date": "2026-11-27",
+      "journal": "Journal of Membrane Science",
       "authors": [
-        "Mahira Bashri",
-        "Abdul Khayum Mohammed",
-        "Matthew A. Addicoat",
-        "Liaqat Ali",
-        "Muhammad Shiraz Ali",
-        "Sabu Varghese",
-        "Emad Alhseinat",
-        "Virender K. Sharma",
-        "Blaž Belec",
-        "Dinesh Shetty"
+        "Xuewu Zhu",
+        "Xiaowen Zhang",
+        "Shuangcheng Xu",
+        "Xiangfeng Jia",
+        "Yu Xing",
+        "Xinwei Kang",
+        "Feihong Wang",
+        "Yongshan Ma",
+        "LUO Congwei",
+        "Daliang Xu"
       ],
-      "first_author": "Mahira Bashri",
+      "first_author": "Xuewu Zhu",
       "institutions": [
-        "Khalifa University of Science and Technology",
-        "Nottingham Trent University",
-        "New York University Abu Dhabi",
-        "University of Miami",
-        "University of Nova Gorica",
-        "Khalifa University of Science & Technology , , ,",
-        "Nottingham Trent University , , Clifton Lane , ,",
-        "New York University Abu Dhabi (NYUAD) , , Saadiyat Island , ,",
-        "University of Miami , , Coral Gables , ,",
-        "University of Nova Gorica , , Vipavska 11c , ,"
+        "State Key Laboratory of Separation Membranes and Membrane Processes",
+        "Shandong Jianzhu University",
+        "Yancheng Institute of Technology",
+        "Harbin Institute of Technology"
       ],
-      "abstract": "Abstract Three-dimensional covalent organic framework (3D-COF) membranes with open porosity represent a promising class of next-generation materials, particularly for selective molecular separations. In this work, we synthesized a fluorinated 3D-COF membrane (Tam-Tfta) via a liquid–liquid interfacial polymerization reaction for the efficient removal of perfluorooctanoic acid (PFOA). Owing to the abundance of fluorine functional groups within the COF backbone, the membrane achieved quantitative sequestration of PFOA from wastewater at environmentally relevant concentrations (1.0 μg L–1), while maintaining a high water permeance of ∼40 L m–2 h–1 bar–1. Mechanistic analysis reveals that the 3D-COF membrane enables favorable, orientation-assisted interactions within its pores, facilitating effective capture of amphiphilic PFOA molecules in contaminated water. This work represents one of the first demonstrations of a pure 3D COF membrane specifically engineered for removing PFAS.",
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "COF/MOF膜",
+        "纳滤",
         "聚酰胺/TFC"
       ],
       "keyword_hits": [
-        "cof membrane",
-        "covalent organic framework membrane",
-        "interfacial polymerization",
-        "permeance"
+        "nanofiltration"
       ],
-      "score": 72,
+      "score": 71,
       "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "40 L m–2 h–1 bar–1"
-      ],
-      "brief": "定位：核心膜分离；主题：COF/MOF膜 / 聚酰胺/TFC；团队：Khalifa University of Science and Technology、Nottingham Trent University；摘要首句：Abstract Three-dimensional covalent organic framework (3D-COF) membranes with open porosity represent a promising class of next-generation materials, particularly for selective molecular separations.。",
-      "id": "doi:10.1021/acsami.6c18638"
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；团队：State Key Laboratory of Separation Membranes and Membrane Processes、Shandong Jianzhu University；题名线索：Sodium cumene sulfonate-mediated regulation of monomer diffusion for tailoring polyamide nanofiltration membranes。",
+      "id": "doi:10.1016/j.memsci.2026.126472"
     },
     {
       "source_db": "OpenAlex",
@@ -404,42 +1052,465 @@
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1021/acs.est.6c10661",
-      "title": "Decoupling Physical Effects in the Interfacial Polymerization of Polyamide Membranes",
-      "publication_date": "2026-11-26",
-      "journal": "Environmental Science &amp; Technology",
+      "doi": "10.1016/j.memsci.2026.126209",
+      "title": "From burst polymerization to diffusion-regulated growth: Acetic acid controls piperazine supply in nanofiltration",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
       "authors": [
-        "Noa Ram",
-        "Adi M. Ben-Zvi",
-        "Menachem Elimelech",
-        "Guy Z. Ramon",
-        "Tamar Segal-Peretz"
+        "Feihong Wang",
+        "Xutao Long",
+        "Zhihan Zhang",
+        "Ruoxi Zheng",
+        "Tianming Chen",
+        "Yongshan Ma",
+        "Xuewu Zhu"
       ],
-      "first_author": "Noa Ram",
-      "institutions": [
-        "Technion─Israel Institute of Technology , , ,",
-        "Rice University , , , ,"
+      "first_author": "Feihong Wang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
       ],
-      "abstract": "Abstract Interfacial polymerization (IP) is widely used to fabricate thin films, including polyamide (PA) for reverse osmosis (RO) desalination membranes. In this process, m-phenylenediamine (MPD) diffuses across a liquid–liquid interface into the organic phase and reacts exothermically with trimesoyl chloride (TMC) to form a thin film. Because common additives simultaneously affect monomer transport and interfacial tension (IFT), isolating the physical parameters governing interfacial instability, film morphology, and membrane formation remains challenging. Here, we decouple these parameters by comparing two common additives, sodium dodecyl sulfate (SDS) and ethyl acetate (EA), at concentrations that yield identical IFT, thereby creating comparable initial susceptibility to instability but distinct MPD transport rates. UV–vis measurements show that EA-modulated IP significantly enhances MPD transport, while particle tracking via confocal microscopy reveals stronger interfacial instabilities. Accordingly, EA-modulated IP produces more crumpled surfaces than SDS-modulated IP, consistent with an established instability-morphology phase diagram, demonstrating that polymerization rate alone can drive the system from stable to unstable regimes. These morphological changes translate into membrane performance, with EA-modified membranes exhibiting higher water permeance without compromising salt rejection. Overall, this work establishes a systematic framework for decoupling physical attributes governing IP and a strategy for rationally leveraging additives to control film morphology and membrane performance.",
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：From burst polymerization to diffusion-regulated growth: Acetic acid controls piperazine supply in nanofiltration。",
+      "id": "doi:10.1016/j.memsci.2026.126209"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126241",
+      "title": "Explainable machine-learning predicts non-polar organic solvent nanofiltration performance for the n-hexane system",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Jian Li",
+        "Bao-Sheng Huang",
+        "Song-Chen Li",
+        "Song-Hui Zhi",
+        "Zi-Meng Xu",
+        "Lu-Nan Zhong",
+        "Chi Zhang",
+        "Pan-Pan Zhang",
+        "Ming Xue",
+        "Yi Li"
+      ],
+      "first_author": "Jian Li",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "有机溶剂纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "organic solvent nanofiltration"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 有机溶剂纳滤；题名线索：Explainable machine-learning predicts non-polar organic solvent nanofiltration performance for the n-hexane system。",
+      "id": "doi:10.1016/j.memsci.2026.126241"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126215",
+      "title": "Scalable fabrication of semicrystalline poly(ether ether ketone) hollow fiber nanofiltration membranes for efficient dye/salt separation under harsh conditions",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Fei Xu",
+        "Zhengbo Wu",
+        "Xiaohan Mei",
+        "Yunhe Xing",
+        "Yu Wang",
+        "Jiahao Cui",
+        "Xiaoping Lu",
+        "Shuling Zhang",
+        "Yanchao Yang",
+        "Guibin Wang",
+        "Jiashuang Luan"
+      ],
+      "first_author": "Fei Xu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Scalable fabrication of semicrystalline poly(ether ether ketone) hollow fiber nanofiltration membranes for efficient dye/salt separation under harsh conditions。",
+      "id": "doi:10.1016/j.memsci.2026.126215"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memlet.2026.100131",
+      "title": "Thermally stable Ti-hybrid layer solvent-tolerant nanofiltration membranes functionalized via atmospheric-pressure molecular layer deposition",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science Letters",
+      "authors": [
+        "Francesco Catalini",
+        "Harpreet Sondhi",
+        "Michiel Nijboer",
+        "Alex D. Borger",
+        "Arian Nijmeijer",
+        "Fred Roozeboom",
+        "Mikhael Bechelany",
+        "Serena Gabrielli",
+        "Alexey Kovalgin",
+        "Mieke W.J. Luiten-Olieman"
+      ],
+      "first_author": "Francesco Catalini",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Thermally stable Ti-hybrid layer solvent-tolerant nanofiltration membranes functionalized via atmospheric-pressure molecular layer deposition。",
+      "id": "doi:10.1016/j.memlet.2026.100131"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126217",
+      "title": "Poly(amidoamine) dendrimer as molecular bridge in COF membranes: Simultaneously boosting proton conductivity, mechanical strength, and H2 barrier property",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Shiyi Zhu",
+        "Liufei Wei",
+        "Xu Dong",
+        "Zitian Zhou",
+        "Haocheng Sun",
+        "Yonglei Teng",
+        "Hong Wu",
+        "Zhongyi Jiang"
+      ],
+      "first_author": "Shiyi Zhu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "cof membrane"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；题名线索：Poly(amidoamine) dendrimer as molecular bridge in COF membranes: Simultaneously boosting proton conductivity, mechanical strength, and H2 barrier property。",
+      "id": "doi:10.1016/j.memsci.2026.126217"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140312",
+      "title": "Oligo(ethylene oxide)-functionalized graphene oxide membranes with precisely tailored nanochannels for efficient Li+/Mg2+ separation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Yong Zhu",
+        "Li Yang",
+        "Hao Deng",
+        "Ying Wang",
+        "Yu Zheng",
+        "Xuan Wang",
+        "Runnan Zhang",
+        "Zhongyi Jiang"
+      ],
+      "first_author": "Yong Zhu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "二维层状膜",
+        "纳米通道/限域传输"
+      ],
+      "keyword_hits": [
+        "graphene oxide membrane",
+        "nanochannel"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：二维层状膜 / 纳米通道/限域传输；题名线索：Oligo(ethylene oxide)-functionalized graphene oxide membranes with precisely tailored nanochannels for efficient Li+/Mg2+ separation。",
+      "id": "doi:10.1016/j.seppur.2026.140312"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140113",
+      "title": "Pressure-assisted assembly of Tris-phenol-intercalated graphene oxide membranes for efficient isopropanol dehydration",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Hongfen Zuo",
+        "Qilin Wei",
+        "Yingxian Wang",
+        "Yan Zhang",
+        "Genghao Gong"
+      ],
+      "first_author": "Hongfen Zuo",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "二维层状膜",
+        "离子筛分"
+      ],
+      "keyword_hits": [
+        "graphene oxide membrane",
+        "dehydration"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：二维层状膜 / 离子筛分；题名线索：Pressure-assisted assembly of Tris-phenol-intercalated graphene oxide membranes for efficient isopropanol dehydration。",
+      "id": "doi:10.1016/j.seppur.2026.140113"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140141",
+      "title": "Rigid flavonoid polyphenol—quercetin regulated interfacial polymerization toward high-flux organic solvent reverse osmosis membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Shuo He",
+        "Weijia Song",
+        "Enlin Wang",
+        "Can Li",
+        "Xinyi Chen",
+        "Na Cai",
+        "Baowei Su"
+      ],
+      "first_author": "Shuo He",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
         "聚酰胺/TFC",
         "脱盐/水处理"
       ],
       "keyword_hits": [
-        "salt rejection",
         "reverse osmosis",
-        "polyamide membrane",
-        "interfacial polymerization",
-        "permeance",
-        "rejection",
-        "desalination"
+        "interfacial polymerization"
       ],
-      "score": 71,
+      "score": 69,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；团队：Technion─Israel Institute of Technology , , ,、Rice University , , , ,；摘要首句：Abstract Interfacial polymerization (IP) is widely used to fabricate thin films, including polyamide (PA) for reverse osmosis (RO) desalination membranes.。",
-      "id": "doi:10.1021/acs.est.6c10661"
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：Rigid flavonoid polyphenol—quercetin regulated interfacial polymerization toward high-flux organic solvent reverse osmosis membranes。",
+      "id": "doi:10.1016/j.seppur.2026.140141"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126208",
+      "title": "Elucidating the evolving mechanisms of PFAS rejection by polyamide membranes under dynamic streams: An adaptive machine learning approach",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Jiayuan Xu",
+        "Zihang Zhao",
+        "Zhiguo Zhao",
+        "Xin Li",
+        "Lijun Liang",
+        "Chuan Gu"
+      ],
+      "first_author": "Jiayuan Xu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC"
+      ],
+      "keyword_hits": [
+        "polyamide membrane",
+        "rejection"
+      ],
+      "score": 68,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC；题名线索：Elucidating the evolving mechanisms of PFAS rejection by polyamide membranes under dynamic streams: An adaptive machine learning approach。",
+      "id": "doi:10.1016/j.memsci.2026.126208"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126189",
+      "title": "Tailoring local polar microenvironments in polyamide reverse osmosis membranes for enhanced micropollutant rejection and fouling resistance",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Yingying Zhao",
+        "Wei Shao",
+        "Lu Gao",
+        "Yanyan Liu",
+        "Zhaojing Jing",
+        "Haitao Wang",
+        "Dong Zhang",
+        "Na Chang"
+      ],
+      "first_author": "Yingying Zhao",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "reverse osmosis",
+        "rejection"
+      ],
+      "score": 68,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：脱盐/水处理；题名线索：Tailoring local polar microenvironments in polyamide reverse osmosis membranes for enhanced micropollutant rejection and fouling resistance。",
+      "id": "doi:10.1016/j.memsci.2026.126189"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.183692",
+      "title": "Scalable nanofiltration membranes enabled by diffusion-regulated interfacial polymerization for selective antibiotic removal and salt passage",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Mengzhao Liu",
+        "Hong Chi",
+        "Caiyi Xiao",
+        "Siqi Liu",
+        "Liwei Niu",
+        "Xuewu Zhu"
+      ],
+      "first_author": "Mengzhao Liu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "聚酰胺/TFC"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "interfacial polymerization"
+      ],
+      "score": 67,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；题名线索：Scalable nanofiltration membranes enabled by diffusion-regulated interfacial polymerization for selective antibiotic removal and salt passage。",
+      "id": "doi:10.1016/j.cej.2026.183692"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120628",
+      "title": "End-to-end management of membrane distillation for oily wastewater desalination: tailoring polyamide membranes, monitoring fouling dynamics, and implementing cleaning protocols",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Xiangjun Liao",
+        "Yuxiao Tian",
+        "Shasha Feng",
+        "Lei Yao",
+        "Patricia Luis",
+        "Feiyun Sun",
+        "Weijie Peng",
+        "Yuan Liao"
+      ],
+      "first_author": "Xiangjun Liao",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "polyamide membrane",
+        "desalination"
+      ],
+      "score": 66,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：End-to-end management of membrane distillation for oily wastewater desalination: tailoring polyamide membranes, monitoring fouling dynamics, and implementing cleaning protocols。",
+      "id": "doi:10.1016/j.desal.2026.120628"
+    },
+    {
+      "source_db": "OpenAlex + Crossref",
+      "openalex_id": "W7240925846",
+      "openalex_url": "https://openalex.org/W7240925846",
+      "doi": "10.1038/s41598-026-81328-w",
+      "title": "Leaching chemistry controls lithium selectivity in nanofiltration of spent-battery black-mass leachates",
+      "publication_date": "2026-11-29",
+      "journal": "Scientific Reports",
+      "authors": [
+        "Mamoona Alam",
+        "Bart Van der Bruggen",
+        "Muhammad Ahsan Khan",
+        "Haifa Essa Alfassam",
+        "Mostafa Ragab Abukhadra",
+        "Mohammad Ibrahim",
+        "Haifa E. Alfassam",
+        "Mostafa R. Abukhadra"
+      ],
+      "first_author": "Mamoona Alam",
+      "institutions": [
+        "Abdul Wali Khan University Mardan",
+        "KU Leuven",
+        "VSB - Technical University of Ostrava",
+        "Korea University",
+        "Princess Nourah bint Abdulrahman University",
+        "United Arab Emirates University"
+      ],
+      "abstract": "The sustainable recovery of lithium from spent lithium-ion batteries (LIBs) is essential for securing critical raw materials and advancing circular economy in battery manufacturing. Although nanofiltration has shown promising results for lithium separation from synthetic solutions, its performance with complex real LIBs leachates generated by black mass via different leaching routes remains largely unexplored. In this present study four commercial nanofiltration membranes (NF-90 as CNF-1, XN-45 as CNF-2, NF-270 as CNF-3, and NFW as CNF-4) were investigated for lithium recovery from real spent LIBs leachates produced by conventional mineral acids leaching (HCl/H₂O₂ and H₂SO₄/H₂O₂) and green organic acids-based extraction systems (Pomegranate peel and Green tea). Performance of all membranes was assessed by comparing lithium permeation with the rejection of co-existing transition metal ions, including Co⁺ 2 , Ni⁺², Mn⁺², Cu⁺², and Cd⁺². Mineral acids leaching produced substantially higher lithium concentrations than green extractions, resulting in improved membranes productivity and lithium recovery. All membranes preferentially transported monovalent lithium while effectively rejecting multivalent ions through the combined effects of steric hindrance and charge dependent interactions. CNF-2 and CNF-3 exhibited the highest lithium permeation, whereas CNF-1 and CNF-4 provided superior rejection of competing multivalent ions, highlighting the balance between lithium recovery and removal of multivalent ions. The composition of the leachate significantly influenced membrane performance, demonstrating that upstream leaching chemistry is a critical factor in downstream membrane separation. These findings establish the feasibility of conventional hydrometallurgical leaching with commercial nanofiltration for lithium recovery from real spent LIBs and provide a practical framework for developing sustainable membrane-based recycling technologies.",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分",
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "selectivity",
+        "rejection"
+      ],
+      "score": 66,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；团队：Abdul Wali Khan University Mardan、KU Leuven；摘要首句：The sustainable recovery of lithium from spent lithium-ion batteries (LIBs) is essential for securing critical raw materials and advancing circular economy in battery manufacturing.。",
+      "id": "doi:10.1038/s41598-026-81328-w"
     },
     {
       "source_db": "OpenAlex + Crossref",
@@ -475,7 +1546,7 @@
       "id": "doi:10.1021/acs.iecr.6c04779"
     },
     {
-      "source_db": "OpenAlex + Crossref",
+      "source_db": "OpenAlex",
       "openalex_id": "W7239889888",
       "openalex_url": "https://openalex.org/W7239889888",
       "doi": "10.1126/sciadv.aeg9915",
@@ -495,10 +1566,9 @@
       ],
       "first_author": "Zihan Liu",
       "institutions": [
-        "Harbin Institute of Technology",
-        "State Key Laboratory of Urban-rural Water Resource and Environment, Harbin Institute of Technology, 73 Huanghe Road, Nangang District, Harbin, China."
+        "Harbin Institute of Technology"
       ],
-      "abstract": "Efficient separation of lithium ions (Li + ) from magnesium ions (Mg 2+ ) remains a central challenge for direct lithium extraction from salt lake brines due to their similar physicochemical properties. Inspired by biological ion channels, biomimetic membranes have been explored to improve Li + /Mg 2+ separation. However, most biomimetic membranes focus primarily on introducing recognition sites while overlooking the structural features of biological channels, particularly the continuous arrangement of coordination sites that facilitates efficient ion transport. Here, inspired by the continuous carbonyl coordination structure of the KcsA ion channel, 4-formylbenzo-15-crown-5 ether was periodically grafted onto poly(vinyl alcohol) (PVA) chains and integrated with MXene nanosheets to construct two-dimensional interlayer channels with continuously aligned crown ether recognition sites. This architecture shifts Li + transport from random diffusion to successive site-to-site hopping, reducing the effective transport energy barrier. The resulting biomimetic MXene membrane achieves a Li + flux of 0.12 mol·m −2 ·h −1 with Li + /Mg 2+ selectivity of 109 and performs effectively across various salt lake brines.",
+      "abstract": "Efficient separation of lithium ions (Li+) from magnesium ions (Mg2+) remains a central challenge for direct lithium extraction from salt lake brines due to their similar physicochemical properties. Inspired by biological ion channels, biomimetic membranes have been explored to improve Li+/Mg2+ separation. However, most biomimetic membranes focus primarily on introducing recognition sites while overlooking the structural features of biological channels, particularly the continuous arrangement of coordination sites that facilitates efficient ion transport. Here, inspired by the continuous carbonyl coordination structure of the KcsA ion channel, 4-formylbenzo-15-crown-5 ether was periodically grafted onto poly(vinyl alcohol) (PVA) chains and integrated with MXene nanosheets to construct two-dimensional interlayer channels with continuously aligned crown ether recognition sites. This architecture shifts Li+ transport from random diffusion to successive site-to-site hopping, reducing the effective transport energy barrier. The resulting biomimetic MXene membrane achieves a Li+ flux of 0.12 mol·m-2·h-1 with Li+/Mg2+ selectivity of 109 and performs effectively across various salt lake brines.",
       "cited_by_count": 0,
       "topics": [
         "二维层状膜",
@@ -511,8 +1581,254 @@
       "score": 66,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：二维层状膜 / 离子筛分；团队：Harbin Institute of Technology、State Key Laboratory of Urban-rural Water Resource and Environment, Harbin Institute of Technology, 73 Huanghe Road, Nangang District, Harbin, China.；摘要首句：Efficient separation of lithium ions (Li + ) from magnesium ions (Mg 2+ ) remains a central challenge for direct lithium extraction from salt lake brines due to their similar physicochemical properties.。",
+      "brief": "定位：核心膜分离；主题：二维层状膜 / 离子筛分；团队：Harbin Institute of Technology；摘要首句：Efficient separation of lithium ions (Li+) from magnesium ions (Mg2+) remains a central challenge for direct lithium extraction from salt lake brines due to their similar physicochemical properties.。",
       "id": "doi:10.1126/sciadv.aeg9915"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140033",
+      "title": "HPVBC-HPAMAM based dual-hyperbranched polymeric nanoparticle crosslinked positively charged nanofiltration membrane for efficient amino acid separation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Shaoqi Zhang",
+        "Yuanyuan Tang",
+        "Quangang Cheng",
+        "Kaiqiang Cao",
+        "Baoku Zhu",
+        "Ziran Zhu"
+      ],
+      "first_author": "Shaoqi Zhang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：HPVBC-HPAMAM based dual-hyperbranched polymeric nanoparticle crosslinked positively charged nanofiltration membrane for efficient amino acid separation。",
+      "id": "doi:10.1016/j.seppur.2026.140033"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.141124",
+      "title": "Fluorination engineering toward high-flux and antifouling nanofiltration membrane for Li+/Mg2+ separation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Beixi Jia",
+        "Tong Ren",
+        "Wangluo Liu",
+        "Jiaqi Ji",
+        "Rui Ding",
+        "Jialu Yuan",
+        "Hanqi Lin",
+        "Ying Wang",
+        "Yong Zhu",
+        "Xiaoye Guan",
+        "Runnan Zhang",
+        "Zhongyi Jiang"
+      ],
+      "first_author": "Beixi Jia",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Fluorination engineering toward high-flux and antifouling nanofiltration membrane for Li+/Mg2+ separation。",
+      "id": "doi:10.1016/j.seppur.2026.141124"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140309",
+      "title": "Interfacial tension mediated assembly for covalent organic framework membrane with hydrogen-bond networks for Rebaudioside M separation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Haoyun Hu",
+        "Shiyao Qiu",
+        "Xiaohe Tian",
+        "Yuqing Zhang",
+        "Shanshan Lu",
+        "Chuanwen Yan",
+        "Yake Zhai",
+        "Zengqiang Wei",
+        "Hao Guo",
+        "Liping Jiang",
+        "Jianhua Qiu"
+      ],
+      "first_author": "Haoyun Hu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "covalent organic framework membrane"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；题名线索：Interfacial tension mediated assembly for covalent organic framework membrane with hydrogen-bond networks for Rebaudioside M separation。",
+      "id": "doi:10.1016/j.seppur.2026.140309"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140109",
+      "title": "A tin disulfide/vanadium carbide MXene@cellulose acetate-nanofiltration (SnS2/V2CTx@CA-NF) membrane for photocatalytic degradation of perfluorononanoic acid (PFNA)",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Valentia Pheladi Letswalo",
+        "Thollwana Andretta Makhetha",
+        "Mathapelo Pearl Seopela",
+        "Anthony Szymczyk",
+        "Soraya Phumzile Malinga"
+      ],
+      "first_author": "Valentia Pheladi Letswalo",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "硫属二维材料"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 硫属二维材料；题名线索：A tin disulfide/vanadium carbide MXene@cellulose acetate-nanofiltration (SnS2/V2CTx@CA-NF) membrane for photocatalytic degradation of perfluorononanoic acid (PFNA)。",
+      "id": "doi:10.1016/j.seppur.2026.140109"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.139975",
+      "title": "Covalent organic framework interlayered polyamide films for advanced nanofiltration",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Shuangqiao Han",
+        "Xueqi Tao",
+        "Yuping Tong",
+        "Pengjia Zhu",
+        "Guang Yuan",
+        "Weiying Wang",
+        "Rui Li",
+        "Huixian Wang",
+        "Xiao Wang"
+      ],
+      "first_author": "Shuangqiao Han",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Covalent organic framework interlayered polyamide films for advanced nanofiltration。",
+      "id": "doi:10.1016/j.seppur.2026.139975"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140056",
+      "title": "pH-controlled assembly of graphene oxide/nitrogen-doped graphene quantum dots membranes for enhanced nanofiltration performance",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Julian Noah D. Trinidad",
+        "Hannah Faye M. Austria",
+        "Gabriel V. Carballo",
+        "R.D. Hope T. Cayron",
+        "Lemmuel L. Tayo",
+        "Wei-Song Hung",
+        "Chien-Te Hsieh",
+        "Kueir-Rarn Lee",
+        "Juin-Yih Lai"
+      ],
+      "first_author": "Julian Noah D. Trinidad",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：pH-controlled assembly of graphene oxide/nitrogen-doped graphene quantum dots membranes for enhanced nanofiltration performance。",
+      "id": "doi:10.1016/j.seppur.2026.140056"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140111",
+      "title": "Isopropanol-assisted oxidative reconstruction of commercial polyamide nanofiltration membranes for selective organic matter removal from surface water",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Feilong Zhang",
+        "Yixuan Li",
+        "Meng Li",
+        "Wenxing Yan",
+        "Xiaozhen Lu",
+        "Daoji Wu",
+        "Jun Liu",
+        "Qinghao He",
+        "Feihong Wang",
+        "Xuewu Zhu"
+      ],
+      "first_author": "Feilong Zhang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "聚酰胺/TFC"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 64,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；题名线索：Isopropanol-assisted oxidative reconstruction of commercial polyamide nanofiltration membranes for selective organic matter removal from surface water。",
+      "id": "doi:10.1016/j.seppur.2026.140111"
     },
     {
       "source_db": "OpenAlex",
@@ -547,19 +1863,255 @@
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1038/s41598-026-81328-w",
-      "title": "Leaching chemistry controls lithium selectivity in nanofiltration of spent-battery black-mass leachates",
-      "publication_date": "2026-11-29",
-      "journal": "Scientific Reports",
+      "doi": "10.1016/j.seppur.2026.139974",
+      "title": "Does high-flux thin-film composite membrane with limited salt rejection ensure micropollutant and trace metal safety in drinking water production?",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
       "authors": [
-        "Mamoona Alam",
-        "Bart Van der Bruggen",
-        "Muhammad Ahsan Khan",
-        "Haifa E. Alfassam",
-        "Mostafa R. Abukhadra",
-        "Mohammad Ibrahim"
+        "Ajay Dilip Surwade",
+        "Dinesh Bahadursing Vasave",
+        "Kunal Sharma",
+        "Brahmarshi Shastri",
+        "Manas Ranjan Puhan",
+        "Santanu Karan"
       ],
-      "first_author": "Mamoona Alam",
+      "first_author": "Ajay Dilip Surwade",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "salt rejection",
+        "thin-film composite",
+        "rejection"
+      ],
+      "score": 63,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：Does high-flux thin-film composite membrane with limited salt rejection ensure micropollutant and trace metal safety in drinking water production?。",
+      "id": "doi:10.1016/j.seppur.2026.139974"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126226",
+      "title": "In-situ HER flotation coupled superwetting membrane for high-flux and antifouling oil/water emulsion separation",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Ganjunjie Ding",
+        "Kaili Jin",
+        "Xinyu Li",
+        "Liujun Pei",
+        "Hongjuan Zhang",
+        "Qun Yang",
+        "Shuaitong Liang",
+        "Lihui Xu",
+        "Jiping Wang"
+      ],
+      "first_author": "Ganjunjie Ding",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分"
+      ],
+      "keyword_hits": [
+        "ion separation"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分；题名线索：In-situ HER flotation coupled superwetting membrane for high-flux and antifouling oil/water emulsion separation。",
+      "id": "doi:10.1016/j.memsci.2026.126226"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126260",
+      "title": "Sustainable kaolin/cellulose nanofiber composite membranes for efficient oil-water emulsion separation with favorable antifouling performance",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Hanlong Wu",
+        "Atian Xie",
+        "Jiuyun Cui",
+        "Chengcai Li",
+        "Quan Li",
+        "Jun Chen"
+      ],
+      "first_author": "Hanlong Wu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分"
+      ],
+      "keyword_hits": [
+        "ion separation"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分；题名线索：Sustainable kaolin/cellulose nanofiber composite membranes for efficient oil-water emulsion separation with favorable antifouling performance。",
+      "id": "doi:10.1016/j.memsci.2026.126260"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126195",
+      "title": "Engineering macroporous membranes from renewable tannic acid: Conformational rigidification and fiber trimming for high-flux emulsion separation",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Jie Yang",
+        "Hao Sun",
+        "Fulin Yang",
+        "Ziyu Wang",
+        "Yuan Zou",
+        "Defa Hou",
+        "Xiaojian Zhou",
+        "Xu Lin",
+        "Guanben Du"
+      ],
+      "first_author": "Jie Yang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分"
+      ],
+      "keyword_hits": [
+        "ion separation"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分；题名线索：Engineering macroporous membranes from renewable tannic acid: Conformational rigidification and fiber trimming for high-flux emulsion separation。",
+      "id": "doi:10.1016/j.memsci.2026.126195"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.fbp.2026.10.010",
+      "title": "Desalination and flavor improvement of fish sauce via electrodialysis with charge-selective nanofiltration membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Food and Bioproducts Processing",
+      "authors": [
+        "Xiaoru Feng",
+        "Jale Su",
+        "Xianbing Xu",
+        "Rina Wu",
+        "Guowan Su",
+        "Ling Zhang"
+      ],
+      "first_author": "Xiaoru Feng",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "desalination"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Desalination and flavor improvement of fish sauce via electrodialysis with charge-selective nanofiltration membranes。",
+      "id": "doi:10.1016/j.fbp.2026.10.010"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126186",
+      "title": "Tunable covalent organic framework nanosheet membranes via secondary amine monomer incorporation for enhanced proton conductivity and stability",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Mengyuan Zou",
+        "Meiling Zhao",
+        "Qianting Huang",
+        "Shaokun Tang"
+      ],
+      "first_author": "Mengyuan Zou",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "二维层状膜"
+      ],
+      "keyword_hits": [
+        "nanosheet membrane"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：二维层状膜；题名线索：Tunable covalent organic framework nanosheet membranes via secondary amine monomer incorporation for enhanced proton conductivity and stability。",
+      "id": "doi:10.1016/j.memsci.2026.126186"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.183791",
+      "title": "Organic solvent-modulated nanofiltration membranes under the morphological effect of PhACs: Preferentially enhanced selectivity towards safe municipal tailwater purification",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Zuqiong Jiang",
+        "Yanan Wang",
+        "Yuefei Song",
+        "Tiemei Li",
+        "Nan Deng",
+        "Dapeng Wu",
+        "Huiyang Wen",
+        "Xueci Xing",
+        "Chun Hu",
+        "Kai Jiang"
+      ],
+      "first_author": "Zuqiong Jiang",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "selectivity"
+      ],
+      "score": 61,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；题名线索：Organic solvent-modulated nanofiltration membranes under the morphological effect of PhACs: Preferentially enhanced selectivity towards safe municipal tailwater purification。",
+      "id": "doi:10.1016/j.cej.2026.183791"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.jece.2026.125082",
+      "title": "Achieving synthesis of nano NH2-Ag-MOF for uniform and covalent incorporation in polyamide active layer of the nanofiltration membranes for divalent ion rejection and antibiofouling properties",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "authors": [
+        "Abdul Waheed",
+        "Umair Baig",
+        "Mohammad Azam Ansari"
+      ],
+      "first_author": "Abdul Waheed",
       "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
@@ -569,13 +2121,44 @@
       ],
       "keyword_hits": [
         "nanofiltration",
-        "selectivity"
+        "rejection"
       ],
       "score": 61,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；题名线索：Leaching chemistry controls lithium selectivity in nanofiltration of spent-battery black-mass leachates。",
-      "id": "doi:10.1038/s41598-026-81328-w"
+      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；题名线索：Achieving synthesis of nano NH2-Ag-MOF for uniform and covalent incorporation in polyamide active layer of the nanofiltration membranes for divalent ion rejection and antibiofouling properties。",
+      "id": "doi:10.1016/j.jece.2026.125082"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120505",
+      "title": "Ion dehydration through confined nanopores: Why is it crucial to understand the membrane selectivity?",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Haichuan Pan",
+        "Xuesong Li"
+      ],
+      "first_author": "Haichuan Pan",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "dehydration",
+        "selectivity",
+        "desalination"
+      ],
+      "score": 59,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分 / 脱盐/水处理；题名线索：Ion dehydration through confined nanopores: Why is it crucial to understand the membrane selectivity?。",
+      "id": "doi:10.1016/j.desal.2026.120505"
     },
     {
       "source_db": "OpenAlex + Crossref",
@@ -628,154 +2211,79 @@
       "id": "doi:10.1126/sciadv.aef8931"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239855221",
-      "openalex_url": "https://openalex.org/W7239855221",
-      "doi": "10.1002/cssc.71228",
-      "title": "Affordable Dissolving Pulp Production via Hydrophobic Deep Eutectic Solvent (HDES) Fractionation: A Techno‐Economic Analysis",
-      "publication_date": "2026-11-24",
-      "journal": "ChemSusChem",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140460",
+      "title": "Functional PAN@FeOOH nanofibrous membrane: Synergistic photo-Fenton catalysis and microbubble self-cleaning for efficient oil/water emulsion separation and dye degradation",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
       "authors": [
-        "Jhonny Alejandro Poveda Giraldo",
-        "Isabel C. Escobar",
-        "Jian Shi",
-        "Xiaowen Chen",
-        "Sunkyu Park",
-        "Jhonny A. Poveda‐Giraldo"
+        "Kai Sun",
+        "Bowen Chen",
+        "Zhanpeng Xu",
+        "Haifang Shi",
+        "Tianlu Yu",
+        "Zhecun Wang"
       ],
-      "first_author": "Jhonny Alejandro Poveda Giraldo",
-      "institutions": [
-        "North Carolina State University",
-        "University of Kentucky",
-        "University of Minnesota",
-        "Department of Forest Biomaterials North Carolina State University Raleigh North Carolina USA",
-        "Department of Chemical and Materials Engineering University of Kentucky Lexington Kentucky USA",
-        "Department of Biosystems and Agricultural Engineering University of Kentucky Lexington Kentucky USA",
-        "Department of Bioproducts and Biosystem Engineering University of Minnesota Saint Paul Minnesota USA"
-      ],
-      "abstract": "Hydrophobic deep eutectic solvents (HDESs) have emerged as promising alternatives to the conventional pre‐hydrolysis Kraft (PHK) process for dissolving pulp (DP) production, offering opportunities to reduce reliance on pulping chemicals and facilitate lignin valorization. This study presents the first techno‐economic analysis (TEA) of HDES‐based pulping, supported by detailed process simulations to assess the potential for industrial‐scale implementation. Four process configurations were developed to improve solvent recovery and reduce energy consumption, and their minimum selling prices (MSPs) were compared with the commercial benchmark. The results show that large‐scale implementation is primarily constrained by high energy demand, with steam consumption reaching 150 metric tons (mt) per air‐dry metric tons (ADmt), mainly due to the recovery of organic solvents used for downstream processing. Consequently, process economics are strongly influenced by powerhouse operation. Integrating hybrid ultrafiltration (UF)–nanofiltration (NF) membranes reduced the modeled energy demand by more than 40% by avoiding the need for antisolvent, lowering the minimum selling price to $1160 ADmt –1 . Nevertheless, uncertainty analysis indicates an approximately 20% probability of achieving an MSP below the market price of DP. Overall, this work identifies key operational and economic bottlenecks associated with HDES‐based pulping and highlights potential strategies for improving economic competitiveness.",
+      "first_author": "Kai Sun",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "纳滤"
+        "离子筛分"
       ],
       "keyword_hits": [
-        "nanofiltration"
+        "ion separation"
       ],
-      "score": 59,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "40%",
-        "20%"
-      ],
-      "brief": "定位：核心膜分离；主题：纳滤；团队：North Carolina State University、University of Kentucky；摘要首句：Hydrophobic deep eutectic solvents (HDESs) have emerged as promising alternatives to the conventional pre‐hydrolysis Kraft (PHK) process for dissolving pulp (DP) production, offering opportunities to reduce reliance on pulping …。",
-      "id": "doi:10.1002/cssc.71228"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239364160",
-      "openalex_url": "https://openalex.org/W7239364160",
-      "doi": "10.54254/2755-2721/2027.ad39359",
-      "title": "Progress in Preparation of Hydrophilic Polymer Brush-Grafted UiO-66-NH 2 Mixed Matrix Membranes and Their Antifouling Seawater Desalination Performance",
-      "publication_date": "2026-11-24",
-      "journal": "Applied and Computational Engineering",
-      "authors": [
-        "Jiahao Dai"
-      ],
-      "first_author": "Jiahao Dai",
-      "institutions": [
-        "Changsha Zhongjia Senior High School"
-      ],
-      "abstract": "Nowadays, the primary dilemma facing humanity is the gradual depletion of freshwater resources. In recent years, global warming and the rapid growth of population and industrialization have intensified this contradiction, and seawater desalination is undoubtedly the optimal solution to this problem. Currently, the most mainstream seawater desalination technology worldwide is reverse osmosis. According to data from the Global Water Intelligence, seawater reverse osmosis accounts for more than 70% of global seawater desalination capacity. Membrane fouling is one of the main limitations of reverse osmosis, including organic fouling, inorganic scaling, and colloidal fouling. Fouling leads to flux decline, increased energy consumption, shortened membrane lifespan, and requires frequent use of chemical cleaning agents, further increasing costs and environmental burden. This paper reviews membrane preparation methods and compares the performance of modified MMMs and TFNs with their respective pristine membranes. From the data, MMMs and TFNs demonstrate superior performance and are fully capable of serving as primary membrane materials for seawater desalination. Research has found that polymers are undoubtedly the most suitable for seawater desalination research. The general process involves first synthesizing UiO-66-NH 2 nanoparticles, then performing polymer brush grafting modification, followed by preparation into mixed matrix membranes and thin-film nanocomposite membranes, and then conducting performance tests on the two different membranes. Polymer brush-grafted UiO-66-NH 2 shows significant advantages in antifouling and desalination. However, long-term stability and cost control remain the core challenges facing the industrialization of this technology.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "reverse osmosis",
-        "desalination"
-      ],
-      "score": 58,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "70%"
-      ],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Changsha Zhongjia Senior High School；摘要首句：Nowadays, the primary dilemma facing humanity is the gradual depletion of freshwater resources.。",
-      "id": "doi:10.54254/2755-2721/2027.ad39359"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239403031",
-      "openalex_url": "https://openalex.org/W7239403031",
-      "doi": "10.1021/acsestengg.6c00575",
-      "title": "Ion-Capture Electrodialysis for Simultaneous Adsorptive Capture of Per- and Polyfluoroalkyl Substances and Brackish Water Desalination",
-      "publication_date": "2026-11-24",
-      "journal": "ACS ES&amp;T Engineering",
-      "authors": [
-        "Holly M. Haflich",
-        "Caroline M. Coxwell",
-        "Frank A. Leibfarth",
-        "Orlando Coronell"
-      ],
-      "first_author": "Holly M. Haflich",
-      "institutions": [
-        "University of North Carolina at Chapel Hill",
-        "University of North Carolina at Chapel Hill , , , ,"
-      ],
-      "abstract": "Abstract Per- and polyfluoroalkyl substances (PFAS) are anthropogenic contaminants present in natural waters worldwide, including some brackish waters. Ion-capture electrodialysis (IC-ED) captures contaminants of interest while permeating nontargeted salts. We hypothesize that IC-ED is a viable strategy for simultaneous PFAS removal and brackish water desalination because the anionic charge, bulky structure, and hydrophobic properties of PFAS could interact favorably with anion exchange membranes (AEMs), facilitating PFAS removal. Accordingly, our primary objective was to determine the feasibility of simultaneous PFAS removal and desalination using IC-ED. Further, incorporating fluorous groups into materials is an emerging strategy to improve PFAS removal. Therefore, our secondary objective was to investigate the role of AEM modification via C–H fluoroalkylation on PFAS capture during IC-ED. Results showed that during IC-ED, up to 85.8% PFAS capture was observed after 24 h (73.6% after approximately 8 h), and ≥89% desalination was achieved after approximately 8 h. Further, net PFAS desorption from AEMs during IC-ED was not detectable, and AEMs were effectively regenerated (&amp;gt;95%) using a chemical-based desorption approach. Energy consumption for IC-ED was on the same order of magnitude as reverse osmosis, but more work is needed to optimize IC-ED for energy efficiency. Comparing the performance of unmodified and modified AEMs showed that the modified AEMs enabled limited to moderate (p &amp;lt; 0.05) improvement in PFAS capture during IC-ED, moderately lower energy consumption, and significantly faster PFAS capture (19.2–39.5% higher rate constant) under batch conditions compared with unmodified AEMs. The generally higher PFAS capture and faster PFAS sorption kinetics by the modified AEMs may be partly attributed to fluorophilic interactions. This work establishes a proof-of-concept for simultaneous PFAS capture and desalination and demonstrates that membrane physicochemical properties affect PFAS capture during IC-ED.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "reverse osmosis",
-        "desalination"
-      ],
-      "score": 58,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "85.8%",
-        "24 h",
-        "73.6%",
-        "8 h",
-        "89%",
-        "95%",
-        "19.2–39.5%"
-      ],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：University of North Carolina at Chapel Hill、University of North Carolina at Chapel Hill , , , ,；摘要首句：Abstract Per- and polyfluoroalkyl substances (PFAS) are anthropogenic contaminants present in natural waters worldwide, including some brackish waters.。",
-      "id": "doi:10.1021/acsestengg.6c00575"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239434184",
-      "openalex_url": "https://openalex.org/W7239434184",
-      "doi": "10.64388/ire1725646",
-      "title": "Energy-Efficient Reverse Osmosis and Membrane Technologies for Industrial Water Recovery and Reuse in Saudi Arabia",
-      "publication_date": "2026-11-24",
-      "journal": "Iconic Research and Engineering Journals",
-      "authors": [
-        "Soji Jacob"
-      ],
-      "first_author": "Soji Jacob",
-      "institutions": [
-        "Independent Researcher"
-      ],
-      "abstract": "Industrial water recovery is increasingly important in Saudi Arabia, where manufacturing expansion, freshwater scarcity and changing discharge obligations converge. Reverse osmosis offers reliable dissolved-solute removal, but its application to variable industrial effluents is constrained by osmotic pressure, membrane fouling, concentrate disposal and operational energy demand. This critical narrative review examines peer-reviewed research published between 2020 and 2025 on pressure-driven membranes, staged pretreatment, hydraulic energy recovery, high-recovery configurations and hybrid resource recovery. Unlike studies centred on seawater desalination alone, the analysis distinguishes process-water reuse from conventional potable-water production and evaluates technology choices against feed chemistry and intended end use. Evidence indicates that lowering specific energy consumption requires coordinated management of feed variability, operating recovery, membrane flux, pump performance and cleaning frequency rather than a single equipment upgrade. A Saudi-oriented framework is proposed that begins with wastewater segregation and fit-for-purpose specifications, proceeds through risk-based membrane selection, and evaluates residual brine, carbon intensity and operational resilience. The synthesis identifies persistent evidence gaps in full-scale industrial datasets, lifecycle accounting and locally validated hybrid designs. These findings support staged, measurable deployment rather than universal performance claims.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "reverse osmosis",
-        "desalination"
-      ],
-      "score": 58,
+      "score": 56,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Independent Researcher；摘要首句：Industrial water recovery is increasingly important in Saudi Arabia, where manufacturing expansion, freshwater scarcity and changing discharge obligations converge.。",
-      "id": "doi:10.64388/ire1725646"
+      "brief": "定位：核心膜分离；主题：离子筛分；题名线索：Functional PAN@FeOOH nanofibrous membrane: Synergistic photo-Fenton catalysis and microbubble self-cleaning for efficient oil/water emulsion separation and dye degradation。",
+      "id": "doi:10.1016/j.seppur.2026.140460"
     },
     {
-      "source_db": "OpenAlex",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.seppur.2026.140011",
+      "title": "Switching halide anions permeation sequence through oxygen functional group engineering in graphene oxide membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Yinwei Qiu",
+        "Shuixiong Lei",
+        "Junjie Hao",
+        "Aoyun Feng",
+        "Tao Ding",
+        "Xiqi Xu",
+        "Yiming Gao",
+        "Zhiqiang Zhang",
+        "Shuaibin Wang",
+        "Yuqing Liu",
+        "Xing Liu",
+        "Junjie Chen",
+        "Xu Huang",
+        "Guosheng Shi"
+      ],
+      "first_author": "Yinwei Qiu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "二维层状膜"
+      ],
+      "keyword_hits": [
+        "graphene oxide membrane"
+      ],
+      "score": 56,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：二维层状膜；题名线索：Switching halide anions permeation sequence through oxygen functional group engineering in graphene oxide membranes。",
+      "id": "doi:10.1016/j.seppur.2026.140011"
+    },
+    {
+      "source_db": "OpenAlex + Crossref",
       "openalex_id": "W7239880325",
       "openalex_url": "https://openalex.org/W7239880325",
       "doi": "10.1016/j.jwpe.2026.111308",
@@ -811,25 +2319,19 @@
       "id": "doi:10.1016/j.jwpe.2026.111308"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7238745666",
-      "openalex_url": "https://openalex.org/W7238745666",
-      "doi": "10.1016/j.jwpe.2026.111286",
-      "title": "Energy demand and sodicity limits of electrocoagulation and nanofiltration for saline oilfield produced water reuse",
-      "publication_date": "2026-11-24",
-      "journal": "Journal of Water Process Engineering",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.matchemphys.2026.133111",
+      "title": "Fouling-resistant polyethersulfone nanofiltration membrane containing agro-industrial waste-derived bionanostructure for pollutant removal",
+      "publication_date": "2026-12-01",
+      "journal": "Materials Chemistry and Physics",
       "authors": [
-        "Saiful Islam",
-        "Javed Khan Bhutto",
-        "Thafasalijyas Vayalpurayil",
-        "Varagunapandiyan Natarajan",
-        "mohamed ali Ismeil",
-        "M. H. Mahammad"
+        "Soran Kamari",
+        "Afsaneh Shahbazi"
       ],
-      "first_author": "Saiful Islam",
-      "institutions": [
-        "King Khalid University"
-      ],
+      "first_author": "Soran Kamari",
+      "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
       "topics": [
@@ -838,701 +2340,610 @@
       "keyword_hits": [
         "nanofiltration"
       ],
-      "score": 56,
+      "score": 54,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳滤；团队：King Khalid University；题名线索：Energy demand and sodicity limits of electrocoagulation and nanofiltration for saline oilfield produced water reuse。",
-      "id": "doi:10.1016/j.jwpe.2026.111286"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7239373978",
-      "openalex_url": "https://openalex.org/W7239373978",
-      "doi": "10.1007/s00289-026-06784-w",
-      "title": "Polydopamine@amino-functionalized silica interlayer enables organic solvent nanofiltration membranes for pharmaceutical purification",
-      "publication_date": "2026-11-24",
-      "journal": "Polymer Bulletin",
-      "authors": [
-        "Lei Wang",
-        "Yuxi Jin",
-        "Jingguo Zhang",
-        "Shuang Li",
-        "Xiaolei Wang",
-        "Zhiyun Kong",
-        "Huicai Wang"
-      ],
-      "first_author": "Lei Wang",
-      "institutions": [
-        "Tiangong University",
-        "State Key Laboratory of Advanced Separation Membrane Materials"
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "topics": [
-        "纳滤",
-        "有机溶剂纳滤"
-      ],
-      "keyword_hits": [
-        "nanofiltration",
-        "organic solvent nanofiltration"
-      ],
-      "score": 56,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳滤 / 有机溶剂纳滤；团队：Tiangong University、State Key Laboratory of Advanced Separation Membrane Materials；题名线索：Polydopamine@amino-functionalized silica interlayer enables organic solvent nanofiltration membranes for pharmaceutical purification。",
-      "id": "doi:10.1007/s00289-026-06784-w"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7240254363",
-      "openalex_url": "https://openalex.org/W7240254363",
-      "doi": "10.30872/mulagriproc.v1i2.6832",
-      "title": "NATURAL PHENOLIC ADDITIVES IN CELLULOSE ACETATE ULTRAFILTRATION MEMBRANES: ANTI-BIOFOULING MECHANISMS, PERFORMANCE TRADE-OFFS AND KOKANG LEAF PROSPECTS",
-      "publication_date": "2026-11-30",
-      "journal": "Mulawarman Agricultural Proceedings",
-      "authors": [
-        "Panggulu Ahmad Ramadhani Utoro",
-        "Dikianur Alvianto",
-        "Taufikkilah Romadhon",
-        "Yulian Andriyani",
-        "Niken Pramudia",
-        "Sity Khotimah"
-      ],
-      "first_author": "Panggulu Ahmad Ramadhani Utoro",
-      "institutions": [
-        "Mulawarman University"
-      ],
-      "abstract": "Biofouling remains a major challenge in ultrafiltration membrane applications, contributing to permeate flux decline, increased hydraulic resistance, and reduced operational efficiency. The incorporation of plant-derived phenolic compounds into cellulose acetate (CA) membranes has attracted attention as a potential strategy for improving membrane functionality and resistance to microbial attachment. This review critically examines recent developments in phenolic-modified CA membranes, focusing on the relationships between additive characteristics, membrane fabrication, physicochemical properties, and anti-biofouling performance. Relevant studies were comparatively evaluated to identify key factors governing membrane modification and the limitations of existing experimental evidence. The literature indicates that phenolic additives can influence membrane morphology, surface wettability, and microbial adhesion; however, these effects depend on extract composition, additive loading, solvent selection, and polymer–additive interactions during membrane formation. Furthermore, antibacterial activity alone does not necessarily demonstrate effective or sustained biofouling control, particularly under dynamic filtration conditions. Consequently, comprehensive evaluation of membrane permeability, separation selectivity, microbial attachment, additive retention, and operational stability is essential to establish functional performance. Within this context, Kokang (Lepisanthes amoena) leaves represent a potential source of natural phenolic compounds for membrane modification, supported by previous investigations of their phytochemical characteristics and extraction performance. Nevertheless, their effectiveness as functional additives in CA-based ultrafiltration membranes has not yet been established. This review highlights the need for integrated investigations linking phenolic extract characteristics, membrane structure, and filtration performance, particularly under application-relevant conditions. Future research should prioritize standardized membrane fabrication, systematic biofouling assessment, and long-term stability to advance the development of reliable, plant-derived functional ultrafiltration membranes.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "permeability",
-        "selectivity"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：离子筛分；团队：Mulawarman University；摘要首句：Biofouling remains a major challenge in ultrafiltration membrane applications, contributing to permeate flux decline, increased hydraulic resistance, and reduced operational efficiency.。",
-      "id": "doi:10.30872/mulagriproc.v1i2.6832"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7225596503",
-      "openalex_url": "https://openalex.org/W7225596503",
-      "doi": "10.1007/s11224-026-02962-8",
-      "title": "Spin-probe analysis of graphene oxide membranes: determining orientational order from room-temperature EPR spectra with interfering signals",
-      "publication_date": "2026-11-28",
-      "journal": "Structural Chemistry",
-      "authors": [
-        "Gleb Slivin",
-        "Daria Nekrasova",
-        "Mikhail Matveev",
-        "Tatiana Yankova",
-        "Natalia A. Chumakova",
-        "Natalia Chumakova"
-      ],
-      "first_author": "Gleb Slivin",
-      "institutions": [
-        "Russian Academy of Sciences",
-        "Semenov Institute of Chemical Physics",
-        "Centre of Advanced Studies"
-      ],
-      "abstract": "The internal architecture of graphene oxide membranes (GOMs) strongly influences their functional properties. We previously developed a quantitative spin-probe method for determining the orientational order of oxidized graphene layers within GOMs. So far, this method has been applied only to EPR spectra recorded at low temperatures, where the rotational mobility of the probes is effectively suppressed. Here, we present a computational approach for analyzing room-temperature EPR spectra. These spectra have narrower lines and a more pronounced angular dependence, allowing the orientational order of GOMs to be determined more accurately. A weighted least-squares procedure allows the weak spin-probe signal to be extracted in the presence of the much more intense intrinsic EPR signal of graphene oxide.",
-      "cited_by_count": 0,
-      "topics": [
-        "二维层状膜"
-      ],
-      "keyword_hits": [
-        "graphene oxide membrane"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：二维层状膜；团队：Russian Academy of Sciences、Semenov Institute of Chemical Physics；摘要首句：The internal architecture of graphene oxide membranes (GOMs) strongly influences their functional properties.。",
-      "id": "doi:10.1007/s11224-026-02962-8"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7240230216",
-      "openalex_url": "https://openalex.org/W7240230216",
-      "doi": "10.1002/adfm.79844",
-      "title": "Spatially Differentiated Ion Regulation in Interfacial‐Interlayer Engineered Nanochannels for Li <sup>+</sup> /Mg <sup>2+</sup> Separation",
-      "publication_date": "2026-11-27",
-      "journal": "Advanced Functional Materials",
-      "authors": [
-        "Liheng Dai",
-        "Kecheng Guan",
-        "Xiao Li Xu",
-        "Shuzhen Zhao",
-        "Erda Deng",
-        "Xiaoqing Chang",
-        "Yongxuan Shi",
-        "Shuaibo Zhu",
-        "Mengyang Hu",
-        "Hideto Matsuyama",
-        "Xiao Xu"
-      ],
-      "first_author": "Liheng Dai",
-      "institutions": [
-        "Research Center for Membrane and Film Technology, Kobe University",
-        "Kobe University",
-        "Research Center For Membrane and Film Technology Kobe University Kobe Japan",
-        "Department of Chemical Science and Engineering Kobe University Kobe Japan"
-      ],
-      "abstract": "ABSTRACT Selective lithium separation requires suppressing the mobility of the competing divalent ion without imposing an equivalent transport barrier on Li + , yet these two processes remain difficult to independently regulate within confined nanochannels. Here, we report an interfacial‐interlayer engineering strategy that spatially separates competitor‐ion retention from target‐ion migration in two‐dimensional (2D) vermiculite nanochannels. Polydopamine (PDA) modification reconstructs the nanosheet interface into an Mg 2+ ‐retentive region while disfavoring prolonged residence of monovalent ions near the channel walls. Subsequent sodium lignosulfonate (SLS) incorporation extends ion‐interacting functionalities into the interlayer space, where Mg 2+ experiences further retention and suppressed migration. This sequential regulation drives the transport energetics of the two ions in opposite directions, progressively lowering the Li + transport activation barrier while increasing that of Mg 2+ . The optimized Vm@PDA8/SLS1 membrane consequently achieves a Li + permeation rate of approximately 0.26 mol m −2 h −1 and a Li + /Mg 2+ selectivity of approximately 81.2, while maintaining effective separation under competitive feeds, long‐term operation, and simulated brine conditions. In addition, extending the same interfacial‐interlayer regulation to other 2D‐based nanochannels similarly enhances Li + /Mg 2+ selectivity and widens the corresponding transport‐energy separation, highlighting the broader applicability of spatially differentiated retention and migration in 2D ion‐transport channels.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分",
-        "纳米通道/限域传输"
-      ],
-      "keyword_hits": [
-        "nanochannel",
-        "selectivity"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "2 h"
-      ],
-      "brief": "定位：核心膜分离；主题：离子筛分 / 纳米通道/限域传输；团队：Research Center for Membrane and Film Technology, Kobe University、Kobe University；摘要首句：ABSTRACT Selective lithium separation requires suppressing the mobility of the competing divalent ion without imposing an equivalent transport barrier on Li + , yet these two processes remain difficult to independently regulate…。",
-      "id": "doi:10.1002/adfm.79844"
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Fouling-resistant polyethersulfone nanofiltration membrane containing agro-industrial waste-derived bionanostructure for pollutant removal。",
+      "id": "doi:10.1016/j.matchemphys.2026.133111"
     },
     {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1556/1848.2026.01581",
-      "title": "Performance assessment of a photovoltaic-driven freeze desalination system using a subcritical CO2/R744 refrigeration cycle",
-      "publication_date": "2026-11-27",
-      "journal": "International Review of Applied Sciences and Engineering",
+      "doi": "10.1016/j.jece.2026.125595",
+      "title": "Integrated nanofiltration and membrane distillation for water–acid–metal recovery during hydrometallurgical recycling of indium from end-of-life LCDs",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Environmental Chemical Engineering",
       "authors": [
-        "Imad Iddine El Hatmi",
-        "Amine Tilioua",
-        "Sara Teidj"
+        "Fabricio Eduardo Bortot Coelho",
+        "Carolina Freitas de Morais",
+        "Daísa Gonçalves",
+        "Daniel Majuste",
+        "Virginia Cimineli",
+        "Victor Moreira Rezende",
+        "Miriam Cristina Santos Amaral"
       ],
-      "first_author": "Imad Iddine El Hatmi",
-      "institutions": [
-        "Department of Engineering Sciences, Research Team in Thermal and Applied Thermodynamics (2.T.A.), Faculty of Sciences and Techniques Errachidia, Moulay Ismaïl University of Meknès, B.P. 509, Boutalamine, Errachidia, Morocco"
-      ],
-      "abstract": "Abstract The problem of global water stress requires creating sustainable desalination technologies suitable for small-scale and renewable-powered plants. Freeze desalination is investigated here as a low-temperature alternative based on selective ice formation and salt rejection. The study develops a dynamic MATLAB/Simulink model coupling photovoltaic generation, progressive power modulation, a subcritical CO 2 /R744 refrigeration cycle, crystallization, ice washing, condenser heat recovery, and ice melting. For the reference 24-h scenario, the crystallizer inlet temperature reaches approximately 266.5 K, the maximum ice fraction is about 0.39, the brine salinity reaches approximately 57–58 g kg −1 , and the maximum freshwater mass flow rate is about 0.30 kg s −1 . The resulting cumulative specific energy consumption (SEC), freshwater recovery ratio (R), and global COP are 36.76 kWh m −3 , 19.37%, and 2.529, respectively. These characteristics define the chosen dynamic case but do not define its technological superiority and economic competitiveness. To confirm the technological suitability of the configuration, the experimental confirmation and techno-economic assessment should be performed.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "salt rejection",
-        "rejection",
-        "desalination"
-      ],
-      "score": 50,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "19.37%"
-      ],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Department of Engineering Sciences, Research Team in Thermal and Applied Thermodynamics (2.T.A.), Faculty of Sciences and Techniques Errachidia, Moulay Ismaïl University of Meknès, B.P. 509, Boutalamine, Errachidia, Morocco；摘要首句：Abstract The problem of global water stress requires creating sustainable desalination technologies suitable for small-scale and renewable-powered plants.。",
-      "id": "doi:10.1556/1848.2026.01581"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1007/s13369-026-11814-w",
-      "title": "Evaluating Battery vs. Compressed Air Storage for Renewable-Powered Reverse Osmosis Desalination in Coastal Cities",
-      "publication_date": "2026-11-26",
-      "journal": "Arabian Journal for Science and Engineering",
-      "authors": [
-        "Omar G. Kaoud",
-        "Qais N. Al-Oweiti",
-        "Joseph Alfy Kamel",
-        "Muhammad H. Elbassoussi",
-        "Syed M. Zubair"
-      ],
-      "first_author": "Omar G. Kaoud",
+      "first_author": "Fabricio Eduardo Bortot Coelho",
       "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "脱盐/水处理"
+        "纳滤"
       ],
       "keyword_hits": [
-        "reverse osmosis",
-        "desalination"
+        "nanofiltration"
       ],
-      "score": 45,
-      "relevance_class": "膜领域相关",
+      "score": 54,
+      "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；题名线索：Evaluating Battery vs. Compressed Air Storage for Renewable-Powered Reverse Osmosis Desalination in Coastal Cities。",
-      "id": "doi:10.1007/s13369-026-11814-w"
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Integrated nanofiltration and membrane distillation for water–acid–metal recovery during hydrometallurgical recycling of indium from end-of-life LCDs。",
+      "id": "doi:10.1016/j.jece.2026.125595"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7240027939",
-      "openalex_url": "https://openalex.org/W7240027939",
-      "doi": "10.1021/acsanm.6c04417",
-      "title": "MOF- and COF-Integrated Electrospun Membranes for Wastewater Treatment: A Critical Assessment and Outlook",
-      "publication_date": "2026-11-26",
-      "journal": "ACS Applied Nano Materials",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.matlet.2026.141519",
+      "title": "Hyperbranched polyamidoamine as aqueous monomer for constructing loose nanofiltration membranes on PES support: Preparation and performance assessment",
+      "publication_date": "2026-12-01",
+      "journal": "Materials Letters",
       "authors": [
-        "Aqleema Aslam",
-        "Xinyu Li",
-        "Adeela Saeed",
-        "Shahid Ali",
-        "Yan Chen",
-        "Jingyue Yang",
-        "Tifeng Jiao"
+        "Haoxin Zhou",
+        "Fangbo Zhao",
+        "Xinyu Guo"
       ],
-      "first_author": "Aqleema Aslam",
-      "institutions": [
-        "Yanshan University",
-        "The Women University Multan",
-        "National University of Science and Technology",
-        "Yanshan University , , ,",
-        "The Women University Multan , , , ,",
-        "National University of Science and Technology MISIS (NUST MISIS) , , ,"
+      "first_author": "Haoxin Zhou",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
       ],
-      "abstract": "Abstract As the number of contaminants in wastewater grows, membranes must possess high permeability, selective removal, and functional activity. While electrospun nanofibrous membranes have a high surface area, interconnected porosity, tunable architecture, and are mechanically processable, polymers are often insufficiently selective in terms of their chemical or active sites. Metal−organic framework (MOF)-integrated electrospun membranes and their relationships between the framework chemistry, membrane architecture, removal mechanisms, stability, and fabrication were critically examined. We can identify membranes as selective barriers from those as adsorbent/catalyst scaffolds, batch and continuous flow performance data, and experimental evidence for proposed removal mechanisms. MOF-based membranes have high potential for the removal of heavy metals and antibiotics, or to gain photocatalytic properties, but are challenged by active site blocking, aggregation, aqueous stability, and scale-up. Although limited by their synthesis complexity, cost, crystallinity, organic pollutant removal, and mechanical stability, covalent organic framework (COF)-based membranes have complementary benefits in terms of chemical stability, tunable porosity, antifouling, and oil−water separation. While their complementary properties facilitate MOF−COF hybridization, the performance of the membranes greatly relies on the interfacial chemistry, the ratio of the components, the dispersion, and the formation of defects. Electrospun MOF−COF membranes for wastewater treatment remain largely unexplored and are discussed here as an outlook. Controlled interfacial design, water-stable framework combinations, realistic wastewater validation, and scalable fabrication strategies are therefore needed for future progress.",
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Hyperbranched polyamidoamine as aqueous monomer for constructing loose nanofiltration membranes on PES support: Preparation and performance assessment。",
+      "id": "doi:10.1016/j.matlet.2026.141519"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.181992",
+      "title": "Engineering spatially confined hydrolysis for charge-selective nanofiltration using upcycled PET membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Muskan Saher",
+        "Faheem Hassan Akhtar",
+        "Muhammad Umer Shafique",
+        "Mohtada Sadrzadeh",
+        "Aman Ullah"
+      ],
+      "first_author": "Muskan Saher",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Engineering spatially confined hydrolysis for charge-selective nanofiltration using upcycled PET membranes。",
+      "id": "doi:10.1016/j.cej.2026.181992"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.hydromet.2026.106902",
+      "title": "Integrated process of Nanofiltration-resin treatment for purification of tetraethyl Orthosilicate for the semiconductor industry",
+      "publication_date": "2026-12-01",
+      "journal": "Hydrometallurgy",
+      "authors": [
+        "Badhrachalam Narkuti",
+        "Shaik Nazia",
+        "Swayampakula Kalyani",
+        "Ravichand Kancherla",
+        "Nivedita Sahu",
+        "Sundergopal Sridhar"
+      ],
+      "first_author": "Badhrachalam Narkuti",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Integrated process of Nanofiltration-resin treatment for purification of tetraethyl Orthosilicate for the semiconductor industry。",
+      "id": "doi:10.1016/j.hydromet.2026.106902"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.183864",
+      "title": "Functional group engineering of acid-resistant nanofiltration membranes: molecular anti-degradation mechanisms, structure performance trade-offs, and industrial perspectives",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Dan Qi",
+        "Hewei Zhang",
+        "Chao Liu"
+      ],
+      "first_author": "Dan Qi",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Functional group engineering of acid-resistant nanofiltration membranes: molecular anti-degradation mechanisms, structure performance trade-offs, and industrial perspectives。",
+      "id": "doi:10.1016/j.cej.2026.183864"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.184352",
+      "title": "Programmable supramolecular polymer functionalization of graphene oxide nanosheets for robust multifunctional nanofiltration membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Gefayehu Tameru Yeserah",
+        "Juin-Yih Lai",
+        "Chih-Wei Chiu",
+        "Chih-Chia Cheng"
+      ],
+      "first_author": "Gefayehu Tameru Yeserah",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Programmable supramolecular polymer functionalization of graphene oxide nanosheets for robust multifunctional nanofiltration membranes。",
+      "id": "doi:10.1016/j.cej.2026.184352"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.memsci.2026.126225",
+      "title": "Hydration-mediated Li+/Mg2+ sieving in negatively charged nanochannels: mechanisms and design principles from molecular dynamics simulations",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
+      "authors": [
+        "Meili Yuan",
+        "Yong-Qiang Li",
+        "Mingwen Zhao",
+        "Weifeng Li",
+        "Yuanyuan Qu"
+      ],
+      "first_author": "Meili Yuan",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳米通道/限域传输"
+      ],
+      "keyword_hits": [
+        "nanochannel"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳米通道/限域传输；题名线索：Hydration-mediated Li+/Mg2+ sieving in negatively charged nanochannels: mechanisms and design principles from molecular dynamics simulations。",
+      "id": "doi:10.1016/j.memsci.2026.126225"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.ccr.2026.218350",
+      "title": "Covalent organic framework membranes for lithium-ion recovery from aqueous solutions",
+      "publication_date": "2026-12-01",
+      "journal": "Coordination Chemistry Reviews",
+      "authors": [
+        "Shiqin Liu",
+        "Quanhui Yang",
+        "Jialin Liu",
+        "Dongju Fu",
+        "Qi Sun",
+        "Xuguang Liu",
+        "Weifeng Liu",
+        "Pei-Zhou Li"
+      ],
+      "first_author": "Shiqin Liu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分",
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "covalent organic framework membrane"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：离子筛分 / COF/MOF膜；题名线索：Covalent organic framework membranes for lithium-ion recovery from aqueous solutions。",
+      "id": "doi:10.1016/j.ccr.2026.218350"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.jece.2026.124996",
+      "title": "Covalent organic framework membranes for liquid separation: Design strategies, mass transfer mechanisms and performance regulation",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "authors": [
+        "Yunlei Wang",
+        "Mingguang Wang",
+        "Xiaogang Zhang",
+        "Yifan Wu",
+        "Shitao Dou",
+        "Taibin Wu"
+      ],
+      "first_author": "Yunlei Wang",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
         "COF/MOF膜"
       ],
       "keyword_hits": [
-        "cof membrane",
-        "permeability"
+        "covalent organic framework membrane"
       ],
-      "score": 42,
-      "relevance_class": "膜领域相关",
+      "score": 54,
+      "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：COF/MOF膜；团队：Yanshan University、The Women University Multan；摘要首句：Abstract As the number of contaminants in wastewater grows, membranes must possess high permeability, selective removal, and functional activity.。",
-      "id": "doi:10.1021/acsanm.6c04417"
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；题名线索：Covalent organic framework membranes for liquid separation: Design strategies, mass transfer mechanisms and performance regulation。",
+      "id": "doi:10.1016/j.jece.2026.124996"
     },
     {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1021/acs.langmuir.6c04639",
-      "title": "ZIF-8-Modified PTFE Porous Composite Membrane with SPAES/SPEEK for High-Performance Vanadium Redox Flow Batteries",
-      "publication_date": "2026-11-24",
-      "journal": "Langmuir",
+      "doi": "10.1016/j.memsci.2026.126222",
+      "title": "Mixed-gas transport suppression in tertiary-grown M–gallate MOF membranes",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
       "authors": [
-        "Zhaoning Li",
-        "Fei Sun",
-        "Yi Su",
-        "Danyang Li",
-        "Xiyan Han",
-        "Yuhai Guo"
+        "Li-Tang Chi",
+        "Jeongho Seong",
+        "Li-Wei Hsiao",
+        "Chia-Hui Chuang",
+        "Li-Chiang Lin",
+        "Jong Suk Lee",
+        "Dun-Yen Kang"
       ],
-      "first_author": "Zhaoning Li",
-      "institutions": [
-        "Zhejiang Sci-Tech University , , ,",
-        "International Joint Laboratory of Green Textile (Zhejiang Sci-Tech University) , , ,",
-        "Yancheng Institute of Technology , , , ,"
-      ],
-      "abstract": "Abstract Nonfluorinated proton exchange membranes for all-vanadium redox flow batteries (VRFBs) typically exhibit a trade-off between proton conductivity and vanadium ion barrier performance. Here, a design strategy is proposed for the preparation of composite membranes by casting sulfonated polyether ether ketone (SPEEK)/sulfonated polyaryl ether sulfone (SPAES) onto ZIF-8-modified polytetrafluoroethylene (PTFE) substrates. The effects of ZIF-8 growth time, which was used to vary the ZIF-8 loading, on the structural stability, electrochemical properties, and single-cell performance of the composite membranes were systematically investigated. The results show that the membrane with an in situ growth time of 12 h for ZIF-8 (denoted as SK-12@PTFE) exhibits optimal overall performance. Its ion selectivity reaches as high as 2943.17 × 104 S·min·cm–3, which is significantly superior to that of Nafion 212. In single-cell tests at 80 mA·cm–2, the SK-12@PTFE membrane delivers a Coulombic efficiency (CE) of 98.9%, an energy efficiency (EE) stabilizing at 72%–74%, and a peak power density of 248 mW·cm–2 at 250 mA·cm–2. The self-discharge time was extended to 480 h, and the membrane remained structurally intact after 20 days of immersion in a strongly oxidizing electrolyte. The −N–H groups of imidazole in ZIF-8 form an acid–base hydrogen-bonding network with sulfonic acid groups, providing a hopping pathway for protons, thereby enhancing proton conductivity. This strategy offers a viable technical route for developing high-performance nonfluorinated composite membranes for VRFB applications.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "selectivity"
-      ],
-      "score": 38,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "12 h",
-        "98.9%",
-        "72%",
-        "74%",
-        "480 h",
-        "20 days"
-      ],
-      "brief": "定位：膜领域相关；主题：离子筛分；团队：Zhejiang Sci-Tech University , , ,、International Joint Laboratory of Green Textile (Zhejiang Sci-Tech University) , , ,；摘要首句：Abstract Nonfluorinated proton exchange membranes for all-vanadium redox flow batteries (VRFBs) typically exhibit a trade-off between proton conductivity and vanadium ion barrier performance.。",
-      "id": "doi:10.1021/acs.langmuir.6c04639"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1002/smll.76775",
-      "title": "Programmable Nanostructured Polymer Electrolytes for Lithium‐Metal Batteries via Photopolymerization‐Induced Microphase Separation",
-      "publication_date": "2026-11-26",
-      "journal": "Small",
-      "authors": [
-        "Kenny Lee",
-        "Jeet Sharma",
-        "Qian Huang",
-        "Ipsita Pal",
-        "Yuan Shang",
-        "Jitendra Mata",
-        "Vanessa K. Peterson",
-        "Jin Zhang",
-        "Nathaniel Corrigan",
-        "Dipan Kundu",
-        "Cyrille Boyer"
-      ],
-      "first_author": "Kenny Lee",
-      "institutions": [
-        "Cluster for Advanced Macromolecular Design (CAMD) School of Chemical Engineering UNSW Sydney Sydney New South Wales Australia",
-        "Laboratory For Battery Research &amp; Innovation (LBRI) School of Chemical Engineering UNSW Sydney Sydney New South Wales Australia",
-        "Australian Centre for Neutron Scattering (ACNS) Australian Nuclear Science and Technology Organization (ANSTO) Lucas Heights New South Wales Australia",
-        "School of Chemistry UNSW Sydney Sydney New South Wales Australia",
-        "Faculty of Science &amp; Technology Charles Darwin University (CDU) Darwin Northern Territory Australia",
-        "School of Mechanical and Manufacturing Engineering UNSW Sydney Sydney New South Wales Australia",
-        "Centre For Advanced Manufacturing Technology (CfAMT) School of Engineering Western Sydney University Sydney New South Wales Australia",
-        "Australian Centre for NanoMedicine (ACN) School of Chemical Engineering UNSW Sydney Sydney New South Wales Australia"
-      ],
-      "abstract": "ABSTRACT Solid polymer electrolytes (SPEs) could enable safer, high‐energy‐density lithium‐metal batteries (LMBs), but practical use is limited by the trade‐off between fast Li‐ion transport and mechanical strength needed to suppress dendrites. Herein, we report an additive manufacturing approach based on photopolymerization‐induced microphase separation (photo‐PIMS) for the fabrication of customized, nanostructured SPEs with spatially and chemically segregated soft ion‐conducting and hard mechanically reinforcing domains in a single step. Chain extension of poly[oligo(ethylene glycol) methyl ether acrylate] (POEGMEA) macromolecular chain transfer agents (macroCTAs) with isobornyl acrylate and trimethylolpropane triacrylate drives microphase separation to form a bicontinuous nanostructure. The resulting membranes show a room‐temperature Li‐ion conductivity of ∼1 mS cm −1 with a shear modulus of 110 MPa. The optimized SPE membrane shows oxidative stability up to ∼4.5 V against Li/Li + and sustains stable Li plating/stripping for 1000 h at 0.5 mAh cm −2 . As an initial demonstration of device compatibility, a Li metal full cell with LiNi 1/3 Mn 1/3 Co 1/3 O 2 delivered specific capacities of 120 and 85 mAh g −1 at 0.5C and 1C, respectively, retaining 94% of the initial capacity after 20 cycles at 0.5C and ∼80% after 100 cycles at 1C. This work establishes photo‐PIMS as an efficient route to customized, nanostructured SPEs for LMBs.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [],
-      "score": 31,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "110 MPa",
-        "1000 h",
-        "94%",
-        "80%"
-      ],
-      "brief": "定位：膜领域相关；主题：离子筛分；团队：Cluster for Advanced Macromolecular Design (CAMD) School of Chemical Engineering UNSW Sydney Sydney New South Wales Australia、Laboratory For Battery Research &amp; Innovation (LBRI) School of Chemical Engineering UNSW Sydney Sydney New South Wales Australia；摘要首句：ABSTRACT Solid polymer electrolytes (SPEs) could enable safer, high‐energy‐density lithium‐metal batteries (LMBs), but practical use is limited by the trade‐off between fast Li‐ion transport and mechanical strength needed to su…。",
-      "id": "doi:10.1002/smll.76775"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1002/pi.70240",
-      "title": "Preparation and performance study of <scp>GBL</scp> ‐modified solid‐state electrolyte membrane",
-      "publication_date": "2026-11-25",
-      "journal": "Polymer International",
-      "authors": [
-        "Jia Guo",
-        "Di Rong",
-        "Yan Wang",
-        "Xiaohong Shang",
-        "Zaiqian Yu",
-        "Shiwei Wang"
-      ],
-      "first_author": "Jia Guo",
-      "institutions": [
-        "College of Chemistry and Life Sciences, Changchun University of Technology Changchun China",
-        "School of Chemical Engineering, Changchun University of Technology Changchun China"
-      ],
-      "abstract": "Abstract Addressing the issue of low ionic conductivity in poly(vinyl butyral) (PVB)/poly(methyl methacrylate) (PMMA)‐based solid‐state polymer electrolytes, a γ ‐butyrolactone (GBL)‐modified PVB/PMMA–lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) solid‐state polymer electrolyte membrane was prepared using propylene carbonate (PC) as the solvent and introducing GBL as a co‐solvent for plasticization, employing the hot‐pressing method. The effects of PC/GBL ratio on the microstructure, ionic conductivity, mechanical properties, optical properties, and thermal stability of the electrolyte membrane were systematically investigated. Furthermore, WO₃‐based electrochromic devices were assembled to evaluate device performance. The results showed that the addition of an appropriate amount of GBL could reduce the system viscosity, promote lithium salt dissociation and lithium‐ion migration, and improve the mobility of polymer segments, thereby constructing continuous ion transport channels. When the mass ratio of PC to GBL was 2:1 (BAPG‐4), the electrolyte exhibited optimal comprehensive performance, with an ionic conductivity of 3.26 × 10 −5 S cm −1 at room temperature and a low ionic migration activation energy of 0.18 eV. This electrolyte membrane also demonstrated good visible light transmittance, mechanical strength, fracture ductility, interfacial adhesion, and thermal stability, meeting the operational requirements of the device. The electrochromic device assembled based on the BAPG‐4 membrane exhibited excellent redox reversibility and ionic diffusion kinetics, achieving an optical modulation amplitude of 63.8% at a driving voltage of −3 V. After 2000 electrochemical cycles, the device exhibited slight performance degradation, which can be further improved by optimizing the GBL ratio to enhance long‐term cyclic stability. This PC/GBL compound plasticization strategy provides a reference for the development of high‐performance transparent solid‐state electrolyte membranes and sandwich‐type safe electrochromic devices. © 2026 Society of Chemical Industry.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [],
-      "score": 31,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "63.8%"
-      ],
-      "brief": "定位：膜领域相关；主题：离子筛分；团队：College of Chemistry and Life Sciences, Changchun University of Technology Changchun China、School of Chemical Engineering, Changchun University of Technology Changchun China；摘要首句：Abstract Addressing the issue of low ionic conductivity in poly(vinyl butyral) (PVB)/poly(methyl methacrylate) (PMMA)‐based solid‐state polymer electrolytes, a γ ‐butyrolactone (GBL)‐modified PVB/PMMA–lithium bis(trifluorometha…。",
-      "id": "doi:10.1002/pi.70240"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7240268338",
-      "openalex_url": "https://openalex.org/W7240268338",
-      "doi": "10.1002/smll.76930",
-      "title": "Plasmonic Interaction and Charge Carrier Dynamics in Bi 2 Te 3 ‐Cu 2‐x S Heterostructures for Efficient Solar Water Evaporation",
-      "publication_date": "2026-11-27",
-      "journal": "Small",
-      "authors": [
-        "Yu‐Long Wang",
-        "Wen‐yue Zhang",
-        "Xi‐Han Huang",
-        "Jian‐Chao Li",
-        "Si‐Jing Ding",
-        "Lun Xiong",
-        "Liang Ma"
-      ],
-      "first_author": "Yu‐Long Wang",
-      "institutions": [
-        "Wuhan Institute of Technology",
-        "China University of Geosciences"
-      ],
-      "abstract": "The optical response of topological insulators (TIs) provides unique opportunities for broadband light harvesting and photothermal energy conversion through their topological surface states (TSS). However, the interfacial optical interactions between TSS-related excitations and plasmonic semiconductors remain poorly understood. Herein, Bi2Te3-Cu2-xS TI-semiconductor heterostructures are constructed by integrating Bi2Te3 nanoplates with vacancy-rich plasmonic Cu2-xS nanoparticles. Pronounced changes in the optical and plasmonic response after heterointerface formation support strong interfacial interactions between the TSS-related response of Bi2Te3 and the vacancy-induced plasmon of Cu2-xS, resulting in enhanced visible-near-infrared light harvesting beyond the individual components. Complementary electronic-structure and surface-potential analyses further support photoinduced electron redistribution from Bi2Te3 toward Cu2-xS. Femtosecond transient absorption spectroscopy reveals substantial spectral reshaping and modified carrier-relaxation dynamics in the heterostructure, suggesting that the interface alters the relaxation pathway. These coupled optical and electronic effects promote efficient light-to-heat conversion, yielding a photothermal conversion efficiency of 59.98% under 808 nm irradiation. When incorporated into a two-dimensional evaporator, the heterostructure achieves a solar evaporation rate of 2.112 kg m-2 h-1 and a solar-to-vapor efficiency of 96.5% under one-sun irradiation, demonstrating promising potential for solar desalination and wastewater purification.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "desalination"
-      ],
-      "score": 30,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "59.98%",
-        "808 nm",
-        "2 h",
-        "96.5%"
-      ],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Wuhan Institute of Technology、China University of Geosciences；摘要首句：The optical response of topological insulators (TIs) provides unique opportunities for broadband light harvesting and photothermal energy conversion through their topological surface states (TSS).。",
-      "id": "doi:10.1002/smll.76930"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.65405/ygf9h329",
-      "title": "Thermodynamic Performance and Exergy Destruction Assessment of a Large-Scale MED–TVC Desalination Unit under Real Operating Conditions",
-      "publication_date": "2026-11-25",
-      "journal": "Comprehensive Journal of Science",
-      "authors": [
-        "Yousef A. Adwady",
-        "Ali K. Muftah",
-        "Ali Snoussi"
-      ],
-      "first_author": "Yousef A. Adwady",
-      "institutions": [
-        "Department of Mechanical Engineering, Higher Institute of Marine Sciences Techniques, Sabratah, Libya",
-        "Department of Mechanical Engineering, Sabratah University, Libya",
-        "University of Gabes, National School of Engineers of Gabes, Laboratory of Applied Thermodynamics, Tunisia"
-      ],
-      "abstract": "Locating where useful energy is destroyed is a prerequisite for improving thermal desalination units. This study presents a component-level exergy assessment of Unit 5 (Phase 2) of the Zuara desalination plant, Libya, a multi-effect distillation unit with thermal vapor compression (MED–TVC) with a nominal capacity of about 20,000 m³/day. Four cases were analysed: design data and actual full-load plant data, each for summer and winter. Steady-state mass, energy and physical (thermomechanical) exergy balances were applied to the thermal vapor compressors, effects, seawater preheaters, final condenser and pumps, with a dead state of 25 °C and 1.013 bar. Chemical exergy was not evaluated because salinity data were not available; the unit exergy effectiveness reported here is the ratio of physical exergy leaving to physical exergy entering the unit boundary, not a product/fuel or separation efficiency. In all four cases the thermal vapor compressors were the largest source of exergy destruction (52–57% of the total), followed by the effects (17–21%). The first effect accounted for about 43–44% of the destruction in the effects, i.e. about 8% of the unit total. For actual full-load summer operation, the total exergy destruction was 19.3 MW, the unit exergy effectiveness 20.2% and the specific exergy destruction 23.0 kWh/m³ (82.9 kJ/kg). The actual summer case had the lowest destruction of the four cases; most of the summer–winter difference at full load (79%) occurred in the seawater preheaters. The thermal vapor compressors and their steam supply are therefore the main targets for further study, within the data and verification limits stated in the paper",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "desalination"
-      ],
-      "score": 30,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "1.013 bar",
-        "52–57%",
-        "17–21%",
-        "43–44%",
-        "8%",
-        "20.2%",
-        "79%"
-      ],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Department of Mechanical Engineering, Higher Institute of Marine Sciences Techniques, Sabratah, Libya、Department of Mechanical Engineering, Sabratah University, Libya；摘要首句：Locating where useful energy is destroyed is a prerequisite for improving thermal desalination units.。",
-      "id": "doi:10.65405/ygf9h329"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.3103/s1063455x2606007x",
-      "title": "Desalination Performance of a Multiple-Basin Solar Still Using Different Wick Thickness",
-      "publication_date": "2026-11-29",
-      "journal": "Journal of Water Chemistry and Technology",
-      "authors": [
-        "Suresh Natrayan",
-        "Jayaprakash Rajan"
-      ],
-      "first_author": "Suresh Natrayan",
+      "first_author": "Li-Tang Chi",
       "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "脱盐/水处理"
+        "COF/MOF膜"
       ],
       "keyword_hits": [
-        "desalination"
+        "mof membrane"
       ],
-      "score": 25,
-      "relevance_class": "膜领域相关",
+      "score": 54,
+      "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；题名线索：Desalination Performance of a Multiple-Basin Solar Still Using Different Wick Thickness。",
-      "id": "doi:10.3103/s1063455x2606007x"
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；题名线索：Mixed-gas transport suppression in tertiary-grown M–gallate MOF membranes。",
+      "id": "doi:10.1016/j.memsci.2026.126222"
     },
     {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.65405/44mt6a95",
-      "title": "تقييم محطة تحلية المياه المستخدمة في غسيل الكلى بمستشفى الجميل العام من ناحية المواصفات الكيميائية للمياه المحلاة",
-      "publication_date": "2026-11-28",
-      "journal": "Al-Farooq Journal of Sciences",
+      "doi": "10.1016/j.cej.2026.182548",
+      "title": "Nanopore-mediated reaction–diffusion–thermal coupling enables Turing-patterned nanofiltration membranes for organic micropollutant removal",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
       "authors": [
-        "ابوعجيله احمد مسعود شتول"
+        "Mengling Fang",
+        "Xuanlin Li",
+        "Xin Huang",
+        "Jiao Tang",
+        "Qizhong Zhang",
+        "Xuanxuan Wu",
+        "Xiuwen Yang",
+        "Haizhou Xue",
+        "Jing Bai",
+        "Jinglai Duan",
+        "Jie Liu",
+        "Huijun Yao"
       ],
-      "first_author": "ابوعجيله احمد مسعود شتول",
-      "institutions": [
-        "المعهد العالي للعلوم والتقنيات الطبية بالجميل –ليبيا"
-      ],
-      "abstract": "هدفت هذه الدراسة إلى تقييم كفاءة محطة معالجة مياه الغسيل الكلوي بمركز غسيل الكلى بمستشفى الجميل العام، وذلك من خلال تقييم جودة المياه كيميائياً ومقارنتها بالمعايير الدولية المعتمدة (ISO 23500 وAAMI)، لما تمثله جودة المياه من عامل أساسي في سلامة مرضى الفشل الكلوي المزمن. اعتمدت الدراسة على المنهج الوصفي التحليلي، حيث جُمعت عينات المياه من ثلاث مراحل مختلفة هي: قبل المعالجة، وأثناء المعالجة، وبعد المعالجة (المنتج النهائي)، وتم إجراء التحاليل الكيميائية اللازمة لقياس الأس الهيدروجيني (pH)، والتوصيلية الكهربائية، وتركيز الكلور الحر والكلور الكلي، ثم مقارنة النتائج بالمواصفات القياسية العالمية. أظهرت النتائج أن نظام التناضح العكسي (Reverse Osmosis) يعمل بكفاءة جيدة، حيث انخفضت تراكيز الكلور إلى مستويات آمنة تقع ضمن الحدود المسموح بها، كما كانت قيم الأس الهيدروجيني ضمن النطاق المقبول، مما يدل على فعالية منظومة المعالجة في توفير مياه آمنة للاستخدام في جلسات الغسيل الكلوي. ورغم أن قيم التوصيلية الكهربائية كانت ضمن الحدود التشغيلية المقبولة، فإنها تستدعي استمرار المراقبة الدورية لضمان المحافظة على أعلى مستويات الجودة. وخلصت الدراسة إلى أن محطة معالجة المياه بالمركز تحقق مستوى جيدًا من الكفاءة التشغيلية وتلتزم بدرجة كبيرة بالمعايير الدولية، مع التأكيد على أهمية الاستمرار في برامج الصيانة الوقائية، وإجراء التحاليل الكيميائية بصورة دورية، والعمل مستقبلاً على تطوير النظام للوصول إلى إنتاج المياه فائقة النقاء (Ultrapure Water)، بما يسهم في تعزيز سلامة المرضى وتقليل المضاعفات المرتبطة بجودة مياه الغسيل الكلوي.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "reverse osmosis"
-      ],
-      "score": 25,
-      "relevance_class": "领域扩展",
-      "key_numbers": [],
-      "brief": "定位：领域扩展；主题：脱盐/水处理；团队：المعهد العالي للعلوم والتقنيات الطبية بالجميل –ليبيا；摘要首句：هدفت هذه الدراسة إلى تقييم كفاءة محطة معالجة مياه الغسيل الكلوي بمركز غسيل الكلى بمستشفى الجميل العام، وذلك من خلال تقييم جودة المياه كيميائياً ومقارنتها بالمعايير الدولية المعتمدة (ISO 23500 وAAMI)، لما تمثله جودة المياه من عا…。",
-      "id": "doi:10.65405/44mt6a95"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1007/s40430-026-06912-7",
-      "title": "Experimental optimization of a bubble column HDH desalination system using Taguchi analysis",
-      "publication_date": "2026-11-26",
-      "journal": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
-      "authors": [
-        "Fifi N. M. Elwekeel",
-        "Mostafa S. Faramawy",
-        "Wael I. A. Aly"
-      ],
-      "first_author": "Fifi N. M. Elwekeel",
+      "first_author": "Mengling Fang",
       "institutions": [],
       "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "脱盐/水处理"
+        "纳滤"
       ],
       "keyword_hits": [
-        "desalination"
+        "nanofiltration"
       ],
-      "score": 25,
-      "relevance_class": "膜领域相关",
+      "score": 54,
+      "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；题名线索：Experimental optimization of a bubble column HDH desalination system using Taguchi analysis。",
-      "id": "doi:10.1007/s40430-026-06912-7"
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Nanopore-mediated reaction–diffusion–thermal coupling enables Turing-patterned nanofiltration membranes for organic micropollutant removal。",
+      "id": "doi:10.1016/j.cej.2026.182548"
     },
     {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1002/anie.anie-26-23707",
-      "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?",
-      "publication_date": "2026-11-28",
-      "journal": "Angewandte Chemie International Edition",
+      "doi": "10.1016/j.memsci.2026.126481",
+      "title": "Fine-tuning polyamide nanopores through ethyl benzoate-mediated interfacial polymerization for enhanced PFAS removal",
+      "publication_date": "2026-12-01",
+      "journal": "Journal of Membrane Science",
       "authors": [
-        "Xin Liu",
-        "Soumaya Khlifi",
-        "Haochen Wang",
-        "Niveen M. Khashab"
+        "Guangchao Li",
+        "Hao Li",
+        "Ning Ma",
+        "Xinwei Kang",
+        "Xiaowen Zhang",
+        "Shuaiyao Huang",
+        "Yu Xing",
+        "Yongshan Ma",
+        "Feihong Wang",
+        "Xuewu Zhu"
       ],
-      "first_author": "Xin Liu",
-      "institutions": [
-        "Smart Hybrid Materials Laboratory (SHMs), Division of Physical Science and Engineering King Abdullah University of Science and Technology (KAUST) Thuwal Kingdom of Saudi Arabia"
-      ],
-      "abstract": "ABSTRACT The growing demand for energy‐efficient separation technologies has stimulated increasing interest in molecular recognition as an alternative to conventional separation processes. Macrocyclic hosts are particularly attractive in this regard because their well‐defined cavities and tunable chemical environments enable selective recognition of molecules and ions that differ only subtly in size, shape, functionality, or charge distribution. In this review, we summarize recent advances in macrocycle‐based molecular recognition and its translation into selective separation, with particular emphasis on cucurbit[n]urils, pillar[n]arenes, imine/amine‐linked macrocycles, and other emerging functional macrocycles. We highlight how cavity geometry, functional‐group positioning, and solid‐state organization regulate host‐guest interactions and ultimately determine separation selectivity. Major attention is given to the interplay between molecular recognition and material‐level processes, including guest accessibility, diffusion, crystal packing, structural reorganization, and regeneration, which collectively influence separation selectivity and efficiency. Finally, we discuss current challenges in establishing predictive molecular design principles, understanding separation mechanisms under realistic conditions, and developing stable, regenerable, and scalable materials for practical separation processes.",
+      "first_author": "Guangchao Li",
+      "institutions": [],
+      "abstract": "",
       "cited_by_count": 0,
       "topics": [
-        "离子筛分"
+        "聚酰胺/TFC"
       ],
       "keyword_hits": [
-        "selectivity"
+        "interfacial polymerization"
       ],
-      "score": 20,
-      "relevance_class": "领域扩展",
+      "score": 54,
+      "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：领域扩展；主题：离子筛分；团队：Smart Hybrid Materials Laboratory (SHMs), Division of Physical Science and Engineering King Abdullah University of Science and Technology (KAUST) Thuwal Kingdom of Saudi Arabia；摘要首句：ABSTRACT The growing demand for energy‐efficient separation technologies has stimulated increasing interest in molecular recognition as an alternative to conventional separation processes.。",
-      "id": "doi:10.1002/anie.anie-26-23707"
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC；题名线索：Fine-tuning polyamide nanopores through ethyl benzoate-mediated interfacial polymerization for enhanced PFAS removal。",
+      "id": "doi:10.1016/j.memsci.2026.126481"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1007/s41204-026-00634-w",
+      "title": "Retraction Note: Zirconium-based metal-organic frameworks (MOFs) for advanced nanofiltration applications: a minireview",
+      "publication_date": "2026-11-30",
+      "journal": "Nanotechnology for Environmental Engineering",
+      "authors": [
+        "Ikhazuagbe Hilary Ifijen",
+        "Odunola Latifah Odofin",
+        "Oluwaseun Adeleye",
+        "Somtochukwu Samuel Okonkwo",
+        "Omolayo M. Ikumapayi",
+        "Emo Obadiah",
+        "Chiamaka Chiagoziem Chukwujama",
+        "Joshua Osaretin Onaifo"
+      ],
+      "first_author": "Ikhazuagbe Hilary Ifijen",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 54,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；题名线索：Retraction Note: Zirconium-based metal-organic frameworks (MOFs) for advanced nanofiltration applications: a minireview。",
+      "id": "doi:10.1007/s41204-026-00634-w"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.cej.2026.183193",
+      "title": "MXene barrier-induced polyamide membrane with abundant nanovoids for superior desalination",
+      "publication_date": "2026-12-01",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Dehao Yu",
+        "Yuhao Chen",
+        "Tengfang Zhang",
+        "Yuteng Wei",
+        "Xiaorui Luo",
+        "Dingdong Chai",
+        "Wenguang Wang",
+        "Haixiang Sun"
+      ],
+      "first_author": "Dehao Yu",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "聚酰胺/TFC",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "polyamide membrane",
+        "desalination"
+      ],
+      "score": 53,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；题名线索：MXene barrier-induced polyamide membrane with abundant nanovoids for superior desalination。",
+      "id": "doi:10.1016/j.cej.2026.183193"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1016/j.desal.2026.120752",
+      "title": "Electrostatic and hydrogen-bonding barriers regulate cation transport in covalent organic framework nanochannels",
+      "publication_date": "2026-12-01",
+      "journal": "Desalination",
+      "authors": [
+        "Chenchen Ma",
+        "Zheng Chang",
+        "Botong Liu",
+        "Xingtao Xu",
+        "Jing Ma",
+        "Jinshu Lu",
+        "Liang Bai"
+      ],
+      "first_author": "Chenchen Ma",
+      "institutions": [],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳米通道/限域传输",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanochannel",
+        "desalination"
+      ],
+      "score": 51,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳米通道/限域传输 / 脱盐/水处理；题名线索：Electrostatic and hydrogen-bonding barriers regulate cation transport in covalent organic framework nanochannels。",
+      "id": "doi:10.1016/j.desal.2026.120752"
     }
   ],
   "trends": {
     "topics": [
       {
         "name": "脱盐/水处理",
-        "count": 119,
-        "delta": -11
+        "count": 128,
+        "delta": -6
       },
       {
         "name": "纳滤",
-        "count": 89,
-        "delta": 23
+        "count": 126,
+        "delta": 55
       },
       {
         "name": "离子筛分",
-        "count": 77,
-        "delta": -28
+        "count": 83,
+        "delta": -19
       },
       {
         "name": "聚酰胺/TFC",
-        "count": 57,
-        "delta": 27
-      },
-      {
-        "name": "纳米通道/限域传输",
-        "count": 37,
-        "delta": -34
+        "count": 73,
+        "delta": 40
       },
       {
         "name": "COF/MOF膜",
-        "count": 34,
-        "delta": 27
+        "count": 41,
+        "delta": 36
+      },
+      {
+        "name": "纳米通道/限域传输",
+        "count": 35,
+        "delta": -34
       },
       {
         "name": "二维层状膜",
-        "count": 15,
-        "delta": -3
+        "count": 17,
+        "delta": -1
       },
       {
         "name": "有机溶剂纳滤",
         "count": 12,
         "delta": -6
+      },
+      {
+        "name": "硫属二维材料",
+        "count": 1,
+        "delta": 1
       }
     ],
     "journals": [
       {
         "name": "Journal of Membrane Science",
-        "count": 206,
-        "delta": 206
+        "count": 199,
+        "delta": 199
       },
       {
         "name": "Separation and Purification Technology",
-        "count": 121,
-        "delta": 121
+        "count": 120,
+        "delta": 120
       },
       {
         "name": "Desalination",
-        "count": 75,
-        "delta": 75
-      },
-      {
-        "name": "Advanced Functional Materials",
-        "count": 45,
-        "delta": 45
-      },
-      {
-        "name": "Journal of Water Process Engineering",
-        "count": 45,
-        "delta": 45
+        "count": 80,
+        "delta": 80
       },
       {
         "name": "Small",
+        "count": 45,
+        "delta": 45
+      },
+      {
+        "name": "Advanced Functional Materials",
         "count": 44,
         "delta": 44
       },
       {
-        "name": "Angewandte Chemie International Edition",
-        "count": 37,
-        "delta": 37
+        "name": "Journal of Water Process Engineering",
+        "count": 42,
+        "delta": 42
       },
       {
-        "name": "Environmental Science &amp; Technology",
-        "count": 35,
-        "delta": 35
+        "name": "Angewandte Chemie International Edition",
+        "count": 36,
+        "delta": 36
       },
       {
         "name": "Chemical Engineering Journal",
-        "count": 31,
-        "delta": 31
+        "count": 36,
+        "delta": 36
+      },
+      {
+        "name": "Environmental Science &amp; Technology",
+        "count": 34,
+        "delta": 34
       },
       {
         "name": "Membranes",
-        "count": 30,
-        "delta": 30
+        "count": 29,
+        "delta": 29
       },
       {
         "name": "Angewandte Chemie",
-        "count": 28,
-        "delta": 28
+        "count": 27,
+        "delta": 27
       },
       {
         "name": "Journal of Thermal Analysis and Calorimetry",
@@ -1543,8 +2954,8 @@
     "authors": [
       {
         "name": "Menachem Elimelech",
-        "count": 20,
-        "delta": 20
+        "count": 18,
+        "delta": 18
       },
       {
         "name": "Faizan Ahmed",
@@ -1553,23 +2964,8 @@
       },
       {
         "name": "Qin Shen",
-        "count": 16,
-        "delta": 16
-      },
-      {
-        "name": "Xinyu Zhang",
-        "count": 14,
-        "delta": 14
-      },
-      {
-        "name": "Lei Dai",
-        "count": 14,
-        "delta": 14
-      },
-      {
-        "name": "Shenghai Li",
-        "count": 14,
-        "delta": 14
+        "count": 15,
+        "delta": 15
       },
       {
         "name": "Feiyun Sun",
@@ -1582,27 +2978,17 @@
         "delta": 14
       },
       {
-        "name": "Chao Zhang",
+        "name": "Lei Dai",
         "count": 13,
         "delta": 13
       },
       {
-        "name": "Ping Li",
+        "name": "Shenghai Li",
         "count": 13,
         "delta": 13
       },
       {
-        "name": "Rui Wang",
-        "count": 13,
-        "delta": 13
-      },
-      {
-        "name": "Daniel Yee Fan Ng",
-        "count": 13,
-        "delta": 13
-      },
-      {
-        "name": "Rong Wang",
+        "name": "Lijun Liang",
         "count": 13,
         "delta": 13
       },
@@ -1612,7 +2998,32 @@
         "delta": 13
       },
       {
-        "name": "Lijun Liang",
+        "name": "Zhe Yang",
+        "count": 13,
+        "delta": 13
+      },
+      {
+        "name": "Chao Zhang",
+        "count": 12,
+        "delta": 12
+      },
+      {
+        "name": "Xinyu Zhang",
+        "count": 12,
+        "delta": 12
+      },
+      {
+        "name": "Ping Li",
+        "count": 12,
+        "delta": 12
+      },
+      {
+        "name": "Rui Wang",
+        "count": 12,
+        "delta": 12
+      },
+      {
+        "name": "Can Li",
         "count": 12,
         "delta": 12
       }
@@ -1620,13 +3031,13 @@
     "institutions": [
       {
         "name": "Chinese Academy of Sciences",
-        "count": 38,
-        "delta": 38
+        "count": 37,
+        "delta": 37
       },
       {
         "name": "University of Science and Technology of China",
-        "count": 26,
-        "delta": 26
+        "count": 25,
+        "delta": 25
       },
       {
         "name": "Tiangong University",
