@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "version": "2.2",
-  "updated_at": "2026-12-12T11:51:29.918031+00:00",
-  "updated_at_local": "2026-12-12 19:50 (UTC+8)",
+  "updated_at": "2026-12-13T09:42:28.089570+00:00",
+  "updated_at_local": "2026-12-13 17:39 (UTC+8)",
   "stats": {
-    "fetched": 1452,
-    "related": 59,
-    "recommended": 31,
+    "fetched": 1133,
+    "related": 53,
+    "recommended": 29,
     "window_days": 7,
     "sources": [
       "OpenAlex",
@@ -327,7 +327,7 @@
       "authors": [
         "Alexey R. Tsyganov",
         "Ilya V. Zotov",
-        "Maria A. Vikulova",
+        "María Vikulova",
         "Liliia Alekseevna Maksimova",
         "Nikolay V. Gorshkov",
         "Alexey Tsyganov",
@@ -630,9 +630,9 @@
       "id": "doi:10.1002/ange-26-24498"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7247737983",
-      "openalex_url": "https://openalex.org/W7247737983",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
       "doi": "10.3390/ijms272311081",
       "title": "Desalination Performance Through Polarized Conical Channels of Multilayer Boron Nitride Nanosheets: A Molecular Dynamics Simulation Study",
       "publication_date": "2026-12-07",
@@ -642,16 +642,12 @@
         "Deren Liu",
         "Zhensheng Zhou",
         "Qin Luo",
-        "Ning Cai",
+        "Cai Ning",
         "Yuzhen Liu",
-        "Haiqi Gao",
-        "Cai Ning"
+        "Haiqi Gao"
       ],
       "first_author": "Jiangfei Yuan",
       "institutions": [
-        "Nanjing University of Science and Technology",
-        "Jiangsu University of Science and Technology",
-        "Xinjiang University",
         "Department of Applied Physics, Nanjing University of Science and Technology, Nanjing 210094, China",
         "College of Environmental and Chemical Engineering, Jiangsu University of Science and Technology, Zhenjiang 212003, China",
         "College of Chemistry, Xinjiang University, Urumqi 830017, China"
@@ -671,7 +667,7 @@
       "score": 71,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Nanjing University of Science and Technology、Jiangsu University of Science and Technology；摘要首句：Atomically thin nanoporous hexagonal boron nitride (h-BN) membranes are promising candidates for desalination due to their excellent mechanical strength and chemical stability.。",
+      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Department of Applied Physics, Nanjing University of Science and Technology, Nanjing 210094, China、College of Environmental and Chemical Engineering, Jiangsu University of Science and Technology, Zhenjiang 212003, China；摘要首句：Atomically thin nanoporous hexagonal boron nitride (h-BN) membranes are promising candidates for desalination due to their excellent mechanical strength and chemical stability.。",
       "id": "doi:10.3390/ijms272311081"
     },
     {
@@ -712,47 +708,6 @@
       "id": "doi:10.1007/s13201-026-03036-0"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7247564282",
-      "openalex_url": "https://openalex.org/W7247564282",
-      "doi": "10.1021/jacs.6c22013",
-      "title": "Spatial Programming of Transport Pathways in Covalent Organic Framework Membranes",
-      "publication_date": "2026-12-07",
-      "journal": "Journal of the American Chemical Society",
-      "authors": [
-        "Zhuozhi Lai",
-        "Yaolu Zhou",
-        "Yunqing Su",
-        "Sai Wang",
-        "Shengqian Ma",
-        "Qi Sun"
-      ],
-      "first_author": "Zhuozhi Lai",
-      "institutions": [
-        "Zhejiang University",
-        "Zhejiang Normal University",
-        "University of North Texas",
-        "Zhejiang University , , ,",
-        "Zhejiang Normal University , , ,",
-        "University of North Texas , , 1508 W. Mulberry St. , , ,"
-      ],
-      "abstract": "Abstract Membrane design has traditionally focused on tailoring local pore properties to improve selectivity, whereas the role of their spatial arrangement along transport pathways remains less understood. An interaction that favors selective entry may also impede subsequent migration, suggesting that membrane performance depends not only on local chemistry but also on where its effects arise. This Perspective examines spatial programming in covalent organic framework (COF) membranes as a strategy for organizing distinct chemical environments along the transport pathways. We discuss how modular assembly, reaction-driven transformation, and in situ growth encoding enable spatial differentiation within COF membranes and examine how these architectures affect selectivity, transport resistance, and directional response. The chemical profile established during fabrication may differ from the functional environments experienced by permeating species under the operating conditions. We identify experimental strategies for linking spatial organization to the transport function. Finally, we propose an inverse-design framework that starts from the desired transport behavior and works backward to the positions, spatial extents, and connections of functional regions. This approach shifts the emphasis from creating asymmetric structures to designing spatial arrangements that are intended to enhance discrimination while limiting unnecessary transport resistance.",
-      "cited_by_count": 0,
-      "topics": [
-        "COF/MOF膜"
-      ],
-      "keyword_hits": [
-        "cof membrane",
-        "covalent organic framework membrane",
-        "selectivity"
-      ],
-      "score": 66,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Zhejiang University、Zhejiang Normal University；摘要首句：Abstract Membrane design has traditionally focused on tailoring local pore properties to improve selectivity, whereas the role of their spatial arrangement along transport pathways remains less understood.。",
-      "id": "doi:10.1021/jacs.6c22013"
-    },
-    {
       "source_db": "OpenAlex",
       "openalex_id": "W7247760487",
       "openalex_url": "https://openalex.org/W7247760487",
@@ -786,6 +741,44 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：纳滤 / 有机溶剂纳滤；团队：Huaqiao University；题名线索：Phytic acid-modified PMIA substrates and mixed monomer strategy for organic solvent nanofiltration membranes。",
       "id": "doi:10.1016/j.seppur.2026.141212"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1021/jacs.6c22013",
+      "title": "Spatial Programming of Transport Pathways in Covalent Organic Framework Membranes",
+      "publication_date": "2026-12-07",
+      "journal": "Journal of the American Chemical Society",
+      "authors": [
+        "Zhuozhi Lai",
+        "Yaolu Zhou",
+        "Yunqing Su",
+        "Sai Wang",
+        "Shengqian Ma",
+        "Qi Sun"
+      ],
+      "first_author": "Zhuozhi Lai",
+      "institutions": [
+        "Zhejiang University , , ,",
+        "Zhejiang Normal University , , ,",
+        "University of North Texas , , 1508 W. Mulberry St. , , ,"
+      ],
+      "abstract": "Abstract Membrane design has traditionally focused on tailoring local pore properties to improve selectivity, whereas the role of their spatial arrangement along transport pathways remains less understood. An interaction that favors selective entry may also impede subsequent migration, suggesting that membrane performance depends not only on local chemistry but also on where its effects arise. This Perspective examines spatial programming in covalent organic framework (COF) membranes as a strategy for organizing distinct chemical environments along the transport pathways. We discuss how modular assembly, reaction-driven transformation, and in situ growth encoding enable spatial differentiation within COF membranes and examine how these architectures affect selectivity, transport resistance, and directional response. The chemical profile established during fabrication may differ from the functional environments experienced by permeating species under the operating conditions. We identify experimental strategies for linking spatial organization to the transport function. Finally, we propose an inverse-design framework that starts from the desired transport behavior and works backward to the positions, spatial extents, and connections of functional regions. This approach shifts the emphasis from creating asymmetric structures to designing spatial arrangements that are intended to enhance discrimination while limiting unnecessary transport resistance.",
+      "cited_by_count": 0,
+      "topics": [
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "cof membrane",
+        "covalent organic framework membrane",
+        "selectivity"
+      ],
+      "score": 66,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Zhejiang University , , ,、Zhejiang Normal University , , ,；摘要首句：Abstract Membrane design has traditionally focused on tailoring local pore properties to improve selectivity, whereas the role of their spatial arrangement along transport pathways remains less understood.。",
+      "id": "doi:10.1021/jacs.6c22013"
     },
     {
       "source_db": "OpenAlex",
@@ -829,30 +822,25 @@
       "id": "doi:10.1016/j.idairyj.2026.106928"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7248847750",
-      "openalex_url": "https://openalex.org/W7248847750",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
       "doi": "10.1002/adfm.80137",
       "title": "Methyl‐Boosted Metal‐Covalent Organic Framework Membranes for Photocatalytic Uranium Extraction From Wastewater and Seawater",
       "publication_date": "2026-12-08",
       "journal": "Advanced Functional Materials",
       "authors": [
         "Xiaolin Zheng",
-        "Yanchao wang",
-        "SiQi Han",
+        "Yanchao Wang",
+        "Siqi Han",
         "Taihang Lv",
         "Yan Ding",
         "Haotian Wu",
         "Chenxi Zhang",
-        "Libin Yang",
-        "Yanchao Wang",
-        "Siqi Han"
+        "Libin Yang"
       ],
       "first_author": "Xiaolin Zheng",
       "institutions": [
-        "Tianjin University of Science and Technology",
-        "China National Nuclear Corporation",
-        "Tianjin University of Technology",
         "State Key Laboratory of Bio‐based Fiber Materials College of Chemical Engineering and Materials Science Tianjin University of Science and Technology Tianjin People's Republic of China",
         "Beijing Research Institute of Chemical Engineering and Metallurgy CNNC Key Laboratory On Uranium Extraction from Seawater China National Nuclear Corporation Beijing People's Republic of China",
         "School of Chemistry and Chemical Engineering Tianjin University of Technology Tianjin People's Republic of China"
@@ -870,7 +858,7 @@
       "key_numbers": [
         "4H"
       ],
-      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Tianjin University of Science and Technology、China National Nuclear Corporation；摘要首句：ABSTRACT Uranium extraction covers two typical scenarios: acidic uranium‐bearing nuclear wastewater with free UO 2 2+ , and natural seawater where hexavalent uranium predominantly occurs as UO 2 (CO 3 ) 3 4− .。",
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：State Key Laboratory of Bio‐based Fiber Materials College of Chemical Engineering and Materials Science Tianjin University of Science and Technology Tianjin People's Republic of China、Beijing Research Institute of Chemical Engineering and Metallurgy CNNC Key Laboratory On Uranium Extraction from Seawater China National Nuclear Corporation Beijing People's Republic of China；摘要首句：ABSTRACT Uranium extraction covers two typical scenarios: acidic uranium‐bearing nuclear wastewater with free UO 2 2+ , and natural seawater where hexavalent uranium predominantly occurs as UO 2 (CO 3 ) 3 4− .。",
       "id": "doi:10.1002/adfm.80137"
     },
     {
@@ -911,46 +899,6 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：离子筛分 / COF/MOF膜；团队：Fuyang Normal University、Virginia Commonwealth University；摘要首句：Efficient processing of low-concentration CO 2 (< 5 vol%) is a key challenge for achieving the dual carbon goals, with core bottlenecks of poor adsorption selectivity, high activation energy barriers, and decoupled capture and …。",
       "id": "doi:10.1007/s42114-026-02218-3"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7249841490",
-      "openalex_url": "https://openalex.org/W7249841490",
-      "doi": "10.64064/1658-4260.1032",
-      "title": "Effect of Flow Angle on Temperature Polarization in Direct-Contact Membrane Distillation",
-      "publication_date": "2026-12-09",
-      "journal": "Journal of King Abdulaziz University-Engineering Sciences",
-      "authors": [
-        "Marwan Mohammed Hassan Al-Baiti",
-        "Iqbal Ahmad Moujdin",
-        "Eydha Almatrafi",
-        "Hani Abdulelah Abulkhair"
-      ],
-      "first_author": "Marwan Mohammed Hassan Al-Baiti",
-      "institutions": [
-        "King Abdulaziz University"
-      ],
-      "abstract": "Temperature polarization (TP) limits direct-contact membrane distillation (DCMD) by reducing the effective membrane-surface temperature difference and vapor-pressure driving force. This study experimentally evaluates flow-angle configuration as a passive, spacer-free approach to improving near-membrane thermal behavior and heat utilization in DCMD. A neat low-density polyethylene (LDPE) flat-sheet membrane was tested with real desalination brine at approximately 60 ppt under three relative flow orientations, 0°, 45°, and 90°, at feed inlet temperatures of 50–65 °C and a permeate inlet temperature near 7.5 °C. Permeate flux was measured gravimetrically, while near-membrane temperatures were estimated from external infrared thermography using a Newton-cooling correction. Salt rejection remained above 99.99%, confirming non-wetted operation. The results revealed a clear angle–temperature crossover. At 50–55 °C, the 45° configuration gave the best performance, reaching 2.68 kg m–2 h–1 at 55 °C, 133% higher than the 0° case, with the highest latent heat fraction of 0.792. At 60–65 °C, the optimum shifted to 90°, reaching 2.43 kg m–2 h–1 at 65 °C, 88% higher than 0°, with a latent fraction near 0.74. The reconstructed temperature-polarization coefficient ranged from 0.355 to 0.418, and the energy-balance closure deviation remained within 0.13–12.83%. Vapor-pressure and apparent transport analyses showed that the bulk temperature difference alone could not explain the flux ranking. These results demonstrate that flow-angle configuration can tune DCMD productivity and heat utilization according to the operating-temperature window without adding spacers or turbulence promoters.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "salt rejection",
-        "rejection",
-        "desalination"
-      ],
-      "score": 58,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "99.99%",
-        "2 h",
-        "133%",
-        "88%",
-        "0.13–12.83%"
-      ],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：King Abdulaziz University；摘要首句：Temperature polarization (TP) limits direct-contact membrane distillation (DCMD) by reducing the effective membrane-surface temperature difference and vapor-pressure driving force.。",
-      "id": "doi:10.64064/1658-4260.1032"
     },
     {
       "source_db": "OpenAlex",
@@ -1188,49 +1136,6 @@
       "id": "doi:10.1038/s41545-026-00659-3"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7249876591",
-      "openalex_url": "https://openalex.org/W7249876591",
-      "doi": "10.1002/advs.79215",
-      "title": "Polyoxometalate–Carbon Dot Supramolecular Complexes Enhance Proton/Hydrogen Transport Selectivity in Nafion Membranes for Efficient Water Electrolysis",
-      "publication_date": "2026-12-08",
-      "journal": "Advanced Science",
-      "authors": [
-        "Shihao Song",
-        "Peng Zuo",
-        "Xiaoyan Gu",
-        "Tingting Li",
-        "Jingru Zhang",
-        "Weizhuo Chu",
-        "Siqi He",
-        "Dong Yao",
-        "You‐Liang Zhu",
-        "Haolong Li"
-      ],
-      "first_author": "Shihao Song",
-      "institutions": [
-        "Jilin University",
-        "State Key Laboratory of Supramolecular Structure and Materials"
-      ],
-      "abstract": "High-performance proton exchange membranes (PEMs) are central to the efficiency and safety of proton exchange membrane water electrolysis (PEMWE). However, benchmark Nafion membranes face a selectivity trade-off because proton transport and hydrogen diffusion occur through spatially overlapped hydrated ionic pathways, making it difficult to enhance proton conduction while suppressing hydrogen crossover. Herein, a supramolecular complexation strategy is reported to regulate selective transport within the ionic domains of Nafion. Fluoroalkyl-grafted polyoxometalates (FSiW) and carbon dots (CDs) were introduced as synergistic components into Nafion ionic domains through multiple supramolecular interactions. FSiW provides additional proton sources and hopping sites, while CDs act as multipoint supramolecular cross-linkers that restrict domain swelling and create steric barriers against hydrogen diffusion. This dual-component modification preserves the intrinsic bicontinuous microphase morphology of Nafion while effectively enhancing proton/hydrogen transport selectivity. The optimized hybrid membrane exhibits a 24.2% increase in proton conductivity and a 38.5% decrease in hydrogen permeation current. In PEMWE cells, it delivers 3 A cm-2 at 1.75 V, shows remarkably reduced H2-in-O2 content and sustained long-term operational performance. This work provides a supramolecular strategy for constructing high-performance, proton-selective PEMs for efficient water electrolysis.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "hydrated ion",
-        "selectivity"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "24.2%",
-        "38.5%"
-      ],
-      "brief": "定位：核心膜分离；主题：离子筛分；团队：Jilin University、State Key Laboratory of Supramolecular Structure and Materials；摘要首句：High-performance proton exchange membranes (PEMs) are central to the efficiency and safety of proton exchange membrane water electrolysis (PEMWE).。",
-      "id": "doi:10.1002/advs.79215"
-    },
-    {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
@@ -1316,6 +1221,70 @@
     },
     {
       "source_db": "OpenAlex",
+      "openalex_id": "W7250744282",
+      "openalex_url": "https://openalex.org/W7250744282",
+      "doi": "10.17613/q8x0h-n7h39",
+      "title": "Feminist Philosophy of Pre-Manifestural Creation: Care Ethics and Aesthetic Membranes Under the Symbolic Crisis",
+      "publication_date": "2026-12-13",
+      "journal": "Knowledge Commons Works (Michigan State University)",
+      "authors": [
+        "Wanhong HUANG"
+      ],
+      "first_author": "Wanhong HUANG",
+      "institutions": [],
+      "abstract": "Across feminist ethics, post-Lacanian psychoanalysis, political economy, and contemporary aesthetics, a persistent structural question governs the fate of human creativity during the unfolding Symbolic Crisis: how living relational vitality arises from embodied vulnerability, care, and surface adornment without sliding either into sovereign foreclosure or into uncompensated extraction. Conventional debates stall inside false binaries opposing abstract principles to concrete affection, bare authenticity to cosmetic artifice, and selfless maternal gifting to calculating market exchange. Anchored in historical materialism and the three-register ontology of Generative-Relational Theory (Ontological $\\mathcal{O}$, Relational $\\mathcal{R}$, and Manifestational $\\mathcal{M}$), this monograph advances an explicitly pro-feminist philosophy of non-sovereign relational flourishing and co-creation across contemporary uneven global labor regimes, spanning the long transition from Second Age Symbolic Divinity through the Symbolic Crisis toward Third Age Relational Divinity. First, the treatise replaces the imprecise opposition of concrete and abstract with a rigorous dual-coordinate architecture pairing the Lacanian pre-symbolic seam with the pre-manifestural domain ($\\mathcal{O}$ and uncodified $\\mathcal{R}$ prior to manifestural crystallization in $\\mathcal{M}$), resolving the paradox of staged pre-symbolic artifacts such as cosmetic finishes, neotenic character surfaces, and haptic film textures. Second, it develops four dialectical engines of feminist creation: rewriting Order-0 of Stratified Creation as actively maintained care and natality infrastructure; analyzing the mutual transformation between vulnerability and Symbolic power across emancipatory openings and coercive inversions; isolating the non-essentialist structural hazard of an engulfing Big Other ($A_{\\mathrm{sink}}$) governing through boundless receptivity alongside phallic foreclosure ($A_{\\mathrm{law}}$); and constructing a three-tier hierarchy separating foreclosed closure, capitalist pre-designed vacancies, and compact water-like Generative Symbolic Emptiness near-meta generative substrates ($\\mathcal{S}$) wherein counterparties expend living generativity to co-create vacancies themselves and co-complete local legislation. Third, it elaborates Cosmetics Theory as a semi-permeable two-way embodied membrane bridging interpersonal Gift co-presence and detached one-way Cinema, pairing a topological study of cuteness and staged vulnerability with the polarity of sovereign beauty. Fourth, it constructs a framework of multilateral epistemic justice centered on vacancy recognition and a practical social-reproduction justice protocol grounded in the Value Conversion Nomos, culminating at the threshold of the post-labor horizon alongside strictly subordinate auxiliary theorems on interfacial thermodynamics, four-condition anti-extraction separation, and eight explicit falsifiers.",
+      "cited_by_count": 0,
+      "topics": [
+        "离子筛分"
+      ],
+      "keyword_hits": [
+        "ion separation"
+      ],
+      "score": 49,
+      "relevance_class": "膜领域相关",
+      "key_numbers": [],
+      "brief": "定位：膜领域相关；主题：离子筛分；摘要首句：Across feminist ethics, post-Lacanian psychoanalysis, political economy, and contemporary aesthetics, a persistent structural question governs the fate of human creativity during the unfolding Symbolic Crisis: how living relati…。",
+      "id": "doi:10.17613/q8x0h-n7h39"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.52825/solarpaces.v4i.3051",
+      "title": "Optimum Sizing of Concentrated Solar Powered Reverse Osmosis Desalination Systems",
+      "publication_date": "2026-12-10",
+      "journal": "SolarPACES Conference Proceedings",
+      "authors": [
+        "Kosmas A. Kavadias",
+        "Athanasios Theodorakopoulos"
+      ],
+      "first_author": "Kosmas A. Kavadias",
+      "institutions": [],
+      "abstract": "The Mediterranean basin is among the world’s most water-stressed regions, with water availability projected to decline by 41% by the end of the century [1]. Solar-powered desalination offers a viable solution by leveraging the region’s high solar irradiance. PV-RO is the dominant technology, accounting for 40% of solar-driven desalination systems worldwide [2], while CSP is gaining increasing attention due to its comparatively higher efficiency and ability to provide both thermal and electrical energy for desalination [3]. Effective planning, design, and sizing are therefore essential for long-term performance, reliability, and cost-effectiveness. However, research on CSP-desalination sizing remains limited, particularly for island environments with strongly seasonal demand [4]. This study examines the sizing, spatial planning, and operation of a proposed CSP-RO system on Naxos, a medium-sized Greek island with semi-arid conditions and seasonal demand fluctuations. A parametric framework was developed to estimate the required system size over 30 years using monthly water-balance equations and demographic, socioeconomic, climatic, technical, and geospatial data. Long-term precipitation decline and the initial water volume in the island’s reservoirs were the two key variables assessed in this study. Results indicated that precipitation reductions of 10%, 20%, and 30% increased the required system capacity by 10%, 18%, and 25%, respectively. Initial reservoir levels mainly affected early operational stability and supply-demand balance, with moderate reserves enabling a faster transition to stable operation while spatial analysis results identified only one suitable deployment area. This methodology provides a practical basis for long-term CSP-RO design under climate variability.",
+      "cited_by_count": 0,
+      "topics": [
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "reverse osmosis",
+        "desalination"
+      ],
+      "score": 48,
+      "relevance_class": "膜领域相关",
+      "key_numbers": [
+        "41%",
+        "40%",
+        "10%",
+        "20%",
+        "30%",
+        "18%",
+        "25%"
+      ],
+      "brief": "定位：膜领域相关；主题：脱盐/水处理；摘要首句：The Mediterranean basin is among the world’s most water-stressed regions, with water availability projected to decline by 41% by the end of the century [1].。",
+      "id": "doi:10.52825/solarpaces.v4i.3051"
+    },
+    {
+      "source_db": "OpenAlex",
       "openalex_id": "W7248835626",
       "openalex_url": "https://openalex.org/W7248835626",
       "doi": "10.1016/j.seppur.2026.141154",
@@ -1391,77 +1360,6 @@
       "key_numbers": [],
       "brief": "定位：膜领域相关；主题：有机溶剂纳滤；团队：Massachusetts Institute of Technology , , 77 Massachusetts Avenue , , ,、Texas Tech University , , , ,；摘要首句：Abstract Membrane-based separations offer an energy-efficient alternative to thermal methods for organic solvent separations.。",
       "id": "doi:10.1021/acs.macromol.6c02354"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7250255937",
-      "openalex_url": "https://openalex.org/W7250255937",
-      "doi": "10.1038/s41545-026-00627-x",
-      "title": "Transformer−enhanced 3D CNN for predicting structural and transport properties of porous materials for membrane distillation",
-      "publication_date": "2026-12-10",
-      "journal": "npj Clean Water",
-      "authors": [
-        "Honglin Liu",
-        "Xuzheng Tian",
-        "Karl I. Jacob",
-        "Youjiang Wang"
-      ],
-      "first_author": "Honglin Liu",
-      "institutions": [
-        "Georgia Institute of Technology"
-      ],
-      "abstract": "Freshwater scarcity drives the need for advanced membrane distillation (MemD) technologies. This study introduces a hybrid framework combining molecular dynamics (MDyn) simulations with a Transformer-enhanced 3D CNN (TRM-CNN) model to predict the structural and heat & mass transfer properties of graphene aerogel (GA) membranes. Our model achieves a 56.78% reduction in Mean Squared Error (MSE) and a 16.80% increase in Coefficient of Determination ( R 2 ) compared to a baseline convolutional model, while reducing training time by 28.22%. High prediction accuracy is observed for density and thermal conductivity, with challenges noted for tortuosity and water diffusivity. This approach provides a scalable, extendable, rapid, straightforward, and non-destructive approach for performance prediction and the structure optimization of GA and other porous materials, accelerating the advancement of sustainable desalination technologies.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "desalination"
-      ],
-      "score": 38,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "56.78%",
-        "16.80%",
-        "28.22%"
-      ],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Georgia Institute of Technology；摘要首句：Freshwater scarcity drives the need for advanced membrane distillation (MemD) technologies.。",
-      "id": "doi:10.1038/s41545-026-00627-x"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7250205610",
-      "openalex_url": "https://openalex.org/W7250205610",
-      "doi": "10.3390/membranes16120425",
-      "title": "Electrospun Nanofiber-Modified Cation-Exchange Membranes for Monovalent Cation-Selective Electrodialysis",
-      "publication_date": "2026-12-10",
-      "journal": "Membranes",
-      "authors": [
-        "Gi-Young Yoon",
-        "Ji-Hyeon Lee",
-        "Moon‐Sung Kang"
-      ],
-      "first_author": "Gi-Young Yoon",
-      "institutions": [
-        "Sangmyung University"
-      ],
-      "abstract": "Monovalent ion-selective cation-exchange membranes (mCEMs) are essential for the selective recovery of target ions in electrically driven separation processes by restricting the transport of multivalent cations. However, achieving high ion selectivity and conductivity while maintaining interfacial stability between the surface-selective layer and the underlying membrane remains a significant challenge. In this study, a composite mCEM was developed by incorporating an electrospun and cross-linked brominated poly(2,6-dimethyl-1,4-phenylene oxide) (BPPO) nanofiber (NF) interlayer and constructing a surface-selective layer based on MXene, polypyrrole (PPy), and tannic acid (TA). The cross-linked BPPO-NF interlayer, positioned between the poly(ether ether ketone) (PEEK) woven fabric and the surface-selective layer, enhanced interfacial stability by increasing the interfacial contact area and providing structural support for the selective layer. Meanwhile, the MXene/PPy/TA-based surface-selective layer facilitated preferential transport of monovalent cations over divalent cations, achieving K+/Mg2+ and Na+/Mg2+ permselectivities of 28.9 and 11.0, respectively. Under ternary-cation conditions, the developed membrane exhibited a higher monovalent cation current efficiency (47.8%) than CXP-S (42.3%), while reducing the energy consumption per mole of recovered monovalent cations by approximately 1.9%. These results demonstrate that integrating a cross-linked NF interlayer with a surface-selective layer provides an effective strategy for simultaneously enhancing interfacial stability and monovalent cation selectivity, offering a promising approach to the development of high-performance mCEMs for energy-efficient selective electrodialysis.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "selectivity"
-      ],
-      "score": 38,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [
-        "47.8%",
-        "42.3%",
-        "1.9%"
-      ],
-      "brief": "定位：膜领域相关；主题：离子筛分；团队：Sangmyung University；摘要首句：Monovalent ion-selective cation-exchange membranes (mCEMs) are essential for the selective recovery of target ions in electrically driven separation processes by restricting the transport of multivalent cations.。",
-      "id": "doi:10.3390/membranes16120425"
     },
     {
       "source_db": "OpenAlex",
@@ -1592,39 +1490,6 @@
       "key_numbers": [],
       "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Research Center for Environmental Functional Materials State Key Laboratory of Pollution Control and Resource Reuse College of Environmental Science and Engineering Tongji University Shanghai P.R. China、Tianjin Key Laboratory of Aquatic Science and Technology School of Environmental and Municipal Engineering Tianjin Chengjian University Tianjin P.R. China；摘要首句：ABSTRACT Nb 2 O 5 exhibits promising pseudocapacitive sodium capture for capacitive deionization (CDI), yet its low intrinsic conductivity and structural collapse severely restrict practical application.。",
       "id": "doi:10.1002/adma.76025"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7247106359",
-      "openalex_url": "https://openalex.org/W7247106359",
-      "doi": "10.1007/s11242-026-02380-8",
-      "title": "Experimental Measurement of Exclusion-Diffusion Potentials in Mudstones",
-      "publication_date": "2026-12-06",
-      "journal": "Transport in Porous Media",
-      "authors": [
-        "Mohammad Fattahi Mehraban",
-        "Matthew D. Jackson",
-        "Christopher A. J. Wibberley",
-        "Jade Dutilleul"
-      ],
-      "first_author": "Mohammad Fattahi Mehraban",
-      "institutions": [
-        "Imperial College London",
-        "Total (France)"
-      ],
-      "abstract": "Mudstones are fine-grained sedimentary rocks, rich in clay minerals, that commonly occur in the subsurface, where they act as seals in hydrocarbon systems, caprocks for CO 2 storage, confining units for radioactive waste disposal, and aquitards. They are widely inferred to behave as natural ion-exchange membranes, excluding co-ions, yet direct experimental quantification of ion selectivity remains limited. This study reports the first direct measurements of exclusion efficiency in intact natural mudstones using monovalent (chloride) and multivalent (ferrocyanide) electrolytes, together with comparative measurements on a quartz-dominated sandstone. The measured exclusion efficiency is 0.20–0.46 for the monovalent electrolyte and 0.22–0.68 for the multivalent electrolyte, the latter being the highest values reported for mudstones to date. These results suggest that multivalent ions are excluded more strongly than monovalent ions, consistent with their higher charge and larger hydrated size, although the efficiency remains well below the pure exclusion limit. A first-order analysis indicates that multivalent ion exclusion is partially steric rather than electrostatic. The exclusion efficiency measured for chloride-dominated, monovalent electrolyte is lower than previously reported. A preliminary analysis indicates that it increases with confining pressure through the associated reduction in pore-throat radius, so that the ion-selective behaviour of mudstones will be enhanced under in-situ subsurface stress. These findings confirm that mudstones selectively exclude co-ions, including differential exclusion of ions of different valency, and suggest their potential use, at surface or in situ, as a low-cost and widely available alternative to engineered membranes.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "selectivity"
-      ],
-      "score": 38,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：离子筛分；团队：Imperial College London、Total (France)；摘要首句：Mudstones are fine-grained sedimentary rocks, rich in clay minerals, that commonly occur in the subsurface, where they act as seals in hydrocarbon systems, caprocks for CO 2 storage, confining units for radioactive waste dispos…。",
-      "id": "doi:10.1007/s11242-026-02380-8"
     },
     {
       "source_db": "Crossref",
@@ -2004,27 +1869,22 @@
       "id": "doi:10.70448/revista3i.v5i2.224"
     },
     {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7248787474",
-      "openalex_url": "https://openalex.org/W7248787474",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
       "doi": "10.1002/adfm.80157",
       "title": "Synergistic Construction of Free‐Standing COF Membranes with Dual‐Functional Sites via Alkyl Chains and Sulfonates for Efficient and Stable Proton Conduction",
       "publication_date": "2026-12-08",
       "journal": "Advanced Functional Materials",
       "authors": [
-        "JiaWei He",
-        "SiQi Han",
-        "Huan Zhang",
-        "Qing‐Lun Wang",
-        "Chenxi Zhang",
         "Jiawei He",
         "Siqi Han",
-        "Qinglun Wang"
+        "Huan Zhang",
+        "Qinglun Wang",
+        "Chenxi Zhang"
       ],
-      "first_author": "JiaWei He",
+      "first_author": "Jiawei He",
       "institutions": [
-        "Tianjin University of Science and Technology",
-        "Nankai University",
         "State Key Laboratory of Bio‐based Fiber Materials College of Chemical Engineering and Materials Science Tianjin University of Science and Technology Tianjin China",
         "College of Sciences Tianjin University of Science and Technology Tianjin China",
         "College of Chemistry Key Laboratory of Advanced Energy Materials Chemistry (Ministry of Education) Nankai University China"
@@ -2044,39 +1904,8 @@
       "score": 27,
       "relevance_class": "膜领域相关",
       "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：COF/MOF膜 / 聚酰胺/TFC / 纳米通道/限域传输；团队：Tianjin University of Science and Technology、Nankai University；摘要首句：ABSTRACT Free‐standing covalent organic framework (COF) membranes provide uninterrupted nanochannels for conduction, thereby avoiding the grain boundary issues of COF powders and the interfacial incompatibility of mixed‐matrix …。",
+      "brief": "定位：膜领域相关；主题：COF/MOF膜 / 聚酰胺/TFC / 纳米通道/限域传输；团队：State Key Laboratory of Bio‐based Fiber Materials College of Chemical Engineering and Materials Science Tianjin University of Science and Technology Tianjin China、College of Sciences Tianjin University of Science and Technology Tianjin China；摘要首句：ABSTRACT Free‐standing covalent organic framework (COF) membranes provide uninterrupted nanochannels for conduction, thereby avoiding the grain boundary issues of COF powders and the interfacial incompatibility of mixed‐matrix …。",
       "id": "doi:10.1002/adfm.80157"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1080/09593330.2026.2770268",
-      "title": "Sustainable cylindrical and rectangular biocathode microbial desalination cells for contemporaneous ionic separation and organic compound reduction",
-      "publication_date": "2026-12-06",
-      "journal": "Environmental Technology",
-      "authors": [
-        "V.R.V. Ashwaniy",
-        "Muthiah Perumalsamy"
-      ],
-      "first_author": "V.R.V. Ashwaniy",
-      "institutions": [
-        "Erode Sengunthar Engineering College",
-        "National Institute of Technology"
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "desalination"
-      ],
-      "score": 27,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Erode Sengunthar Engineering College、National Institute of Technology；题名线索：Sustainable cylindrical and rectangular biocathode microbial desalination cells for contemporaneous ionic separation and organic compound reduction。",
-      "id": "doi:10.1080/09593330.2026.2770268"
     },
     {
       "source_db": "Crossref",
@@ -2115,33 +1944,6 @@
       ],
       "brief": "定位：领域扩展；主题：离子筛分；团队：Guangzhou Key Laboratory of Analytical Chemistry for Biomedicine School of Chemistry South China Normal University Guangzhou China；摘要首句：ABSTRACT Achieving orthogonal photo‐ and thermo‐responses in a single metal–organic framework (MOF) is challenging because the two stimuli tend to interfere.。",
       "id": "doi:10.1002/anie.5429888"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.59038/jjmie/200405",
-      "title": "A Generalized Approach for Mathematical Modeling and Validation of Freezing Desalination System",
-      "publication_date": "2026-12-06",
-      "journal": "Jordan Journal of Mechanical and Industrial Engineering",
-      "authors": [
-        "Rebhi Damseh"
-      ],
-      "first_author": "Rebhi Damseh",
-      "institutions": [],
-      "abstract": "",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "desalination"
-      ],
-      "score": 25,
-      "relevance_class": "膜领域相关",
-      "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；题名线索：A Generalized Approach for Mathematical Modeling and Validation of Freezing Desalination System。",
-      "id": "doi:10.59038/jjmie/200405"
     },
     {
       "source_db": "OpenAlex + Crossref",
@@ -2183,48 +1985,6 @@
       ],
       "brief": "定位：膜领域相关；主题：聚酰胺/TFC；团队：École Polytechnique Fédérale de Lausanne、Empa；摘要首句：ABSTRACT Ultrathin microporous selective layers like COF, MOF, or organic polymer membranes promise energy‐efficient separations but commonly suffer a thickness–selectivity trade‐off as micrometer‐thick films accumulate nonsele…。",
       "id": "doi:10.1002/advs.79076"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7250341637",
-      "openalex_url": "https://openalex.org/W7250341637",
-      "doi": "10.3390/app162412278",
-      "title": "Impact of Ethanol Water Content on Spray–Wall Interaction and Combustion Under Dual-Fuel CI Engine Conditions",
-      "publication_date": "2026-12-11",
-      "journal": "Applied Sciences",
-      "authors": [
-        "Takwa Hamdi",
-        "Samuel Molima",
-        "José Rodríguez‐Fernández",
-        "Juan José Marín Hernández",
-        "Mouldi Chrigui"
-      ],
-      "first_author": "Takwa Hamdi",
-      "institutions": [
-        "University of Gabès",
-        "University of Castilla-La Mancha"
-      ],
-      "abstract": "While ethanol has been widely reported as a promising sustainable fuel to replace fossil diesel in dual-fuel compression-ignition engines, determining whether ethanol dehydration is actually required for this application is particularly relevant, given the additional processing associated with water removal. However, how water content of ethanol changes the in-cylinder gas state into which diesel spray is injected, and how this relates to the spray development and wall interaction, remain unresolved. This study uses a validated 3D CFD framework (ANSYS Forte 2025 R2, coupled Eulerian–Lagrangian spray-combustion modeling with detailed chemical kinetics) to simulate dual-fuel compression-ignition combustion. Three ethanol energy substitution ratios (ESR = 35%, 45%, and 55%) were first evaluated for anhydrous ethanol and then extended to hydrous ethanol mixtures containing 4% and 20% water by mass. Numerical predictions were validated against experimental measurements from a single-cylinder AVL 580 engine and showed strong agreement with in-cylinder pressure and heat release rate curves, achieving a root-mean-square error of 0.117 bar for the indicated mean effective pressure (IMEP). Across ESRs 35 to 55, in which air flow and injection timing changed together, the predicted diesel breakup length decreased (22 → 14 mm), the Sauter Mean Diameter fell below 25 µm at ESRs 45 and 55, and liquid penetration and wall impingement increased. The water content in hydrous ethanol did not significantly change ignition delay and lengthened combustion by 2 CAD. It also reduced the extent of high-temperature regions within the combustion chamber.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "dehydration"
-      ],
-      "score": 18,
-      "relevance_class": "领域扩展",
-      "key_numbers": [
-        "35%",
-        "45%",
-        "55%",
-        "4%",
-        "20%",
-        "0.117 bar",
-        "25 µm"
-      ],
-      "brief": "定位：领域扩展；主题：离子筛分；团队：University of Gabès、University of Castilla-La Mancha；摘要首句：While ethanol has been widely reported as a promising sustainable fuel to replace fossil diesel in dual-fuel compression-ignition engines, determining whether ethanol dehydration is actually required for this application is par…。",
-      "id": "doi:10.3390/app162412278"
     },
     {
       "source_db": "Crossref",
@@ -2353,48 +2113,48 @@
     "topics": [
       {
         "name": "脱盐/水处理",
-        "count": 166,
-        "delta": 25
+        "count": 156,
+        "delta": 5
       },
       {
         "name": "纳滤",
-        "count": 165,
-        "delta": -62
+        "count": 128,
+        "delta": -139
       },
       {
         "name": "离子筛分",
-        "count": 103,
-        "delta": 21
+        "count": 104,
+        "delta": 19
       },
       {
         "name": "聚酰胺/TFC",
-        "count": 90,
-        "delta": -17
+        "count": 73,
+        "delta": -50
       },
       {
         "name": "COF/MOF膜",
-        "count": 38,
-        "delta": 2
+        "count": 42,
+        "delta": 9
       },
       {
         "name": "纳米通道/限域传输",
-        "count": 36,
-        "delta": 13
+        "count": 39,
+        "delta": 17
       },
       {
         "name": "有机溶剂纳滤",
-        "count": 19,
-        "delta": 12
+        "count": 21,
+        "delta": 13
       },
       {
         "name": "二维层状膜",
-        "count": 15,
-        "delta": -7
+        "count": 11,
+        "delta": -13
       },
       {
         "name": "硫属二维材料",
         "count": 3,
-        "delta": -1
+        "delta": -2
       }
     ],
     "journals": [
@@ -2405,18 +2165,18 @@
       },
       {
         "name": "Separation and Purification Technology",
-        "count": 104,
-        "delta": 104
+        "count": 105,
+        "delta": 105
       },
       {
         "name": "Desalination",
-        "count": 97,
-        "delta": 97
+        "count": 98,
+        "delta": 98
       },
       {
         "name": "Advanced Functional Materials",
-        "count": 52,
-        "delta": 52
+        "count": 54,
+        "delta": 54
       },
       {
         "name": "Small",
@@ -2424,29 +2184,29 @@
         "delta": 48
       },
       {
+        "name": "Angewandte Chemie International Edition",
+        "count": 42,
+        "delta": 42
+      },
+      {
         "name": "Chemical Engineering Journal",
         "count": 41,
         "delta": 41
       },
       {
-        "name": "Angewandte Chemie International Edition",
-        "count": 38,
-        "delta": 38
-      },
-      {
         "name": "Angewandte Chemie",
-        "count": 33,
-        "delta": 33
+        "count": 36,
+        "delta": 36
       },
       {
         "name": "Membranes",
-        "count": 31,
-        "delta": 31
+        "count": 30,
+        "delta": 30
       },
       {
         "name": "ACS Applied Materials &amp; Interfaces",
-        "count": 30,
-        "delta": 30
+        "count": 29,
+        "delta": 29
       },
       {
         "name": "ACS ES&amp;T Engineering",
@@ -2461,14 +2221,14 @@
     ],
     "authors": [
       {
-        "name": "Zhi-Kang Xu",
+        "name": "Xuewu Zhu",
         "count": 19,
         "delta": 19
       },
       {
-        "name": "Xuewu Zhu",
-        "count": 19,
-        "delta": 19
+        "name": "Zhi-Kang Xu",
+        "count": 18,
+        "delta": 18
       },
       {
         "name": "Zhe Yang",
@@ -2477,8 +2237,18 @@
       },
       {
         "name": "Qi Sun",
-        "count": 17,
-        "delta": 17
+        "count": 18,
+        "delta": 18
+      },
+      {
+        "name": "Zhuozhi Lai",
+        "count": 18,
+        "delta": 18
+      },
+      {
+        "name": "Yunqing Su",
+        "count": 18,
+        "delta": 18
       },
       {
         "name": "Xinyu Li",
@@ -2492,16 +2262,6 @@
       },
       {
         "name": "Yan Zhang",
-        "count": 15,
-        "delta": 15
-      },
-      {
-        "name": "Zhuozhi Lai",
-        "count": 15,
-        "delta": 15
-      },
-      {
-        "name": "Yunqing Su",
         "count": 15,
         "delta": 15
       },
@@ -2539,13 +2299,13 @@
     "institutions": [
       {
         "name": "Chinese Academy of Sciences",
-        "count": 35,
-        "delta": 35
+        "count": 37,
+        "delta": 37
       },
       {
         "name": "Zhejiang University",
-        "count": 29,
-        "delta": 29
+        "count": 32,
+        "delta": 32
       },
       {
         "name": "Tiangong University",
@@ -2568,19 +2328,19 @@
         "delta": 19
       },
       {
+        "name": "University of Chinese Academy of Sciences",
+        "count": 18,
+        "delta": 18
+      },
+      {
         "name": "Hong Kong University of Science and Technology",
         "count": 18,
         "delta": 18
       },
       {
-        "name": "University of Chinese Academy of Sciences",
-        "count": 17,
-        "delta": 17
-      },
-      {
         "name": "Tianjin University",
-        "count": 15,
-        "delta": 15
+        "count": 16,
+        "delta": 16
       },
       {
         "name": "Rice University",
@@ -2589,26 +2349,26 @@
       },
       {
         "name": "South China University of Technology",
-        "count": 14,
-        "delta": 14
+        "count": 15,
+        "delta": 15
       },
       {
         "name": "Tongji University",
+        "count": 13,
+        "delta": 13
+      },
+      {
+        "name": "National University of Singapore",
+        "count": 13,
+        "delta": 13
+      },
+      {
+        "name": "Texas Tech University , , , ,",
         "count": 12,
         "delta": 12
       },
       {
         "name": "Khalifa University of Science and Technology",
-        "count": 12,
-        "delta": 12
-      },
-      {
-        "name": "School of Materials Science and Engineering Tiangong University Tianjin China",
-        "count": 12,
-        "delta": 12
-      },
-      {
-        "name": "Harbin Institute of Technology",
         "count": 12,
         "delta": 12
       }
