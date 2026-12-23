@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "version": "2.2",
-  "updated_at": "2026-12-22T03:21:13.425755+00:00",
-  "updated_at_local": "2026-12-22 11:19 (UTC+8)",
+  "updated_at": "2026-12-23T02:20:19.207508+00:00",
+  "updated_at_local": "2026-12-23 10:18 (UTC+8)",
   "stats": {
-    "fetched": 1405,
-    "related": 47,
-    "recommended": 28,
+    "fetched": 1369,
+    "related": 41,
+    "recommended": 24,
     "window_days": 7,
     "sources": [
       "OpenAlex",
@@ -57,48 +57,49 @@
       "id": "doi:10.52340/gs.2026.08.04.34"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7252535275",
-      "openalex_url": "https://openalex.org/W7252535275",
-      "doi": "10.1016/j.advmem.2026.100297",
-      "title": "Swelling-resistant and positively-charged polyamide membranes with high-precision molecular sieving in harsh organic solvent environments",
-      "publication_date": "2026-12-16",
-      "journal": "Advanced Membranes",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1038/s41467-026-80315-z",
+      "title": "Ion-modulated transport in functionalized vermiculite membranes for selective lithium extraction",
+      "publication_date": "2026-12-22",
+      "journal": "Nature Communications",
       "authors": [
-        "Yan Wang",
-        "Qing Liao",
-        "Yiru Tao",
-        "Jing Yang",
-        "Junqi Gan",
-        "Shuai Wang",
-        "Gaohui Liu",
-        "Chuanjie Fang",
-        "Liping Zhu"
+        "Yining Liu",
+        "Shelvey Swett",
+        "Bratin Sengupta",
+        "Yuqin Wang",
+        "Min A. Kim",
+        "Rameshwar L. Kumawat",
+        "Reginaldo J. Gomes",
+        "Shao-Wei Tsai",
+        "Omar A. Kazi",
+        "Wei Chen",
+        "Yuepeng Zhang",
+        "Alex B. F. Martinson",
+        "George C. Schatz",
+        "Jeffrey W. Elam",
+        "Seth B. Darling"
       ],
-      "first_author": "Yan Wang",
-      "institutions": [
-        "Shaoxing Institute of Technology",
-        "Zhejiang University",
-        "Shaoxing University"
-      ],
-      "abstract": "Membrane-based separations offer an energy-efficient route for sustainable chemical processing, yet precise molecular separations with polymeric nanofiltration membranes are often compromised by solvent-induced swelling. Here, we report a swelling-resistant and positively-charged polyamide (PA) thin-film composite membrane incorporated with adamantane units and quaternary ammonium groups for molecular-level separation in harsh organic solvents such as dimethyl sulfoxide (DMSO). Chemical characterizations combined with molecular dynamics simulations unveil that the adamantane-containing PA layer fabricated through interfacial polymerization possesses structurally stable transport channels for solvent permeation. The resultant membranes exhibit more stable separation performances in DMSO than conventional piperazine-derived PA ones. The membrane also exhibits a strongly positive surface charge, with a Zeta potential up to +30 mV in DMSO, enabling preferential exclusion of positively charged solutes over negatively charged solutes of comparable molecular weight. This work advances the design of polymeric nanofiltration membranes for precise molecular separations under harsh organic-solvent conditions.",
+      "first_author": "Yining Liu",
+      "institutions": [],
+      "abstract": "Abstract Two-dimensional (2D) laminar membranes are promising for selective lithium extraction from aqueous resources owing to their tunable subnanometer transport channels that enable precise ion separation. However, realistic lithium separation is often complicated by coexisting ions at much higher concentrations, which are typically regarded as interferents, yet their interactions with membranes can dynamically reshape local structural and chemical environments, providing an underexploited opportunity to regulate transport. Here we report phosphoryl-functionalized vermiculite membranes that leverage coexisting ions to modulate transport, achieving Li + /Mg 2+ selectivity of 282.5 in diffusion dialysis and Li⁺/Na⁺ selectivity of 11.8 in electrodialysis. We demonstrate that monovalent alkali metal cations can effectively lock interlayers to significantly reduce multivalent cations partitioning with larger hydrated sizes, leading to sorption-dominated Li + /Mg 2+ separation in both diffusion dialysis and electrodialysis. Further direct experimental interaction studies reveal distinct monovalent cation binding strengths with the phosphoryl functional groups, which differentiate electrophoretic mobility and enable Li + /Na + and Li + /K + separation in electrodialysis. Highly selective lithium separation against both multivalent and monovalent cations is achieved simultaneously through ion-modulated transport, establishing a mechanistic handle for tuning ion separation and guiding the design of next-generation ion-selective membranes.",
       "cited_by_count": 0,
       "topics": [
-        "纳滤",
-        "聚酰胺/TFC"
+        "二维层状膜",
+        "离子筛分",
+        "纳米通道/限域传输"
       ],
       "keyword_hits": [
-        "nanofiltration",
-        "polyamide membrane",
-        "thin-film composite",
-        "interfacial polymerization",
-        "molecular sieving"
+        "laminar membrane",
+        "ion separation",
+        "selectivity"
       ],
-      "score": 99,
+      "score": 92,
       "relevance_class": "核心膜分离",
       "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳滤 / 聚酰胺/TFC；团队：Shaoxing Institute of Technology、Zhejiang University；摘要首句：Membrane-based separations offer an energy-efficient route for sustainable chemical processing, yet precise molecular separations with polymeric nanofiltration membranes are often compromised by solvent-induced swelling.。",
-      "id": "doi:10.1016/j.advmem.2026.100297"
+      "brief": "定位：核心膜分离；主题：二维层状膜 / 离子筛分 / 纳米通道/限域传输；摘要首句：Abstract Two-dimensional (2D) laminar membranes are promising for selective lithium extraction from aqueous resources owing to their tunable subnanometer transport channels that enable precise ion separation.。",
+      "id": "doi:10.1038/s41467-026-80315-z"
     },
     {
       "source_db": "OpenAlex",
@@ -185,126 +186,6 @@
     },
     {
       "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7252581491",
-      "openalex_url": "https://openalex.org/W7252581491",
-      "doi": "10.1038/s41467-026-80434-7",
-      "title": "Rethinking nanofiltration membrane design for lithium extraction from aqueous sources",
-      "publication_date": "2026-12-16",
-      "journal": "Nature Communications",
-      "authors": [
-        "Zhuting Wang",
-        "Ming Shyan Yong",
-        "Hyung Kae Lee",
-        "Yanji Tian",
-        "Yun Sun",
-        "Xiwang Zhang",
-        "Tiezheng Tong",
-        "Ming Yong"
-      ],
-      "first_author": "Zhuting Wang",
-      "institutions": [
-        "Arizona State University",
-        "The University of Queensland",
-        "Dow Centre for Sustainable Engineering Innovation"
-      ],
-      "abstract": "The global transition towards sustainable energy has sharply increased lithium demand, driving interest in direct lithium extraction from complex aqueous sources. Nanofiltration (NF) enables selective lithium separation, yet membrane development has primarily emphasised maximising intrinsic selectivity while overlooking system-level constraints. Here we establish a quantitative framework linking system-level NF selectivity requirements to brine composition and process architectures. Analysing Li + /Mg 2+ separation requirements across diverse Li-bearing aqueous sources, we demonstrate that ultrahigh membrane selectivity is neither universally attainable nor necessary. We further show that Na + -induced charge screening, osmotic pressure limits, and downstream precipitation chemistry jointly impose constraints on process viability. Evaluating NF roles across standalone, multi-pass, and integrated configurations reveals that once membrane selectivity exceeds context-specific thresholds, system performance is governed primarily by Li + permeance and process integration, not by further selectivity gains. We translate this analysis into a sequential design procedure that converts brine composition and purity targets into the required NF selectivity and permeance priority. Next-generation NF membranes should therefore be rationally designed for fit-for-purpose selectivity while optimising achievable permeance, with property and performance targets grounded in integrated separation architectures.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分",
-        "纳滤"
-      ],
-      "keyword_hits": [
-        "nanofiltration",
-        "permeance",
-        "selectivity"
-      ],
-      "score": 87,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤；团队：Arizona State University、The University of Queensland；摘要首句：The global transition towards sustainable energy has sharply increased lithium demand, driving interest in direct lithium extraction from complex aqueous sources.。",
-      "id": "doi:10.1038/s41467-026-80434-7"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7252541686",
-      "openalex_url": "https://openalex.org/W7252541686",
-      "doi": "10.52340/gs.2026.08.04.30",
-      "title": "Investigation of the Tangential Nanofiltration Process for the Demineralization of Natural Water",
-      "publication_date": "2026-12-16",
-      "journal": "GEORGIAN SCIENTISTS",
-      "authors": [
-        "Giorgi Bibileishvili",
-        "Zaza Javashvili",
-        "Elene Kakabadze"
-      ],
-      "first_author": "Giorgi Bibileishvili",
-      "institutions": [
-        "Georgian Technical University"
-      ],
-      "abstract": "The paper examines the tangential nanofiltration of natural water and the rejection of dissolved salts. Following the preliminary ultrafiltration of water from Buriani, turbidity decreased from 6.32 to 0.01 NTU in the archived measurement. In separate nanofiltration model tests, rejection was 80% for a 0.25% NaCl solution and 90% for a 0.20% MgSO₄ solution. In the operational assessment of a 60 × 220 mm flat pressure cell, the indicative pressure drops recorded for channel heights of 0.22 and 0.45 mm were 0.60 and 0.40 bar, respectively. The available documentation did not confirm that these pressure-drop values were compared at the same Reynolds number. For a single channel with a total active width of 60 mm and a height of 0.45 mm, a flow rate of 6.37 L/min was calculated to correspond to Re = 3,500 under water conditions at 20 °C. The assessment of transmembrane pressure, permeate flux, and salt rejection during retentate recirculation is discussed.",
-      "cited_by_count": 0,
-      "topics": [
-        "纳滤",
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "nanofiltration",
-        "salt rejection",
-        "rejection"
-      ],
-      "score": 86,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "80%",
-        "0.25%",
-        "90%",
-        "0.20%",
-        "0.40 bar"
-      ],
-      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；团队：Georgian Technical University；摘要首句：The paper examines the tangential nanofiltration of natural water and the rejection of dissolved salts.。",
-      "id": "doi:10.52340/gs.2026.08.04.30"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7252571401",
-      "openalex_url": "https://openalex.org/W7252571401",
-      "doi": "10.3390/molecules31244646",
-      "title": "PFAS Separation by Nanofiltration and Reverse Osmosis: Chain-Length-Dependent Mechanisms, Rejection Robustness, and Concentrate Management",
-      "publication_date": "2026-12-16",
-      "journal": "Molecules",
-      "authors": [
-        "Shuan Yang",
-        "Huan Yi",
-        "Danling Ma",
-        "Fang Wang",
-        "Changgui Yang"
-      ],
-      "first_author": "Shuan Yang",
-      "institutions": [
-        "Guizhou University",
-        "College of Resources and Environmental Engineering, Guizhou University, Guiyang 550025, China",
-        "Guizhou Karst Environmental Ecosystems Observation and Research Station, Ministry of Education, Guiyang 550025, China",
-        "Guizhou Provincial Key Laboratory for Prevention and Control of Emerging Contaminants, Guizhou University, Guiyang 550025, China"
-      ],
-      "abstract": "Per- and polyfluoroalkyl substances (PFAS) in drinking water are a chronic exposure concern; yet, conventional treatments remain ineffective for short-chain and ultra-short-chain substitutes and often transfer PFAS to secondary waste streams. Nanofiltration (NF) and reverse osmosis (RO) can retain PFAS across a broad chain-length range, but their performance depends on coupled mechanisms that existing reviews have not integrated with water-matrix effects and concentrate management. This review examines NF/RO separation through a chain-length-dependent framework, from molecular transport to full-process management. Three mechanistic insights are synthesized: long-chain PFAS benefit from mechanistic redundancy among size exclusion, hydrophobic, and electrostatic contributions; short-chain PFAS rely disproportionately on electrostatic exclusion, and once charge is shielded, size exclusion and hydrophobic contributions cannot compensate; and hydrophobic adsorption can temporarily elevate apparent rejection while altering surface charge and pore structure. Water chemistry and operational conditions are treated as perturbations that reshape this redundancy. We identify four research priorities: time-resolved permeate monitoring and standardized reporting; joint optimization of recovery, concentrate matrix, and post-treatment feasibility; matching NF/RO concentrates with destructive or sequestration technologies; and whole-process evaluation based on mass balance, including fluorine fate. Together, these priorities provide a mechanism- and process-oriented basis for robust membrane design and integrated PFAS management.",
-      "cited_by_count": 0,
-      "topics": [
-        "纳滤",
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "nanofiltration",
-        "reverse osmosis",
-        "rejection"
-      ],
-      "score": 86,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；团队：Guizhou University、College of Resources and Environmental Engineering, Guizhou University, Guiyang 550025, China；摘要首句：Per- and polyfluoroalkyl substances (PFAS) in drinking water are a chronic exposure concern; yet, conventional treatments remain ineffective for short-chain and ultra-short-chain substitutes and often transfer PFAS to secondary…。",
-      "id": "doi:10.3390/molecules31244646"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
       "openalex_id": "W7252830343",
       "openalex_url": "https://openalex.org/W7252830343",
       "doi": "10.1038/s41467-026-80317-x",
@@ -356,6 +237,40 @@
     },
     {
       "source_db": "OpenAlex",
+      "openalex_id": "W7253272251",
+      "openalex_url": "https://openalex.org/W7253272251",
+      "doi": "10.5281/zenodo.25446298",
+      "title": "ZHyRON InfoPack #4 – Closing the water loop in hydrogen-based steel residue recycling",
+      "publication_date": "2026-12-18",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Pavel Ivashechkin"
+      ],
+      "first_author": "Pavel Ivashechkin",
+      "institutions": [
+        "VDEh-Betriebsforschungsinstitut"
+      ],
+      "abstract": "This publication is the fourth and final InfoPack in a series presenting the main technological results of the Horizon Europe project ZHyRON. It focuses on the treatment and potential reuse of condensate generated during the hydrogen-based reduction of steelmaking by-products. The research, conducted by BFI, investigated different water treatment technologies at laboratory scale, including chemical precipitation, ammonia stripping, nanofiltration and reverse osmosis. Based on the experimental results, three treatment pathways were proposed: treatment for safe discharge, purification for reuse in industrial cooling and boiler systems, and advanced purification for hydrogen production through electrolysis. Laboratory trials demonstrated retention rates above 99% for sulphate and chloride and indicated a potential water recovery rate of up to 80%. Although some treatment steps require further validation, the proposed approach provides a basis for reducing freshwater consumption and moving towards a closed water loop in hydrogen-based steelmaking residue recycling. The InfoPack presents the technological challenge, the proposed treatment pathways, key benefits and experimental results, highlighting the potential contribution of water management technologies to industrial resource efficiency and environmental sustainability. ZHyRON is funded by the European Union under the Horizon Europe research and innovation programme (Grant Agreement No. 101138276). More information: https://zhyron.eu/",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤",
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "nanofiltration",
+        "reverse osmosis"
+      ],
+      "score": 79,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [
+        "99%",
+        "80%"
+      ],
+      "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；团队：VDEh-Betriebsforschungsinstitut；摘要首句：This publication is the fourth and final InfoPack in a series presenting the main technological results of the Horizon Europe project ZHyRON.。",
+      "id": "doi:10.5281/zenodo.25446298"
+    },
+    {
+      "source_db": "OpenAlex",
       "openalex_id": "W7252722204",
       "openalex_url": "https://openalex.org/W7252722204",
       "doi": "10.1016/j.memsci.2026.126517",
@@ -395,45 +310,6 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；团队：Northeast Forestry University；题名线索：Construction of smooth covalent organic framework nanofiltration membranes enabled by a customizable deep eutectic solvent system for antibiotic desalination。",
       "id": "doi:10.1016/j.memsci.2026.126517"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7252597181",
-      "openalex_url": "https://openalex.org/W7252597181",
-      "doi": "10.1016/j.jwpe.2026.111401",
-      "title": "Ceramic nanofiltration pretreatment for reverse osmosis treatment of real spent lithium-ion battery recycling wastewater",
-      "publication_date": "2026-12-16",
-      "journal": "Journal of Water Process Engineering",
-      "authors": [
-        "Seunghwan Woo",
-        "Jaewon Lee",
-        "Taegeun Park",
-        "Yongsu Jang",
-        "Eunsu Lee",
-        "Seungkwan Hong"
-      ],
-      "first_author": "Seunghwan Woo",
-      "institutions": [
-        "Korea University",
-        "POSCO (South Korea)",
-        "POSCO E&C (South Korea)"
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分",
-        "纳滤",
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "nanofiltration",
-        "reverse osmosis"
-      ],
-      "score": 76,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：离子筛分 / 纳滤 / 脱盐/水处理；团队：Korea University、POSCO (South Korea)；题名线索：Ceramic nanofiltration pretreatment for reverse osmosis treatment of real spent lithium-ion battery recycling wastewater。",
-      "id": "doi:10.1016/j.jwpe.2026.111401"
     },
     {
       "source_db": "Crossref",
@@ -602,6 +478,48 @@
       "id": "doi:10.1016/j.memsci.2026.126539"
     },
     {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.26599/nr.2027.94909443",
+      "title": "Hierarchically wrinkled graphene oxide membranes with giant nonlinear amplification of water permeance",
+      "publication_date": "2026-12-17",
+      "journal": "Nano Research",
+      "authors": [
+        "Zhaoxiang Li",
+        "Aolin Ding",
+        "Yifei Shi",
+        "Xuyao Zhu",
+        "Zhaoxia Sun",
+        "Chuang Han",
+        "Enge Wang",
+        "Kehai Liu",
+        "Kaihui Liu",
+        "Enze Tian"
+      ],
+      "first_author": "Zhaoxiang Li",
+      "institutions": [],
+      "abstract": "Abstract Graphene oxide (GO) membranes offer efficient aqueous separation for next-generation applications in the environment, medical, energy and electronics. However, their intrinsic long, confined interlayer pathways limit water permeance, posing a barrier to industrial use. Here, we explore a hierarchical wrinkling method to obtain GO membranes with giant amplified permeance. The design achieves a 960% increase in water permeance over flat GO membranes, while fully preserving rejection of molecules and ions. Comprehensive characterization reveals that the giant enhancement originates from local expansion of the interlayer spacing and the resultant 76% reduction in membrane resistance. More importantly, we successfully extend this strategy to MXene and molybdenum disulfide membranes. This work addresses the long-standing trade-off between permeance and rejection and establishes a new paradigm for integrating two-dimensional materials into energy-efficient membranes.",
+      "cited_by_count": 0,
+      "topics": [
+        "二维层状膜",
+        "硫属二维材料"
+      ],
+      "keyword_hits": [
+        "graphene oxide membrane",
+        "permeance",
+        "rejection"
+      ],
+      "score": 69,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [
+        "960%",
+        "76%"
+      ],
+      "brief": "定位：核心膜分离；主题：二维层状膜 / 硫属二维材料；摘要首句：Abstract Graphene oxide (GO) membranes offer efficient aqueous separation for next-generation applications in the environment, medical, energy and electronics.。",
+      "id": "doi:10.26599/nr.2027.94909443"
+    },
+    {
       "source_db": "OpenAlex",
       "openalex_id": "W7224021903",
       "openalex_url": "https://openalex.org/W7224021903",
@@ -647,6 +565,43 @@
     },
     {
       "source_db": "OpenAlex",
+      "openalex_id": "W7252726377",
+      "openalex_url": "https://openalex.org/W7252726377",
+      "doi": "10.1016/j.seppur.2026.141263",
+      "title": "Preparation and properties of nanofiltration membranes of crosslinked carboxymethyl cellulose and β-cyclodextrin for removal of natural organic pollutants",
+      "publication_date": "2026-12-17",
+      "journal": "Separation and Purification Technology",
+      "authors": [
+        "Kaiqiang Cao",
+        "Shaoqi Zhang",
+        "Shuai Zhou",
+        "Yuanyuan Tang",
+        "Q H Cheng",
+        "Zheng Cao",
+        "Chuanjie Fang",
+        "Baoku Zhu",
+        "Ziran Zhu"
+      ],
+      "first_author": "Kaiqiang Cao",
+      "institutions": [
+        "Zhejiang University"
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "topics": [
+        "纳滤"
+      ],
+      "keyword_hits": [
+        "nanofiltration"
+      ],
+      "score": 66,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [],
+      "brief": "定位：核心膜分离；主题：纳滤；团队：Zhejiang University；题名线索：Preparation and properties of nanofiltration membranes of crosslinked carboxymethyl cellulose and β-cyclodextrin for removal of natural organic pollutants。",
+      "id": "doi:10.1016/j.seppur.2026.141263"
+    },
+    {
+      "source_db": "OpenAlex",
       "openalex_id": "W7252829024",
       "openalex_url": "https://openalex.org/W7252829024",
       "doi": "10.5281/zenodo.25389304",
@@ -675,6 +630,87 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：纳滤 / 脱盐/水处理；团队：Tashkent University of Architecture and Civil Engineering；摘要首句：This article examines the operating principles, differences from conventional biological treatment systems, key advantages, and operational limitations of membrane bioreactor (MBR) technology for wastewater treatment.。",
       "id": "doi:10.5281/zenodo.25389304"
+    },
+    {
+      "source_db": "OpenAlex + Crossref",
+      "openalex_id": "W7253831404",
+      "openalex_url": "https://openalex.org/W7253831404",
+      "doi": "10.26599/nre.2026.9120303",
+      "title": "Taming zinc anode instability via a SPEEK/DABT-COF Multifunctional Membrane for Ultra-Stable Aqueous Zn-Ion Batteries",
+      "publication_date": "2026-12-21",
+      "journal": "Nano Research Energy",
+      "authors": [
+        "Juan Wu",
+        "Mengyao Li",
+        "Shuang Liu",
+        "Zilian Zhang",
+        "Meng Mei",
+        "Yi Zheng",
+        "Yude Wang",
+        "Xiangming He"
+      ],
+      "first_author": "Juan Wu",
+      "institutions": [
+        "Yunnan University",
+        "Tsinghua University"
+      ],
+      "abstract": "Abstract Aqueous zinc-ion batteries (AZIBs) suffer from uncontrollable Zn dendrite growth and severe hydrogen evolution reaction (HER). This work reports an ultrathin multifunctional membrane of sulfonated poly (ether ether ketone) (SPEEK) and a covalent organic framework (DABT-COF) to reconstruct the Zn anode interface. Abundant polar groups (-SO3H, -NH, -N=) of SPEEK/DABT-COF membrane, in conjunction with the microphase separation structure formed by the two components, enables the anchoring and facilitating Zn2+ transport, and hydrophilic domains disrupt the hydrated Zn2+ ([Zn(H2O)6]2+) solvation shell, lowering desolvation energy from 5.77 to 2.96 eV and significantly mitigates HER. The results confirm that the introduction of this functional membrane promotes the formation of the Zn(002) texture and inhibits the growth of Zn dendrites. Consequently, Zn||Zn cells cycle stably for 2200 h, and Zn||Cu asymmetric cells deliver 99.5% coulombic efficiency (CE) over 3000 cycles. The dense membrane also blocks V-ion shuttling from the NaV3O8 (NVO) cathode. The Zn|SPEEK/DABT-COF|NVO full cells retain 73% capacity after 4900 cycles at 5 A g-1, Zn||I2 battery can undergo more than 5600 cycles at 1 A g-1, whilst maintaining a capacity retention rate as high as 78%, fully demonstrating the excellent versatility and practicality of this functional membrane in AZIB. This work highlights rational membrane design for stable Zn anodes in next-generation AZIBs.",
+      "cited_by_count": 0,
+      "topics": [
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "cof membrane"
+      ],
+      "score": 59,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [
+        "2200 h",
+        "99.5%",
+        "73%",
+        "78%"
+      ],
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Yunnan University、Tsinghua University；摘要首句：Abstract Aqueous zinc-ion batteries (AZIBs) suffer from uncontrollable Zn dendrite growth and severe hydrogen evolution reaction (HER).。",
+      "id": "doi:10.26599/nre.2026.9120303"
+    },
+    {
+      "source_db": "OpenAlex + Crossref",
+      "openalex_id": "W7252936510",
+      "openalex_url": "https://openalex.org/W7252936510",
+      "doi": "10.1021/acsapm.6c03562",
+      "title": "Self-Standing Covalent Organic Framework Membranes with Asymmetric Wettability and Tailored Pore Microenvironment for Solar Water Evaporation",
+      "publication_date": "2026-12-18",
+      "journal": "ACS Applied Polymer Materials",
+      "authors": [
+        "Hongmei Li",
+        "Yangyang Guo",
+        "Qitao Long",
+        "Zhiyu Cheng",
+        "Weixiong Dong",
+        "Shuping Jia"
+      ],
+      "first_author": "Hongmei Li",
+      "institutions": [
+        "Kashi University",
+        "Xinjiang University",
+        "Kashi University , , ,",
+        "Xinjiang University , , ,"
+      ],
+      "abstract": "Abstract Solar-driven interfacial water evaporation offers a green and sustainable strategy to alleviate global freshwater shortages. However, existing photothermal materials still suffer from suboptimal light absorption, water transport, and energy utilization efficiency. Herein, three self-supporting covalent organic framework (COF) films were designed and synthesized via in situ polycondensation at the oil–water interface. These films were coassembled from an azo-functionalized photoresponsive amine monomer (Azo-OH-NH2) and three distinct aldehyde monomers (2,5-dihydroxyterephthalaldehyde (DHTP), 2,3-dihydroxyterephthalaldehyde (DHBD), and terephthalaldehyde (TPA)). The resulting COF films feature ordered hierarchical pores, high-density azo groups, and a Janus-type amphiphilic structure. By systematically tuning the number and relative positions of intrapore hydroxyl groups, the internal hydrophilic–hydrophobic microenvironment was precisely regulated. This regulation effectively balances the competition between capillary water supply and interfacial water escape, thereby lowering the water evaporation enthalpy while ensuring continuous water replenishment. Without any substrates or postmodifications, the optimized Azo-DHBD-COF film achieves an exceptional evaporation rate of 2.96 kg·m–2·h–1 and an energy conversion efficiency of 96% under 1 sun illumination, outperforming most reported COF-based evaporation systems. This excellent performance is primarily attributed to the reduced water evaporation enthalpy enabled by the intrapore amphiphilic microenvironment, enhanced visible light absorption and efficient photothermal conversion driven by azo photosensitizers, and directional water transport facilitated by the Janus structure. This work presents a pore-engineering strategy for designing highly efficient solar evaporation materials.",
+      "cited_by_count": 0,
+      "topics": [
+        "COF/MOF膜"
+      ],
+      "keyword_hits": [
+        "covalent organic framework membrane"
+      ],
+      "score": 59,
+      "relevance_class": "核心膜分离",
+      "key_numbers": [
+        "96%"
+      ],
+      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Kashi University、Xinjiang University；摘要首句：Abstract Solar-driven interfacial water evaporation offers a green and sustainable strategy to alleviate global freshwater shortages.。",
+      "id": "doi:10.1021/acsapm.6c03562"
     },
     {
       "source_db": "OpenAlex",
@@ -715,45 +751,6 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：离子筛分；团队：Georgia Institute of Technology、Honeywell (United States)；摘要首句：We present a dry gel coating-based process for fabricating high-performance NaA zeolite (LTA framework) membranes on cost-effective ceramic hollow-fiber supports (OD/ID = 0.9/0.5 mm), suitable for dehydrating liquids and gases.。",
       "id": "doi:10.1002/anie.6197925"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7252936510",
-      "openalex_url": "https://openalex.org/W7252936510",
-      "doi": "10.1021/acsapm.6c03562",
-      "title": "Self-Standing Covalent Organic Framework Membranes with Asymmetric Wettability and Tailored Pore Microenvironment for Solar Water Evaporation",
-      "publication_date": "2026-12-18",
-      "journal": "ACS Applied Polymer Materials",
-      "authors": [
-        "Hongmei Li",
-        "Yangyang Guo",
-        "Qitao Long",
-        "Zhiyu Cheng",
-        "Weixiong Dong",
-        "Shuping Jia"
-      ],
-      "first_author": "Hongmei Li",
-      "institutions": [
-        "Kashi University",
-        "Xinjiang University",
-        "Kashi University , , ,",
-        "Xinjiang University , , ,"
-      ],
-      "abstract": "Abstract Solar-driven interfacial water evaporation offers a green and sustainable strategy to alleviate global freshwater shortages. However, existing photothermal materials still suffer from suboptimal light absorption, water transport, and energy utilization efficiency. Herein, three self-supporting covalent organic framework (COF) films were designed and synthesized via in situ polycondensation at the oil–water interface. These films were coassembled from an azo-functionalized photoresponsive amine monomer (Azo-OH-NH2) and three distinct aldehyde monomers (2,5-dihydroxyterephthalaldehyde (DHTP), 2,3-dihydroxyterephthalaldehyde (DHBD), and terephthalaldehyde (TPA)). The resulting COF films feature ordered hierarchical pores, high-density azo groups, and a Janus-type amphiphilic structure. By systematically tuning the number and relative positions of intrapore hydroxyl groups, the internal hydrophilic–hydrophobic microenvironment was precisely regulated. This regulation effectively balances the competition between capillary water supply and interfacial water escape, thereby lowering the water evaporation enthalpy while ensuring continuous water replenishment. Without any substrates or postmodifications, the optimized Azo-DHBD-COF film achieves an exceptional evaporation rate of 2.96 kg·m–2·h–1 and an energy conversion efficiency of 96% under 1 sun illumination, outperforming most reported COF-based evaporation systems. This excellent performance is primarily attributed to the reduced water evaporation enthalpy enabled by the intrapore amphiphilic microenvironment, enhanced visible light absorption and efficient photothermal conversion driven by azo photosensitizers, and directional water transport facilitated by the Janus structure. This work presents a pore-engineering strategy for designing highly efficient solar evaporation materials.",
-      "cited_by_count": 0,
-      "topics": [
-        "COF/MOF膜"
-      ],
-      "keyword_hits": [
-        "covalent organic framework membrane"
-      ],
-      "score": 59,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "96%"
-      ],
-      "brief": "定位：核心膜分离；主题：COF/MOF膜；团队：Kashi University、Xinjiang University；摘要首句：Abstract Solar-driven interfacial water evaporation offers a green and sustainable strategy to alleviate global freshwater shortages.。",
-      "id": "doi:10.1021/acsapm.6c03562"
     },
     {
       "source_db": "OpenAlex",
@@ -887,45 +884,6 @@
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.26599/nre.2026.9120303",
-      "title": "Taming zinc anode instability via a SPEEK/DABT-COF Multifunctional Membrane for Ultra-Stable Aqueous Zn-Ion Batteries",
-      "publication_date": "2026-12-21",
-      "journal": "Nano Research Energy",
-      "authors": [
-        "Juan Wu",
-        "Mengyao Li",
-        "Shuang Liu",
-        "Zilian Zhang",
-        "Meng Mei",
-        "Yi Zheng",
-        "Yude Wang",
-        "Xiangming He"
-      ],
-      "first_author": "Juan Wu",
-      "institutions": [],
-      "abstract": "Abstract Aqueous zinc-ion batteries (AZIBs) suffer from uncontrollable Zn dendrite growth and severe hydrogen evolution reaction (HER). This work reports an ultrathin multifunctional membrane of sulfonated poly (ether ether ketone) (SPEEK) and a covalent organic framework (DABT-COF) to reconstruct the Zn anode interface. Abundant polar groups (-SO3H, -NH, -N=) of SPEEK/DABT-COF membrane, in conjunction with the microphase separation structure formed by the two components, enables the anchoring and facilitating Zn2+ transport, and hydrophilic domains disrupt the hydrated Zn2+ ([Zn(H2O)6]2+) solvation shell, lowering desolvation energy from 5.77 to 2.96 eV and significantly mitigates HER. The results confirm that the introduction of this functional membrane promotes the formation of the Zn(002) texture and inhibits the growth of Zn dendrites. Consequently, Zn||Zn cells cycle stably for 2200 h, and Zn||Cu asymmetric cells deliver 99.5% coulombic efficiency (CE) over 3000 cycles. The dense membrane also blocks V-ion shuttling from the NaV3O8 (NVO) cathode. The Zn|SPEEK/DABT-COF|NVO full cells retain 73% capacity after 4900 cycles at 5 A g-1, Zn||I2 battery can undergo more than 5600 cycles at 1 A g-1, whilst maintaining a capacity retention rate as high as 78%, fully demonstrating the excellent versatility and practicality of this functional membrane in AZIB. This work highlights rational membrane design for stable Zn anodes in next-generation AZIBs.",
-      "cited_by_count": 0,
-      "topics": [
-        "COF/MOF膜"
-      ],
-      "keyword_hits": [
-        "cof membrane"
-      ],
-      "score": 57,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "2200 h",
-        "99.5%",
-        "73%",
-        "78%"
-      ],
-      "brief": "定位：核心膜分离；主题：COF/MOF膜；摘要首句：Abstract Aqueous zinc-ion batteries (AZIBs) suffer from uncontrollable Zn dendrite growth and severe hydrogen evolution reaction (HER).。",
-      "id": "doi:10.26599/nre.2026.9120303"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
       "doi": "10.52340/gs.2026.08.04.31",
       "title": "Hydrodynamic Modeling and Experimental Design for a Tangential Nanofiltration Channel",
       "publication_date": "2026-12-17",
@@ -1019,120 +977,6 @@
       "key_numbers": [],
       "brief": "定位：核心膜分离；主题：聚酰胺/TFC / 脱盐/水处理；团队：Universidad de Guadalajara；摘要首句：Agricultural and agroindustrial residues represent promising renewable feedstocks for developing sustainable membranes for water treatment.。",
       "id": "doi:10.3389/frmst.2026.2028410"
-    },
-    {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7252608247",
-      "openalex_url": "https://openalex.org/W7252608247",
-      "doi": "10.3390/membranes16120437",
-      "title": "Zn2(bim)4 Membranes for Hydrogen Separation: From Fabrication to Structure–Performance Relationships",
-      "publication_date": "2026-12-16",
-      "journal": "Membranes",
-      "authors": [
-        "David Magnus Wolf",
-        "Jana Bosman",
-        "Wilhelm Albert Meulenberg",
-        "Arian Nijmeijer",
-        "Marie-Alix Pizzoccaro-Zilamy"
-      ],
-      "first_author": "David Magnus Wolf",
-      "institutions": [
-        "Forschungszentrum Jülich",
-        "University of Twente"
-      ],
-      "abstract": "Hydrogen purification is essential for low-carbon energy systems, but established processes such as cryogenic distillation remain energy-intensive. Microporous inorganic membranes offer a potentially more efficient alternative. However, combining high H2 selectivity and permeance requires angstrom-scale pore control, minimal defects, and ultrathin selective layers. Two-dimensional metal–organic frameworks (MOFs) are promising in this regard, particularly Zn2(bim)4, whose layered structure and narrow apertures have enabled ultrathin, highly oriented membranes with exceptional H2/CO2 separation performance. This review critically examines Zn2(bim)4 synthesis, membrane fabrication, and structure–performance relationships. Key membrane synthesis strategies include ultradilute aqueous growth, ZnO-conversion routes, nanosheet assembly, and composite integration. Reported gas separation performances are compared across membrane thicknesses and morphologies to clarify how orientation, defects, and support properties govern transport beyond intrinsic pore characteristics. Finally, the review identifies remaining challenges in scalable fabrication, defect control, and stability under realistic operating conditions, providing design guidelines for advancing Zn2(bim)4 membranes toward practical hydrogen separation applications.",
-      "cited_by_count": 0,
-      "topics": [
-        "纳米通道/限域传输"
-      ],
-      "keyword_hits": [
-        "permeance",
-        "selectivity"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳米通道/限域传输；团队：Forschungszentrum Jülich、University of Twente；摘要首句：Hydrogen purification is essential for low-carbon energy systems, but established processes such as cryogenic distillation remain energy-intensive.。",
-      "id": "doi:10.3390/membranes16120437"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1021/jacs.6c15309",
-      "title": "Membrane Dielectric Response Reverses Nonequilibrium Charge Regulation in Polyelectrolyte-Functionalized Nanopores",
-      "publication_date": "2026-12-16",
-      "journal": "Journal of the American Chemical Society",
-      "authors": [
-        "Shiyi Qin",
-        "Rikkert J. Nap",
-        "Lin Li",
-        "Huimin Hu",
-        "Kai Huang",
-        "Igal Szleifer"
-      ],
-      "first_author": "Shiyi Qin",
-      "institutions": [
-        "Shenzhen Bay Laboratory , , ,",
-        "Northwestern University , , , ,"
-      ],
-      "abstract": "Abstract In nanopores functionalized with weak polyelectrolytes, charge regulation of the grafted chains controls ion transport, gating, and selectivity. Predicting this response under voltage-driven nonequilibrium conditions remains challenging because nanoconfinement strongly couples electric fields, acid–base equilibria, membrane polarization, ion transport, and polymer conformational changes. Here, we develop a nonequilibrium steady-state molecular theory that captures these couplings while retaining molecular-level descriptions of ions and end-grafted polyelectrolytes. We show that the supporting membrane is an active electrostatic component rather than a passive scaffold, with its polarization fundamentally reshaping charge regulation both at equilibrium and under applied voltage. At equilibrium, increasing membrane polarizability promotes deprotonation by lowering the electrostatic penalty for charging the grafted polyacid. Under bias, this trend reverses as field-induced membrane polarization redistributes ions and reshapes the local pH field, suppressing deprotonation most strongly in highly polarizable and metallic nanopores. Field-driven polymer deformation changes intrapore crowding and the local environment of ionizable monomers, and voltage-driven electromigration reorganizes the distribution of mobile ions in a salt-dependent manner. Together, these coupled electrostatic, chemical, and conformational responses produce nonmonotonic charge-voltage responses and can even reverse the voltage dependence of polymer charging. The same mechanisms generate distinct conductance signatures: voltage-amplified conductance in metallic nanopores and, in low-dielectric nanopores, salt-sensitive conductance reversal and deformation-induced conductance suppression. These results establish a molecular framework for nonequilibrium charge regulation in nanoconfined weak polyelectrolytes and provide design principles for voltage-responsive nanofluidic devices.",
-      "cited_by_count": 0,
-      "topics": [
-        "纳米通道/限域传输"
-      ],
-      "keyword_hits": [
-        "nanofluidic",
-        "selectivity"
-      ],
-      "score": 51,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [],
-      "brief": "定位：核心膜分离；主题：纳米通道/限域传输；团队：Shenzhen Bay Laboratory , , ,、Northwestern University , , , ,；摘要首句：Abstract In nanopores functionalized with weak polyelectrolytes, charge regulation of the grafted chains controls ion transport, gating, and selectivity.。",
-      "id": "doi:10.1021/jacs.6c15309"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
-      "doi": "10.1002/htj.70441",
-      "title": "Thermodynamic, Exergy, and Technoeconomic Analysis of an Integrated Natural‐Gas Combined Cycle With MEE–RO Desalination",
-      "publication_date": "2026-12-16",
-      "journal": "Heat Transfer",
-      "authors": [
-        "Moataz Abdelgadir Ali",
-        "Obai Younis",
-        "Abuelnuor A. A. Abuelnuor"
-      ],
-      "first_author": "Moataz Abdelgadir Ali",
-      "institutions": [
-        "Mechanical Engineering Department, Faculty of Engineering Red Sea University Port Sudan Sudan",
-        "Department of Mechanical Engineering, College of Engineering in Wadi Alldwasir Prince Sattam Bin Abdulaziz University, KSA Al‐Kharj Saudi Arabia",
-        "Department of Mechanical Engineering, Faculty of Engineering Al‐Baha University Al Baha Saudi Arabia",
-        "Department of Mechanical Engineering, Faculty of Engineering Sudan University of Science and Technology Khartoum Sudan"
-      ],
-      "abstract": "ABSTRACT This study investigates the integration of a hybrid multieffect evaporation–reverse osmosis (MEE–RO) desalination system with a gas‐turbine combined‐cycle (GTCC) power plant for cogeneration of power and freshwater in Port Sudan, Sudan. The integrated system was modeled in Aspen HYSYS, in which residual heat from the heat recovery steam generator (HRSG) supplies thermal energy to the MEE unit, while the RO unit is powered by electricity generated by the GTCC plant. The desalination model was verified against published results under comparable operating conditions. Under ISO conditions, the system produces a net power output of 190.861 MW and 24,665 m 3 /day of freshwater, comprising 12,065 m 3 /day from MEE and 12,600 m 3 /day from RO. An exergy analysis was performed to quantify exergy destruction and assess the exergetic performance of the major components of the integrated system. The overall exergy efficiency of the system was 45.59%, with the combustion chamber exhibiting the highest exergy destruction at 131.92 MW, followed by the HRSG at 23.51 MW. The MEE and RO units achieved exergy efficiencies of 3.02% and 14.16%, respectively. A monthly performance assessment was also conducted to evaluate the effects of seasonal variations in ambient air temperature, seawater temperature, and salinity on power generation, fuel consumption, system efficiency, and freshwater production. The results show that net power output peaks in February, while MEE productivity peaks in September. Relative to ISO conditions, net power output decreases by approximately 7% in winter and 13% in summer, whereas MEE productivity increases by approximately 12% in winter and 20% in summer. Since RO production is maintained at 12,600 m 3 /day, seasonal variations in total freshwater production are less pronounced than those of the MEE unit. The technoeconomic assessment gives a payback period of 3.504 years. Overall, the results demonstrate the importance of considering both exergy performance and seasonal climatic and seawater conditions when assessing integrated power–desalination systems and highlight the potential of residual HRSG heat recovery to enhance freshwater production in water‐stressed coastal regions.",
-      "cited_by_count": 0,
-      "topics": [
-        "脱盐/水处理"
-      ],
-      "keyword_hits": [
-        "reverse osmosis",
-        "desalination"
-      ],
-      "score": 50,
-      "relevance_class": "核心膜分离",
-      "key_numbers": [
-        "45.59%",
-        "3.02%",
-        "14.16%",
-        "7%",
-        "13%",
-        "12%",
-        "20%"
-      ],
-      "brief": "定位：核心膜分离；主题：脱盐/水处理；团队：Mechanical Engineering Department, Faculty of Engineering Red Sea University Port Sudan Sudan、Department of Mechanical Engineering, College of Engineering in Wadi Alldwasir Prince Sattam Bin Abdulaziz University, KSA Al‐Kharj Saudi Arabia；摘要首句：ABSTRACT This study investigates the integration of a hybrid multieffect evaporation–reverse osmosis (MEE–RO) desalination system with a gas‐turbine combined‐cycle (GTCC) power plant for cogeneration of power and freshwater in …。",
-      "id": "doi:10.1002/htj.70441"
     },
     {
       "source_db": "OpenAlex + Crossref",
@@ -1282,9 +1126,9 @@
       "id": "doi:10.5281/zenodo.25426110"
     },
     {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
+      "source_db": "OpenAlex + Crossref",
+      "openalex_id": "W7253888278",
+      "openalex_url": "https://openalex.org/W7253888278",
       "doi": "10.54254/2755-2721/2027.40446",
       "title": "Recent Research Progress on Functional Separator Materials for Aqueous Zinc-Ion Batteries",
       "publication_date": "2026-12-21",
@@ -1349,6 +1193,38 @@
       ],
       "brief": "定位：膜领域相关；主题：离子筛分；团队：Universitas Syiah Kuala、National Research and Innovation Agency；摘要首句：Lithium concentrations in geothermal brine are generally much lower than those of major matrix ions, such as Na+ , K+, Mg2+, and Ca2+, making the analysis of lithium susceptible to matrix effects.。",
       "id": "doi:10.26554/sti.2027.12.1.377-390"
+    },
+    {
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.21608/mjcc.2026.548887.1101",
+      "title": "Valorization of Shrimp Shell Waste into Biochar-Based Photothermal Materials for Efficient Interfacial Solar Steam generation and water desalination",
+      "publication_date": "2026-12-22",
+      "journal": "Mansoura Journal of Chemistry",
+      "authors": [
+        "Asmaa El-sayed Ramadan"
+      ],
+      "first_author": "Asmaa El-sayed Ramadan",
+      "institutions": [
+        "Chemistry department faculty of science mansoura University"
+      ],
+      "abstract": "In many parts of the world today, especially those with access to brackish or saltwater, desalination is frequently utilised to solve freshwater scarcity. The conversion of solar energy into heat to create steam is essential for power generation, desalination, and water treatment. With no effect on the environment, solar steam generation (SSG) presents a viable solution to the world's energy and water crises. Black photothermal materials, which collect solar energy and transform it into thermal energy in the form of heat, are used to accomplish this. By using black nanoparticles as a light absorber, this method increases the efficiency of solar energy absorption and conversion. Recently, biomass-based materials have attracted a lot of interest as possible substrates for ISSG. Their hydrophilicity, low heat conductivity, abundance, affordability, and biocompatibility all help to explain this. When exposed to one sun (1 kW m-2), the produced photoabsorber demonstrated a remarkable vaporization flux of 1.4 kg m-2 h-1 and a high efficiency of 95.7%.The performance of our evaporator biomass-based photothermal material (BC) for ISSG to produce clean water is described in this review.",
+      "cited_by_count": 0,
+      "topics": [
+        "脱盐/水处理"
+      ],
+      "keyword_hits": [
+        "desalination"
+      ],
+      "score": 30,
+      "relevance_class": "膜领域相关",
+      "key_numbers": [
+        "2 h",
+        "95.7%"
+      ],
+      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：Chemistry department faculty of science mansoura University；摘要首句：In many parts of the world today, especially those with access to brackish or saltwater, desalination is frequently utilised to solve freshwater scarcity.。",
+      "id": "doi:10.21608/mjcc.2026.548887.1101"
     },
     {
       "source_db": "Crossref",
@@ -1425,40 +1301,40 @@
     },
     {
       "source_db": "OpenAlex",
-      "openalex_id": "W7252934414",
-      "openalex_url": "https://openalex.org/W7252934414",
-      "doi": "10.1016/j.jwpe.2026.111408",
-      "title": "Sub-nanometer heterogeneous channels in MoS2/CNx laminated membranes for selective dye separation",
-      "publication_date": "2026-12-18",
-      "journal": "Journal of Water Process Engineering",
+      "openalex_id": "W7253879157",
+      "openalex_url": "https://openalex.org/W7253879157",
+      "doi": "10.3390/app162412629",
+      "title": "Vapour-Compression and Dehumidifier-Based Atmospheric Water Generation in Hot-Arid Regions: A Critical Review with a Saudi Arabia and Gulf Perspective",
+      "publication_date": "2026-12-20",
+      "journal": "Applied Sciences",
       "authors": [
-        "Ji Li",
-        "Guowei Qi",
-        "Bufei Chai",
-        "Zhibing Wang",
-        "Jicheng Ma",
-        "Lintao Zhu",
-        "Qingxin Han",
-        "Taotao Qiang",
-        "Xinmeng Zhang"
+        "Faisal Albatati",
+        "Emmanuel Tapia-Brito",
+        "Siddig Omer",
+        "Saffa Riffat"
       ],
-      "first_author": "Ji Li",
+      "first_author": "Faisal Albatati",
       "institutions": [
-        "Shaanxi University of Science and Technology",
-        "Xi'an University of Science and Technology"
+        "King Abdulaziz University",
+        "University of Nottingham"
       ],
-      "abstract": "",
+      "abstract": "Atmospheric water generation (AWG) by vapour-compression refrigeration (VCR) and refrigeration-based dehumidifiers uses established cooling components, and in hot-arid regions its feasibility depends on the dew point and humidity ratio of the inlet air and cannot be judged from the dry-bulb temperature alone. This review assesses VCR-AWG, dehumidifier-based AWG, air-conditioning condensate recovery and VCR hybrids for Saudi Arabia and the Gulf region, with 19 laboratory, model and field studies, from the region and elsewhere, in the performance synthesis. In laboratory chamber tests of a unit of 1 ton of refrigeration in India, the specific energy consumption (SEC) rose from 0.75 kWh L−1 at 35 °C and 95% relative humidity (RH), a dew point of 34.1 °C, to 4.71 kWh L−1 at 40 °C and 27% RH, a dew point of 17.4 °C. This review calculated both dew points at 101.325 kPa. Summer air at Riyadh, inland, is drier still. Coastal sites offer periods of productive operation, while inland sites are likely to need selective operation, storage or hybridisation, and the measured hybrids raised the yield or added a co-product without a demonstrated reduction in total SEC. Of twelve comparisons of a hardware or operating change, each made within a single study, two were measured in the same period or at the same inlet states, five in separate tests or periods, and five were modelled. In the comparison of Aloraini, the SEC measured at seven laboratory and field operating points from four studies was a median 2.4 times that of his hourly solar VCR model. The measured and the modelled values in this comparison do not share one electricity boundary. This review applied the hourly model of Aloraini to a VCR unit of 200 W cooling capacity, using the hourly records of each weather station and the standard atmospheric pressure at its elevation, with the airflow that maximises the condensate each hour and no limit from the solar supply. The resulting mean annual upper bounds are 1135.8 L yr−1 at King Abdulaziz International Airport in Jeddah over eight complete years from 2015 to 2024 and 223.2 L yr−1 at King Khalid International Airport in Riyadh over 2015 to 2018. The SEC calculated in this review from the total electricity consumption and the total water production of each machine is 0.589 kWh L−1 over ten measured December days for an integrated machine of 81 kW cooling capacity in Dubai, a machine whose electricity also serves cooling and heating. The SEC is 0.673 kWh L−1 over nine field runs in one October for the whole-unit electricity drawn at the plug by a unit of 1 ton of refrigeration in Ras Al Khaimah, United Arab Emirates. At the five Saudi residential, commercial and industrial electricity tariffs in force in 2026, the electricity of these two records alone costs 106 to 215 Saudi riyals (SAR) per cubic metre, against the levelised production tariff of SAR 1.72 per cubic metre of the Rabigh 4 seawater reverse-osmosis plant. VCR-AWG is a site-dependent, complementary water source for the region, not a substitute for desalination.",
       "cited_by_count": 0,
       "topics": [
-        "纳米通道/限域传输",
-        "硫属二维材料"
+        "脱盐/水处理"
       ],
-      "keyword_hits": [],
-      "score": 28,
+      "keyword_hits": [
+        "desalination"
+      ],
+      "score": 30,
       "relevance_class": "膜领域相关",
-      "key_numbers": [],
-      "brief": "定位：膜领域相关；主题：纳米通道/限域传输 / 硫属二维材料；团队：Shaanxi University of Science and Technology、Xi'an University of Science and Technology；题名线索：Sub-nanometer heterogeneous channels in MoS2/CNx laminated membranes for selective dye separation。",
-      "id": "doi:10.1016/j.jwpe.2026.111408"
+      "key_numbers": [
+        "95%",
+        "27%",
+        "101.325 kPa"
+      ],
+      "brief": "定位：膜领域相关；主题：脱盐/水处理；团队：King Abdulaziz University、University of Nottingham；摘要首句：Atmospheric water generation (AWG) by vapour-compression refrigeration (VCR) and refrigeration-based dehumidifiers uses established cooling components, and in hot-arid regions its feasibility depends on the dew point and humidi…。",
+      "id": "doi:10.3390/app162412629"
     },
     {
       "source_db": "Crossref",
@@ -1496,34 +1372,40 @@
       "id": "doi:10.46660/int.j.econ.environ.geol..v17i4.866"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7252600274",
-      "openalex_url": "https://openalex.org/W7252600274",
-      "doi": "10.5281/zenodo.25284662",
-      "title": "Experimental Investigation and Thermal Performance Evaluation of a Square Pyramid Solar Still for Sustainable Water Desalination",
-      "publication_date": "2026-12-16",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_db": "Crossref",
+      "openalex_id": "",
+      "openalex_url": "",
+      "doi": "10.1021/acs.jced.6c00463",
+      "title": "Phase Diagrams of the MnSO4–MgSO4–(NH4)2SO4–H2O System at 40 °C and Its Potential Application in the Separation of Magnesium from the Electrolyte",
+      "publication_date": "2026-12-22",
+      "journal": "Journal of Chemical &amp; Engineering Data",
       "authors": [
-        "Awanish Kumar",
-        "Shiv Darshan"
+        "Lihua Ma",
+        "Xi Jin",
+        "Jiangling Li",
+        "Jian Yang",
+        "Weizao Liu"
       ],
-      "first_author": "Awanish Kumar",
-      "institutions": [],
-      "abstract": "The growing scarcity of freshwater resources, increasing water demand, and environmental challenges have accelerated the development of sustainable desalination technologies. Solar desalination represents an environmentally friendly approach that utilizes renewable solar energy for freshwater production. This study presents a theoretical and experimental investigation of the thermal performance and freshwater productivity of a square pyramid solar still under varying operating and climatic conditions. The experimental system consisted of a square pyramidal glass cover inclined at 30°, with basin water depths of 10 mm and 20 mm. Experiments were conducted during June and July 2019, between 8:00 a.m. and 8:00 p.m. Solar radiation, ambient temperature, basin water temperature, glass temperature, wind velocity, relative humidity, and hourly distillate production were monitored. A mathematical model incorporating convective, radiative, and evaporative heat transfer mechanisms was developed to predict freshwater yield and assess thermal performance. The theoretical and experimental freshwater yields were 2.230 L and 1.540 L, respectively, indicating a difference of 0.690 L (30.94% relative to the theoretical yield). Results demonstrated that freshwater productivity was strongly influenced by solar radiation, basin water depth, and the temperature difference between the water surface and condensing glass cover. A lower water depth improved thermal responsiveness and evaporation, whereas greater depth increased thermal inertia. Environmental parameters also affected condensation and overall system performance. The findings demonstrate the feasibility of square pyramid solar stills for decentralized freshwater production and provide useful insights for improving thermal efficiency, condensation characteristics, and desalination productivity.",
+      "first_author": "Lihua Ma",
+      "institutions": [
+        "Chongqing University , , ,",
+        "Ningxia Tianyuan Manganese Industry Co., Ltd. , ,"
+      ],
+      "abstract": "Abstract The accumulation of magnesium ions in the electrolytic manganese system severely reduces current efficiency and increases energy consumption, while existing magnesium removal methods suffer from high cost, impurity introduction, or complex process flows. To address these issues, crystallization separation driven by accurate phase equilibrium data offers a promising alternative. However, complete phase equilibrium data for the MgSO4–MnSO4–(NH4)2SO4–H2O quaternary system at the actual electrolytic temperature of 40 °C are still lacking. In this study, the isothermal method was employed to systematically determine the solubilities and equilibrium solid-phase compositions of three ternary subsystems and the quaternary system at 40 °C. The corresponding dry-salt phase diagrams and water-phase diagrams were constructed. The results show that the crystallization field of MgSO4·(NH4)2SO4·6H2O dominates in the phase diagram, and the solubility of manganese sulfate is significantly higher than that of magnesium sulfate. Based on the phase diagram-guided evaporation crystallization pathway, a theoretical magnesium removal efficiency of 51.29% can be achieved while effectively retaining manganese in the solution. This work provides comprehensive fundamental phase equilibrium data and a feasible technical approach for the efficient separation of magnesium ions from the electrolytic manganese system.",
       "cited_by_count": 0,
       "topics": [
-        "脱盐/水处理"
+        "离子筛分"
       ],
       "keyword_hits": [
-        "desalination"
+        "ion separation"
       ],
-      "score": 28,
-      "relevance_class": "膜领域相关",
+      "score": 25,
+      "relevance_class": "领域扩展",
       "key_numbers": [
-        "30.94%"
+        "51.29%"
       ],
-      "brief": "定位：膜领域相关；主题：脱盐/水处理；摘要首句：The growing scarcity of freshwater resources, increasing water demand, and environmental challenges have accelerated the development of sustainable desalination technologies.。",
-      "id": "doi:10.5281/zenodo.25284662"
+      "brief": "定位：领域扩展；主题：离子筛分；团队：Chongqing University , , ,、Ningxia Tianyuan Manganese Industry Co., Ltd. , ,；摘要首句：Abstract The accumulation of magnesium ions in the electrolytic manganese system severely reduces current efficiency and increases energy consumption, while existing magnesium removal methods suffer from high cost, impurity int…。",
+      "id": "doi:10.1021/acs.jced.6c00463"
     },
     {
       "source_db": "Crossref",
@@ -1617,53 +1499,6 @@
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
-      "doi": "10.1021/acsami.6c19544",
-      "title": "Electronegativity-Engineered Nanochannel Partitioning Orchestrates Ion Transport and Interphase Chemistry in Lithium Metal Batteries",
-      "publication_date": "2026-12-16",
-      "journal": "ACS Applied Materials &amp; Interfaces",
-      "authors": [
-        "Ke Feng",
-        "Yankai Hao",
-        "Tianyi Zhang",
-        "Kairu Gao",
-        "Luwei Zhang",
-        "Hongyan Nie",
-        "Yaying Dou",
-        "Aiping Wang",
-        "Shaojie Liu",
-        "Zhiwei Zhao",
-        "Yantao Zhang"
-      ],
-      "first_author": "Ke Feng",
-      "institutions": [
-        "College of Chemistry and Pharmaceutical Engineering, Hebei University of Science and Technology , ,",
-        "Zhengzhou University , , ,",
-        "Nankai University , , ,",
-        "Shanghai University , , ,",
-        "Dalian Institute of Chemical Physics, Chinese Academy of Sciences , , ,"
-      ],
-      "abstract": "Abstract Lithium metal batteries are fundamentally constrained by the coupled instability of heterogeneous Li+ transport and interfacial reactions, which drives dendritic growth and continuous electrolyte depletion. We have developed a binder-free COF-F@PP composite separator featuring electronegativity-engineered partitioned nanochannels through a scalable gas−liquid interfacial self-assembly strategy. Rather than functioning solely as physical ion-confinement channels, the perfluoroalkyl-functionalized nanochannels simultaneously reconstruct the local electrostatic environment and regulate ion transport behavior, thereby transforming intrinsically open COF channels into electrostatically governed ion-sieving pathways. Combined electrostatic potential analysis, DFT calculations, electrochemical kinetics, and XPS depth profiling collectively reveal a transport−interphase coupling mechanism, in which selective Li+ coordination together with electrostatic anion exclusion accelerates Li+ desolvation, homogenizes ion flux, and redirects electrolyte decomposition toward the formation of a dense inorganic-rich SEI enriched with LiF, Li3N, and Li2S. Consequently, the COF-F@PP separator delivers a high Li+ transference number of 0.81, an ionic conductivity of 1.44 mS cm−1, and ultrastable Li|Li cycling exceeding 10,000 h at 20 mA cm−2. Furthermore, Li|LiFePO4 full cells exhibit markedly enhanced long-term cycling stability under both conventional and thin-lithium conditions. This electrostatic nanochannel engineering establishes a general design principle in which transport selectivity dictates interfacial chemistry for stable lithium metal batteries.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分",
-        "纳米通道/限域传输"
-      ],
-      "keyword_hits": [
-        "nanochannel",
-        "selectivity"
-      ],
-      "score": 25,
-      "relevance_class": "领域扩展",
-      "key_numbers": [
-        "000 h"
-      ],
-      "brief": "定位：领域扩展；主题：离子筛分 / 纳米通道/限域传输；团队：College of Chemistry and Pharmaceutical Engineering, Hebei University of Science and Technology , ,、Zhengzhou University , , ,；摘要首句：Abstract Lithium metal batteries are fundamentally constrained by the coupled instability of heterogeneous Li+ transport and interfacial reactions, which drives dendritic growth and continuous electrolyte depletion.。",
-      "id": "doi:10.1021/acsami.6c19544"
-    },
-    {
-      "source_db": "Crossref",
-      "openalex_id": "",
-      "openalex_url": "",
       "doi": "10.1002/anie-26-24556",
       "title": "Electrostatically Gated MOF‐in‐cMOF Nanofluidic Synapse for Neuromorphic Learning and Sensing",
       "publication_date": "2026-12-18",
@@ -1731,49 +1566,6 @@
       "id": "doi:10.1038/s41598-026-84619-4"
     },
     {
-      "source_db": "OpenAlex",
-      "openalex_id": "W7252631061",
-      "openalex_url": "https://openalex.org/W7252631061",
-      "doi": "10.1038/s41467-026-81122-2",
-      "title": "Spontaneous redox-driven lithium extraction from low-quality brines",
-      "publication_date": "2026-12-16",
-      "journal": "Nature Communications",
-      "authors": [
-        "Wenjia Qu",
-        "Jiangshan Qi",
-        "Yanyan Wang",
-        "Yingxin Liu",
-        "Ruiqing Ye",
-        "Ying Liu",
-        "Li Wang",
-        "Chen Zhang",
-        "Ziyang Lu",
-        "Quan‐Hong Yang"
-      ],
-      "first_author": "Wenjia Qu",
-      "institutions": [
-        "Tianjin University",
-        "National University of Singapore",
-        "Collaborative Innovation Center of Chemical Science and Engineering Tianjin",
-        "State Key Laboratory of Chemical Engineering"
-      ],
-      "abstract": "The surging demand for lithium (Li), driven by the global transition to electric vehicles and renewable energy storage, necessitates unlocking low-quality brines such as seawater. These vast reservoirs remain impractical for Li extraction due to the dual challenges of ultra-low Li concentration and overwhelming background ions. Here, we introduce a spontaneous redox-driven system (SRDS) that achieves self-powered and highly selective Li capture. The SRDS operates by coupling the spontaneous electrochemical oxidation of a tailored sacrificial anode to the selective insertion of Li + into a FePO 4 cathode, eliminating the need for external electrical input. Crucially, the anode material not only dictates the thermodynamic selectivity of cation insertion but also triggers the in situ formation of a functional interphase that kinetically blocks the co-insertion of background cations. Leveraging the proposed SRDS, two complementary reactors are designed, including a fixed configuration for high-throughput processing achieving overall 90.6% Li + extraction ratio, and a floating configuration for geographically distributed resources achieves a high Li + /Na + separation factor of 2283 at an ultra-low Li + /Na + ratio (10 −3), surpassing state-of-the-art electrochemical methods. This work establishes a scalable, self-powered platform that fundamentally broadens the accessible Li resource base, paving the way for the sustainable exploitation of ubiquitous low-quality brines.",
-      "cited_by_count": 0,
-      "topics": [
-        "离子筛分"
-      ],
-      "keyword_hits": [
-        "selectivity"
-      ],
-      "score": 20,
-      "relevance_class": "领域扩展",
-      "key_numbers": [
-        "90.6%"
-      ],
-      "brief": "定位：领域扩展；主题：离子筛分；团队：Tianjin University、National University of Singapore；摘要首句：The surging demand for lithium (Li), driven by the global transition to electric vehicles and renewable energy storage, necessitates unlocking low-quality brines such as seawater.。",
-      "id": "doi:10.1038/s41467-026-81122-2"
-    },
-    {
       "source_db": "Crossref",
       "openalex_id": "",
       "openalex_url": "",
@@ -1810,125 +1602,81 @@
       ],
       "brief": "定位：领域扩展；主题：离子筛分；团队：Laboratory of Advanced Energy Systems, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences (CAS), Guangzhou 510640, China、CAS Key Laboratory of Renewable Energy, Guangzhou 510640, China；摘要首句：To reduce costs and enhance efficiency in battery manufacturing, optimizing the highly energy-intensive cell drying process is of critical significance.。",
       "id": "doi:10.3390/en19246213"
-    },
-    {
-      "source_db": "OpenAlex + Crossref",
-      "openalex_id": "W7252540532",
-      "openalex_url": "https://openalex.org/W7252540532",
-      "doi": "10.1002/advs.79369",
-      "title": "Electronic Structure Engineering of Phthalocyanine Covalent Organic Frameworks via Framework Construction and Defect Regulation for Broadband Nonlinear Optics",
-      "publication_date": "2026-12-16",
-      "journal": "Advanced Science",
-      "authors": [
-        "Weiqian Gong",
-        "Hongwei Chu",
-        "Zhongben Pan",
-        "Han Pan",
-        "Ying Li",
-        "Dechun Li"
-      ],
-      "first_author": "Weiqian Gong",
-      "institutions": [
-        "Shandong University",
-        "Chinese Academy of Sciences",
-        "Changchun Institute of Optics, Fine Mechanics and Physics",
-        "School of Information Science and Engineering and Key Laboratory of Laser and Infrared System of Ministry of Education Shandong University Qingdao China",
-        "State Key Laboratory of Luminescence Science and Technology Changchun Institute of Optics Fine Mechanics and Physics Chinese Academy of Sciences Changchun China",
-        "School of Chemistry and Chemical Engineering and Key Laboratory of Colloid and Interface Chemistry Ministry of Education Shandong University Jinan China"
-      ],
-      "abstract": "Abstract Covalent organic frameworks (COFs) with tunable electronic structures have emerged as promising nonlinear optical materials for ultrafast photonics. Herein, donor‐acceptor (D–A) phthalocyanine‐based COFs (Pc‐Im COFs) with controllable structural defects are constructed with copper tetraaminophthalocyanine (CuTaPc) and 2,5‐dibromoterephthaldehyde (2,5‐Br2TA). Incomplete condensation of CuTaPc during interfacial polymerization yielded defective Pc‐Im COFs with varying degrees of structural reconstruction. The framework mainly adopts a square‐lattice topology, while partially unreacted –NH2 groups generate three‐connected CuTaPc units, forming localized hexagonal defect domains. Synergistic effects from the D–A backbone, electron‐withdrawing bromine substituents, and defect‐induced mid‐gap states narrow the optical bandgap from 2.37 eV (monomer) to 1.47 eV (highly defective COF). Consequently, the tailored electronic structure endows Pc‐Im COFs with broadband saturable absorption at 1030 and 1530 nm, with modulation depths of 7.03% and 8.76%, respectively. Integrated onto tapered fibers as saturable absorbers, the Pc‐Im COFs enable stable mode‐locking at 1 and 1.5 µm. Density functional theory calculations and femtosecond transient absorption spectroscopy reveal the mechanism: lattice defects introduce sub‐bandgap states that enhance near‐infrared absorption and accelerate carrier relaxation. This work demonstrates that combining framework and defect engineering provides a reliable route to design high‐performance COF‐based nonlinear optical materials for broadband near‐infrared ultrafast photonic devices.",
-      "cited_by_count": 0,
-      "topics": [
-        "聚酰胺/TFC"
-      ],
-      "keyword_hits": [
-        "interfacial polymerization"
-      ],
-      "score": 18,
-      "relevance_class": "领域扩展",
-      "key_numbers": [
-        "1530 nm",
-        "7.03%",
-        "8.76%",
-        "1.5 µm"
-      ],
-      "brief": "定位：领域扩展；主题：聚酰胺/TFC；团队：Shandong University、Chinese Academy of Sciences；摘要首句：Abstract Covalent organic frameworks (COFs) with tunable electronic structures have emerged as promising nonlinear optical materials for ultrafast photonics.。",
-      "id": "doi:10.1002/advs.79369"
     }
   ],
   "trends": {
     "topics": [
       {
         "name": "脱盐/水处理",
-        "count": 153,
-        "delta": 31
+        "count": 150,
+        "delta": 30
       },
       {
         "name": "离子筛分",
-        "count": 146,
-        "delta": 56
+        "count": 135,
+        "delta": 33
       },
       {
         "name": "纳滤",
-        "count": 97,
-        "delta": 19
+        "count": 99,
+        "delta": 21
       },
       {
         "name": "纳米通道/限域传输",
-        "count": 59,
-        "delta": 23
+        "count": 54,
+        "delta": 14
       },
       {
         "name": "聚酰胺/TFC",
-        "count": 39,
+        "count": 37,
         "delta": -12
       },
       {
         "name": "COF/MOF膜",
-        "count": 19,
-        "delta": -20
+        "count": 17,
+        "delta": -21
       },
       {
         "name": "有机溶剂纳滤",
-        "count": 10,
-        "delta": -10
+        "count": 11,
+        "delta": -8
       },
       {
         "name": "二维层状膜",
-        "count": 7,
-        "delta": 1
+        "count": 9,
+        "delta": 2
       },
       {
         "name": "硫属二维材料",
         "count": 4,
-        "delta": 1
+        "delta": 0
       }
     ],
     "journals": [
       {
         "name": "Journal of Membrane Science",
-        "count": 159,
-        "delta": 159
+        "count": 162,
+        "delta": 162
       },
       {
         "name": "Separation and Purification Technology",
-        "count": 112,
-        "delta": 112
+        "count": 113,
+        "delta": 113
       },
       {
         "name": "Desalination",
-        "count": 107,
-        "delta": 107
+        "count": 108,
+        "delta": 108
       },
       {
         "name": "Angewandte Chemie International Edition",
-        "count": 52,
-        "delta": 52
+        "count": 53,
+        "delta": 53
       },
       {
         "name": "Advanced Functional Materials",
-        "count": 44,
-        "delta": 44
+        "count": 43,
+        "delta": 43
       },
       {
         "name": "Chemical Engineering Journal",
@@ -1952,16 +1700,16 @@
       },
       {
         "name": "Membranes",
-        "count": 29,
-        "delta": 29
+        "count": 30,
+        "delta": 30
       },
       {
         "name": "Zenodo (CERN European Organization for Nuclear Research)",
-        "count": 27,
-        "delta": 27
+        "count": 30,
+        "delta": 30
       },
       {
-        "name": "ACS Applied Materials &amp; Interfaces",
+        "name": "Nature Communications",
         "count": 25,
         "delta": 25
       }
@@ -2018,11 +1766,6 @@
         "delta": 14
       },
       {
-        "name": "Emad Alhseinat",
-        "count": 13,
-        "delta": 13
-      },
-      {
         "name": "Zi-Lu Zhang",
         "count": 13,
         "delta": 13
@@ -2041,33 +1784,38 @@
         "name": "Jing Ma",
         "count": 13,
         "delta": 13
+      },
+      {
+        "name": "Giorgi Bibileishvili",
+        "count": 13,
+        "delta": 13
       }
     ],
     "institutions": [
       {
         "name": "Chinese Academy of Sciences",
-        "count": 42,
-        "delta": 42
-      },
-      {
-        "name": "Tiangong University",
-        "count": 33,
-        "delta": 33
+        "count": 41,
+        "delta": 41
       },
       {
         "name": "Zhejiang University",
-        "count": 33,
-        "delta": 33
+        "count": 34,
+        "delta": 34
       },
       {
-        "name": "State Key Laboratory of Advanced Separation Membrane Materials",
+        "name": "Tiangong University",
         "count": 32,
         "delta": 32
       },
       {
+        "name": "State Key Laboratory of Advanced Separation Membrane Materials",
+        "count": 31,
+        "delta": 31
+      },
+      {
         "name": "Tianjin University",
-        "count": 27,
-        "delta": 27
+        "count": 28,
+        "delta": 28
       },
       {
         "name": "Guangdong University of Technology",
@@ -2080,19 +1828,19 @@
         "delta": 19
       },
       {
-        "name": "Hong Kong University of Science and Technology",
-        "count": 18,
-        "delta": 18
-      },
-      {
-        "name": "University of Chinese Academy of Sciences",
-        "count": 18,
-        "delta": 18
-      },
-      {
         "name": "National University of Singapore",
         "count": 18,
         "delta": 18
+      },
+      {
+        "name": "Hong Kong University of Science and Technology",
+        "count": 17,
+        "delta": 17
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "count": 17,
+        "delta": 17
       },
       {
         "name": "Harbin Institute of Technology",
@@ -2100,22 +1848,22 @@
         "delta": 16
       },
       {
-        "name": "South China University of Technology",
-        "count": 13,
-        "delta": 13
-      },
-      {
-        "name": "Khalifa University of Science and Technology",
-        "count": 12,
-        "delta": 12
-      },
-      {
         "name": "School of Materials Science and Engineering Tiangong University Tianjin China",
         "count": 12,
         "delta": 12
       },
       {
+        "name": "South China University of Technology",
+        "count": 12,
+        "delta": 12
+      },
+      {
         "name": "Tongji University",
+        "count": 12,
+        "delta": 12
+      },
+      {
+        "name": "Hangzhou Institute of Advanced Studies Zhejiang Normal University Hangzhou China",
         "count": 12,
         "delta": 12
       }
